@@ -316,7 +316,7 @@ def add_followers(S, b, at, actors, cast, seed):
             yaw = math.degrees(math.atan2(-fx, fy))
             a = S.actor(crowd._name(S), avatar=rng.choice(pool), x=sx, y=sy, yaw=yaw)
             a.extra = True
-            a.face(0.0, rng.choice(("happy", "neutral", "joy", "smug")))
+            a.face(0.0, fd.get("face") or rng.choice(("happy", "neutral", "joy", "smug")))   # "face": "sleep" = eyes closed
             if "appear" in fd:                          # pops in on a cue (one by one, front rows first)
                 ta = at(fd["appear"]) + i * fd.get("appear_step", 0.03)
                 a.visible = [(0.0, False), (ta, True)]
