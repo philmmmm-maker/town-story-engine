@@ -1,0 +1,954 @@
+{
+ "cast": {
+  "red": "red",
+  "mia": "mia",
+  "kai": "kai",
+  "nora": "nora",
+  "teacher": "teacher"
+ },
+ "beats": [
+  {
+   "text": "Part two.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     1.0,
+     0,
+     1.2
+    ],
+    "kai": [
+     -4.8,
+     2.5,
+     30
+    ],
+    "mia": [
+     4.8,
+     2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "jump",
+     "height": 3.5,
+     "face": "shock",
+     "at": 0.05
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "height": 3.0,
+     "face": "shock",
+     "at": 0.15
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "PART 2",
+     "show": 0.05,
+     "size": 0.8,
+     "pos": [
+      0,
+      1.0,
+      8.6
+     ],
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone wanted to know what the teacher broke.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     1.2
+    ],
+    "kai": [
+     -4.6,
+     2.5,
+     30
+    ],
+    "mia": [
+     4.6,
+     2.5,
+     -30
+    ],
+    "red": [
+     -8.6,
+     2.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "show": "w7",
+     "size": 0.6,
+     "over": "teacher",
+     "z": 5.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.5,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Kai asked, did you break the window?",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -2.4,
+     2.5,
+     35
+    ],
+    "teacher": [
+     2.4,
+     -1.0,
+     -30,
+     1.2
+    ]
+   },
+   "props": [
+    {
+     "prop": "window_broken",
+     "name": "window",
+     "pos": [
+      0,
+      -7.0,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "do": "point",
+     "xy": [
+      0,
+      -7
+     ],
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "kai",
+      "prop:window"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She said no.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     1.2
+    ]
+   },
+   "props": [
+    {
+     "prop": "window_broken",
+     "name": "window",
+     "pos": [
+      0,
+      -7.0,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "\"NO\"",
+     "show": "w2",
+     "size": 0.5,
+     "over": "teacher",
+     "z": 5.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing happened.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "close",
+     "height": "ground",
+     "az": -8,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mia asked, did you break the clock?",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     2.4,
+     2.5,
+     -35
+    ],
+    "teacher": [
+     -2.4,
+     -1.0,
+     30,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      0,
+      -7
+     ],
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "show": 0,
+     "size": 0.62,
+     "pos": [
+      0,
+      -6.6,
+      6.6
+     ],
+     "color": "#ef4444"
+    }
+   ],
+   "frames": [
+    {
+     "name": "clock",
+     "pos": [
+      0,
+      -6.6,
+      3.9999999999999996
+     ],
+     "size": [
+      6.0,
+      0.6,
+      3.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "No.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "\"NO\"",
+     "show": 0.05,
+     "size": 0.5,
+     "over": "teacher",
+     "z": 5.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -8,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "close",
+     "height": "ground",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then I asked, did you break a promise?",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      -6,
+      5
+     ],
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "A PROMISE?",
+     "show": "w6",
+     "size": 0.45,
+     "over": "red",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She said no.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "\"NO\"",
+     "show": "w2",
+     "size": 0.5,
+     "over": "teacher",
+     "z": 5.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And she sank to her neck.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     1.2
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "sink",
+     "to": 4.0,
+     "at": "w2",
+     "slam": true
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "high",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She promised no homework on Fridays.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     4.0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "NO HOMEWORK FRIDAYS",
+     "show": "w1",
+     "size": 0.36,
+     "pos": [
+      0,
+      -1.0,
+      4.4
+     ],
+     "color": "#facc15"
+    },
+    {
+     "text": "TODAY: FRIDAY",
+     "show": "w5",
+     "size": 0.36,
+     "pos": [
+      0,
+      -1.0,
+      6.2
+     ],
+     "color": "#ef4444"
+    }
+   ],
+   "not_shown": {
+    "homework": "the promise is shown on a sign; the homework itself shows up in the next line"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And she was holding a stack of homework.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     4.0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -8
+     },
+     "at": 0.02
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "teary",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HOMEWORK",
+     "show": "w5",
+     "size": 0.36,
+     "pos": [
+      0,
+      -1.0,
+      5.6
+     ],
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "teacher",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She threw it in the trash, and popped right out.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     -1.0,
+     0,
+     4.0
+    ]
+   },
+   "props": [
+    {
+     "prop": "trash_can",
+     "name": "trash",
+     "pos": [
+      3.0,
+      0.2,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 172,
+      "rarm.raise": -8
+     },
+     "at": 0.02
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -40
+     },
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "pop",
+     "at": "w7"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "paper",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "teacher",
+      "prop:trash"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone cheered.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     2.5,
+     0
+    ],
+    "kai": [
+     -4.8,
+     1.0,
+     30
+    ],
+    "mia": [
+     4.8,
+     1.0,
+     -30
+    ],
+    "red": [
+     -8.6,
+     2.0,
+     40
+    ],
+    "nora": [
+     8.6,
+     2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 0.13
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": 0.21000000000000002
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": 0.29
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1,
+     0.3
+    ],
+    [
+     "crowd_cheer",
+     0.0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Should we forgive her?",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      30
+     ],
+     "face": "sus",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
