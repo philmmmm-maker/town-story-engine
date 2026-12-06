@@ -1,0 +1,749 @@
+{
+ "cast": {
+  "red": "red",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "text": "Part two.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     -2.2,
+     3,
+     25
+    ],
+    "grandma": [
+     2.2,
+     3,
+     -25
+    ]
+   },
+   "flying": {
+    "grandma": 1.5
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "jump",
+     "height": 3.5,
+     "face": "joy",
+     "at": 0.05
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "PART 2",
+     "show": 0.05,
+     "size": 0.85,
+     "pos": [
+      0,
+      2.5,
+      10.5
+     ],
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Grandma floats every night now.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "grandma": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "grandma": 2.5
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "But last night, she floated too high.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "red": [
+     -2.4,
+     3,
+     25
+    ],
+    "grandma": [
+     2.4,
+     3,
+     -25
+    ]
+   },
+   "flying": {
+    "grandma": 2.0
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "fly",
+     "h": 14,
+     "dur": 1.0,
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      2.4,
+      3
+     ],
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Over the clouds.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "grandma": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "grandma": 16
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And she couldn't come down.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "grandma": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "grandma": 16
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": {
+      "rarm.raise": 150,
+      "larm.raise": 150
+     },
+     "face": "worried",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The only way down is to feel sad.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SAD = DOWN",
+     "show": "w5",
+     "size": 0.5,
+     "over": "red",
+     "color": "#60a5fa"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So I showed her my report card.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "REPORT CARD: F",
+     "show": "w4",
+     "size": 0.45,
+     "over": "red",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "grandma": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "grandma": 16
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I told her a sad story.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "teary",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ONCE UPON A SAD TIME...",
+     "show": "w3",
+     "size": 0.28,
+     "over": "red",
+     "color": "#60a5fa"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "grandma": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "grandma": 16
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then I yelled, Grandma, I miss you.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "cry",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRANDMA, I MISS YOU!",
+     "show": "w3",
+     "size": 0.3,
+     "over": "red",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She came down crying, and hugged me.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "red": [
+     -1.8,
+     3,
+     25
+    ],
+    "grandma": [
+     1.8,
+     3,
+     -25
+    ]
+   },
+   "flying": {
+    "grandma": 9
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "land",
+     "at": "w1"
+    },
+    {
+     "who": "grandma",
+     "do": "hug",
+     "to": "red",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "teary",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": [
+      "red",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Then she said, that's the happiest I've ever been.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "grandma": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And we both floated away.",
+   "set": "driveway",
+   "look": "dusk",
+   "place": {
+    "red": [
+     -1.8,
+     3,
+     25
+    ],
+    "grandma": [
+     1.8,
+     3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "fly",
+     "h": 12,
+     "dur": 1.2,
+     "at": "w2"
+    },
+    {
+     "who": "grandma",
+     "do": "fly",
+     "h": 12,
+     "dur": 1.2,
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Would you do it?",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "red": 1.5
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      30
+     ],
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

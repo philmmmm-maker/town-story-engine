@@ -71,7 +71,13 @@ def kokoro(text, voice, speed, out_dir):
     from kokoro_onnx import Kokoro
     kokoro_download()
     tts = Kokoro(os.path.join(KOKORO_DIR, "kokoro-v1.0.onnx"), os.path.join(KOKORO_DIR, "voices-v1.0.bin"))
-    samples, sr = tts.create(text, voice=voice, speed=float(speed), lang="en-us")
+    # one sentence at a time: a long text in one go gets cut short (words go missing at the end)
+    import re
+    parts, sr = [], 24000
+    for sent in [x for x in re.split(r"(?<=[.?!])\s+", text.strip()) if x]:
+        a, sr = tts.create(sent, voice=voice, speed=float(speed), lang="en-us")
+        parts += [np.asarray(a, dtype=np.float32), np.zeros(int(0.12 * sr), dtype=np.float32)]
+    samples = np.concatenate(parts) if parts else np.zeros(1, dtype=np.float32)
     path = os.path.join(out_dir, "vo_raw.wav")
     sf.write(path, np.asarray(samples, dtype=np.float32), sr)
     return path
