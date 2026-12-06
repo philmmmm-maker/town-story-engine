@@ -2,7 +2,7 @@
 
 Actors on the front path around the origin, looking up at the mansion behind them (-y): three storeys, columns,
 gold door, rows of warm windows, hedges, lamps and a fountain. A tiny roofless wooden shack stands far off on
-screen-left at (-60, -6) for a "the mansion at home" reveal shot (spot shot on {"x": -60, "y": -6}).
+screen-left at (-110, 6) for a "the mansion at home" reveal shot (spot shot on {"x": -110, "y": 6}).
 """
 import math
 
@@ -81,7 +81,7 @@ def build(rng, lk):
         for y in (-6.0, 10.0):
             B.box((side * 9.0, y, 3.5), (0.35, 0.35, 7.0), pole)
             B.box((side * 9.0, y, 7.2), (1.0, 1.0, 1.0), bulb)
-    shack(B, -60.0, -6.0)
+    shack(B, -110.0, 6.0)
     B.build()
     # ---- trees all around
     T = Batch("ms_pines")

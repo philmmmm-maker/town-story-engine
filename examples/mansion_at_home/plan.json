@@ -52,10 +52,10 @@
      "pos": [
       0,
       4,
-      9.0
+      8.2
      ],
      "show": 0,
-     "size": 0.55
+     "size": 0.38
     }
    ],
    "life": [
@@ -66,15 +66,15 @@
     {
      "on": "ben",
      "size": "wide",
-     "height": "ground",
-     "az": 20,
+     "height": "chest",
+     "az": 0,
      "at": 0
     },
     {
      "on": "ben",
      "size": "medium",
-     "height": "ground",
-     "az": 20,
+     "height": "chest",
+     "az": 15,
      "at": "w4"
     }
    ]
@@ -113,12 +113,12 @@
     {
      "text": "THE MANSION AT HOME:",
      "pos": [
-      -60,
-      -6,
-      10.5
+      -110,
+      6,
+      10.0
      ],
      "show": "w5+0.6",
-     "size": 0.9,
+     "size": 0.8,
      "sfx": "ui_error"
     }
    ],
@@ -146,8 +146,8 @@
     },
     {
      "on": {
-      "x": -60,
-      "y": -6
+      "x": -110,
+      "y": 6
      },
      "size": "wide",
      "height": "chest",
@@ -335,12 +335,12 @@
     {
      "text": "MOM",
      "pos": [
-      -2.4,
-      2.5,
-      4.0
+      1.4,
+      2.0,
+      3.2
      ],
      "show": 0,
-     "size": 0.8,
+     "size": 0.55,
      "color": "#f472b6"
     }
    ],
@@ -471,12 +471,12 @@
     {
      "text": "MOM",
      "pos": [
-      -2.4,
-      1.5,
-      7.0
+      1.3,
+      2.5,
+      6.2
      ],
      "show": 0,
-     "size": 0.8,
+     "size": 0.55,
      "color": "#f472b6"
     }
    ],
