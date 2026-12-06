@@ -12,6 +12,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 8 | Float | `float_grandma_preview.mp4` | 26 s |
 | 9 | Float, part 2 | `float_part2_preview.mp4` | 22 s |
 | 10 | Three Hearts, part 2 | `hearts_part2_preview.mp4` | 18 s |
+| 11 | Thirteen O'Clock, part 2 | `thirteen_part2_preview.mp4` | 24 s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 

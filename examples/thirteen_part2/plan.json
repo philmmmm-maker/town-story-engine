@@ -1,0 +1,1047 @@
+{
+ "cast": {
+  "red": "red",
+  "kai": "kai",
+  "zoe": "zoe",
+  "lily": "lily",
+  "mia": "mia",
+  "mayor": "mayor",
+  "fogg": "fogg",
+  "mom": "mom"
+ },
+ "beats": [
+  {
+   "text": "Part two.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -2.0,
+     -1.0,
+     15
+    ]
+   },
+   "props": [
+    {
+     "prop": "card_pile",
+     "name": "cards",
+     "pos": [
+      1.5,
+      -1.0,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "jump",
+     "height": 3.5,
+     "face": "joy",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "PART 2",
+     "show": 0.05,
+     "size": 0.8,
+     "pos": [
+      -0.5,
+      -1.0,
+      9.0
+     ],
+     "color": "#facc15"
+    },
+    {
+     "text": "13",
+     "show": 0.3,
+     "size": 0.5,
+     "over": "red",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "red",
+      "prop:cards"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I opened the first card.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -1.5,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "card_pile",
+     "name": "cards",
+     "pos": [
+      1.5,
+      -1.0,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "homework",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "paper",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Happy thirteenth, from the mayor.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "wave",
+     "face": "happy",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "HAPPY 13TH!",
+     "show": 0.05,
+     "size": 0.45,
+     "over": "mayor",
+     "color": "#f472b6",
+     "z": 8.4
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I opened another.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -1.5,
+     -1.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "card_pile",
+     "name": "cards",
+     "pos": [
+      1.5,
+      -1.0,
+      0
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "paper",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "From Mr. Fogg.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "fogg",
+     "do": "wave",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Every card was from someone in town.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -7.2,
+     2.5,
+     20
+    ],
+    "zoe": [
+     -2.4,
+     2.5,
+     8
+    ],
+    "lily": [
+     2.4,
+     2.5,
+     -8
+    ],
+    "mia": [
+     7.2,
+     2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "wave",
+     "face": "happy",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "wave",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "face": "happy",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FROM KAI",
+     "show": "w2",
+     "size": 0.3,
+     "over": "kai"
+    },
+    {
+     "text": "FROM ZOE",
+     "show": "w3",
+     "size": 0.3,
+     "over": "zoe"
+    },
+    {
+     "text": "FROM LILY",
+     "show": "w4",
+     "size": 0.3,
+     "over": "lily"
+    },
+    {
+     "text": "FROM MIA",
+     "show": "w5",
+     "size": 0.3,
+     "over": "mia"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "They all wanted to turn thirteen too.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -4.8,
+     2.5,
+     20
+    ],
+    "mayor": [
+     0,
+     2.5,
+     0
+    ],
+    "zoe": [
+     4.8,
+     2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12",
+     "show": 0,
+     "size": 0.5,
+     "over": "kai"
+    },
+    {
+     "text": "12",
+     "show": 0,
+     "size": 0.5,
+     "over": "mayor",
+     "z": 8.4
+    },
+    {
+     "text": "12",
+     "show": 0,
+     "size": 0.5,
+     "over": "zoe"
+    },
+    {
+     "text": "WE WANT 13",
+     "show": "w4",
+     "size": 0.5,
+     "pos": [
+      0,
+      2.5,
+      10.0
+     ],
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So at midnight, I opened the front door.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -3.0,
+      1.0,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -3.0,
+       1.0,
+       0
+      ],
+      [
+       "w4",
+       -3.0,
+       1.0,
+       0
+      ],
+      [
+       "w4+0.5",
+       -3.0,
+       1.0,
+       100
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "show": 0.05,
+     "size": 0.45,
+     "pos": [
+      2.5,
+      5.0,
+      7.6
+     ],
+     "color": "#ef4444"
+    }
+   ],
+   "sfx": [
+    [
+     "door_open",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "red",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The clock ticked once more.",
+   "set": "bedroom",
+   "look": "night",
+   "place": {
+    "red": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "show": 0,
+     "size": 0.62,
+     "pos": [
+      -2.0,
+      -7.0,
+      6.4
+     ],
+     "color": "#7dd3fc",
+     "shake": [
+      "w2",
+      "w2+0.3"
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "clock",
+     "pos": [
+      -2.0,
+      -7.0,
+      3.8000000000000003
+     ],
+     "size": [
+      6.0,
+      0.6,
+      3.4
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w2",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:clock",
+     "size": "medium",
+     "height": "chest",
+     "az": 6,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Thirteen o'clock, for everyone.",
+   "set": "school_front",
+   "look": "night",
+   "place": {
+    "kai": [
+     -7.2,
+     2.5,
+     20
+    ],
+    "zoe": [
+     -2.4,
+     2.5,
+     8
+    ],
+    "lily": [
+     2.4,
+     2.5,
+     -8
+    ],
+    "mia": [
+     7.2,
+     2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hop",
+     "face": "joy",
+     "at": "w2+0.00"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "face": "joy",
+     "at": "w2+0.10"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "face": "joy",
+     "at": "w2+0.20"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "face": "joy",
+     "at": "w2+0.30"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12",
+     "show": 0,
+     "size": 0.45,
+     "over": "kai",
+     "hide": "w2"
+    },
+    {
+     "text": "12",
+     "show": 0,
+     "size": 0.45,
+     "over": "zoe",
+     "hide": "w2"
+    },
+    {
+     "text": "12",
+     "show": 0,
+     "size": 0.45,
+     "over": "lily",
+     "hide": "w2"
+    },
+    {
+     "text": "12",
+     "show": 0,
+     "size": 0.45,
+     "over": "mia",
+     "hide": "w2"
+    },
+    {
+     "text": "13",
+     "show": "w2",
+     "size": 0.45,
+     "over": "kai",
+     "color": "#facc15"
+    },
+    {
+     "text": "13",
+     "show": "w2",
+     "size": 0.45,
+     "over": "zoe",
+     "color": "#facc15"
+    },
+    {
+     "text": "13",
+     "show": "w2",
+     "size": 0.45,
+     "over": "lily",
+     "color": "#facc15"
+    },
+    {
+     "text": "13",
+     "show": "w2",
+     "size": 0.45,
+     "over": "mia",
+     "color": "#facc15"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_maximize",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The mayor turned thirteen, and cried.",
+   "set": "school_front",
+   "look": "night",
+   "place": {
+    "mayor": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "sob",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "13",
+     "show": "w3",
+     "size": 0.5,
+     "over": "mayor",
+     "color": "#facc15",
+     "z": 8.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mr. Fogg did a backflip.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "fogg": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "jump",
+     "height": 4.0,
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "fogg",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "larm.swing": 150
+     },
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "13",
+     "show": 0,
+     "size": 0.5,
+     "over": "fogg",
+     "color": "#facc15"
+    }
+   ],
+   "not_shown": {
+    "backflip": "a huge jump with arms up (no flip move yet)"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And Mom?",
+   "set": "dining_room",
+   "look": "night",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She turned thirteen too.",
+   "set": "dining_room",
+   "look": "night",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hop",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "13",
+     "show": "w2",
+     "size": 0.55,
+     "over": "mom",
+     "color": "#facc15",
+     "sfx": "sparkle"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Now she wants my room.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     -2.4,
+     -1.0,
+     25
+    ],
+    "red": [
+     2.4,
+     -1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "xy": [
+      -5.9,
+      -3.0
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "13",
+     "show": 0,
+     "size": 0.45,
+     "over": "mom",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "What would you do first at thirteen?",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      30
+     ],
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "13",
+     "show": 0,
+     "size": 0.5,
+     "over": "red",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
