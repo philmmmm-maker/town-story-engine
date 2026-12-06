@@ -660,6 +660,15 @@ def card_pile(k):
         k.box((0.5, 0.36, 0.05), (x, 0.05, z + 0.03), "#ef4444", rot=(0, 0, 20), rough=0.6, bevel=0.0)   # stamps/hearts
 
 
+def trash_can(k):
+    """A grey school trash can: tapered bin, rim, dark inside, crumpled paper peeking out."""
+    k.cyl(0.8, 2.3, (0, 0, 1.15), "#6b7280", r2=0.95, rough=0.6)
+    k.cyl(1.0, 0.18, (0, 0, 2.32), "#4b5563", rough=0.5)
+    k.cyl(0.86, 0.05, (0, 0, 2.42), "#111827", rough=0.9, bevel=0.0)
+    for (x, y, c) in ((-0.3, 0.1, "#f8fafc"), (0.25, -0.2, "#fef3c7"), (0.1, 0.35, "#f8fafc")):
+        k.box((0.45, 0.4, 0.35), (x, y, 2.5), c, rot=(20, 15, 30), rough=0.9, bevel=0.08)
+
+
 def window_broken(k):
     """A school window in its own wall panel, one pane smashed (dark hole, crack lines), glass shards on the floor."""
     k.box((7.0, 0.5, 8.5), (0, 0, 4.25), "#e7dcc8", rough=0.85, bevel=0.05)                     # wall panel
@@ -684,7 +693,7 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cake cake13 card_pile window_broken").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cake cake13 card_pile window_broken trash_can").split()}
 
 
 def build(name, parent=None):
