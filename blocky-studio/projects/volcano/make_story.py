@@ -15,22 +15,22 @@ TOE_BOX = props(dict(shape="box", pos=[0.9, 0.5, -5.2], size=[1.6, 1.0, 1.2], co
 BALL = props(dict(shape="cyl", pos=[2.6, 0.5, -1.5], size=[0.5, 1.0], color="#f4f2ee"), dict(shape="box", pos=[-1, 2.2, -12], size=[8, 0.3, 0.3], color="#f4f2ee"),
              dict(shape="box", pos=[-5, 1.1, -12], size=[0.3, 2.2, 0.3], color="#f4f2ee"), dict(shape="box", pos=[3, 1.1, -12], size=[0.3, 2.2, 0.3], color="#f4f2ee"))
 ROOF = props(dict(shape="box", pos=[0, -1.2, 0.5], size=[14, 2.4, 9], color="#a83a2a", rotX=-12), dict(shape="box", pos=[0, -0.05, -3.6], size=[14.4, 0.3, 0.6], color="#7a2a1e"))
-FIREBALLS = lambda: {"type": "fireballs", "count": 7, "from": [-30, 40, -90], "velocity": [0.9, 0.12, 0.55], "spread": 18, "size": 3.0, "every": 9}
-FIREWORKS = lambda: [{"type": "embers", "count": 500, "box": [90, 60, 40], "centre": [0, 70, -230], "size": 0.5, "gain": 3.0, "rise": 0.6},
-                     {"type": "fireballs", "count": 6, "from": [0, 80, -230], "velocity": [0.0, 1.1, 0.25], "spread": 30, "size": 3.2, "every": 6}]
+FIREBALLS = lambda: {"type": "fireballs", "count": 8, "from": [-30, 13, -32], "velocity": [0.8, 0.02, 0.0], "spread": [4, 6, 10], "size": 3.0, "every": 5}
+FIREWORKS = lambda: [{"type": "embers", "count": 600, "box": [60, 30, 20], "centre": [0, 30, -70], "size": 0.45, "gain": 3.0},
+                     {"type": "fireballs", "count": 8, "from": [0, 12, -70], "velocity": [0.0, 0.9, 0.0], "spread": [26, 6, 8], "size": 2.6, "every": 4}]
 MANUAL_SFX.update({0: [{"type": "thunder", "at": 0, "gain": 2}], 33: [{"type": "thunder", "at": 0}], 72: [{"type": "thunder", "at": 0, "gain": -3}],
                    85: [{"type": "crowd_panic", "at": 0, "dur": "shot", "gain": 2}], 89: [{"type": "crowd_panic", "at": 0, "dur": "shot", "gain": -2}],
                    63: [{"type": "crowd_cheer", "at": 0, "gain": -2}], 129: [{"type": "riser_burst", "at": 0, "lead": 1.2}, {"type": "crowd_cheer", "word": 133}],
                    134: [{"type": "crowd_cheer", "at": 0, "dur": "shot", "gain": -4}], 21: [{"type": "pop_soft", "at": 0}], 44: [{"type": "pop_b", "at": 0}]})
 
 # 0 In this world, if you yell, the volcano erupts.      HOOK: Boom screams, the volcano blows behind him
-S("yell", at(0), "volcanoE", [A("boom", 0, 0, 0, "scream", clips=[("armsUp", 0)], talk=False)],
-  cam([0, 9, -40], [1.5, 3.0, 10], push=0.12, shake=RUMBLE(fr(7), 40)), sound="hit")
+S("yell", at(0), "volcanoE", [A("boom", 0, 0, 0, "scream", clips=[("pointUp", 0)], talk=False)],
+  cam([0, 6, -40], [0, 3.4, 11], push=0.12, shake=RUMBLE(fr(7), 40)), vfx=[EMBERS((0, 10, -12), 260, 0.3)], sound="hit")
 S("cone", at(9), "volcano", [], UP(), sound="whoosh")                                              # You see, it hears everything.
 S("whisper", at(14), "street", [A("grandpa", -1.4, -6, 50, "worried", talk=[14, 16]), A("teacher", 1.4, -6, -50, "neutralTalk", faces=[(16, "worried")])],
   med(0, -6, side=0, push=0.2), crowds=TOWN(1))                                                     # So everyone whispers.
-S("teacher", at(17), "plaza", [A("teacher", 0, 0, 10, "worried", clips=[("handUpQuick", 17)])], med(0, 0, whip=9, push=0.2),
-  crowds=[crowd([-9, 3, 9, 8], 10, "water", 180, 0, 3)])                                            # Teachers whisper.
+S("teacher", at(17), "plaza", [A("teacher", 0, 0, 10, "worried", clips=[("handUpQuick", 17)])], med(0, 0, push=0.2),
+  crowds=[crowd([-9, -14, 9, -8], 10, "water", 0, 0, 3)])                                            # Teachers whisper.
 S("grandpa", at(19), "street", [A("grandpa", 0, -6, -10, "dotSmile")], close(0, -6, push=0.2), crowds=TOWN(2))   # Grandpas whisper.
 S("baby", at(21), "kitchen", [A("mom", -4, -3, 20, "worried", faces=[(23, "nervous")], clips=[HELD("presentPlate")], talk=False)],
   cam([-3.6, 3.9, -3], [3.5, 4.6, 6], push=0.15), vfx=[props(*BABY(-2.6, -2.2))])                   # Even babies cry in whispers.
@@ -63,7 +63,7 @@ S("heard", at(104), "night", [A("boom", 0, -6, 8, "neutralTalk", faces=[(111, "w
 S("roof", at(112), "volcanoN", [A("boom", 0, 0, 0, "worried", faces=[(119, "scream")], clips=[("armsUp", 120)], talk=False)],
   cam([0, 6, -20], [1.5, 2.2, 10], push=0.12, shake=IMPACT(fr(120) - fr(112))), vfx=[ROOF], sound="hit")   # So I climbed onto the roof, and I yelled the loudest hello in history.
 S("stopped", at(126), "volcanoN", [], UP(x=3))                                                      # The rumbling stopped.
-S("fireworks", at(129), "volcanoN", [A("boom", 0, 0, 180, "bigHappy", talk=False)], cam([0, 40, -240], [2, 3.5, 12], push=0.05), vfx=FIREWORKS() + [ROOF])   # And the volcano shot fireworks.
+S("fireworks", at(129), "volcanoN", [A("boom", 0, 0, 20, "bigHappy", clips=[("cheerLoop", 131)], talk=False)], cam([0, 9, -40], [0, 3.4, 12], push=0.1), vfx=FIREWORKS() + [ROOF])   # And the volcano shot fireworks.
 S("friday", at(134), "volcanoN", [A("mom", -2.4, -2, 15, "scream", clips=[("armsUp", 140)], talk=False), A("boom", 2.4, -2, -15, "laugh", clips=[("cheerLoop", 141)], talk=False)],
   cam([0, 8, -30], [0.6, 3.2, 12], push=0.15), vfx=FIREWORKS(), crowds=[crowd([-14, -12, 14, -5], 30, "fire", 0, 0.9, 11, mood="cheer")])   # Now every Friday night, the whole town yells together.
 S("momloud", at(143), "volcanoN", [A("mom", 0, -2, 10, "scream", clips=[("armsUp", -990)], talk=False)], close(0, -2, push=0.08), vfx=FIREWORKS()[:1])   # Mom yells the loudest.

@@ -1,0 +1,302 @@
+[
+ {
+  "n": 1,
+  "id": "01_yell",
+  "t": 0,
+  "dur": 2.47,
+  "line": "In this world, if you yell, the volcano erupts.",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "very wide, push-in 16 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_cone",
+  "t": 2.47,
+  "dur": 1.47,
+  "line": "You see, it hears everything.",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "very wide, push-in 8 %"
+ },
+ {
+  "n": 3,
+  "id": "03_whisper",
+  "t": 3.93,
+  "dur": 1.17,
+  "line": "So everyone whispers.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 4,
+  "id": "04_teacher",
+  "t": 5.1,
+  "dur": 1.13,
+  "line": "Teachers whisper.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 5,
+  "id": "05_grandpa",
+  "t": 6.23,
+  "dur": 1.17,
+  "line": "Grandpas whisper.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 6,
+  "id": "06_baby",
+  "t": 7.4,
+  "dur": 1.6,
+  "line": "Even babies cry in whispers.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 7,
+  "id": "07_me",
+  "t": 9,
+  "dur": 1.03,
+  "line": "Then there's me.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 47 %"
+ },
+ {
+  "n": 8,
+  "id": "08_born",
+  "t": 10.03,
+  "dur": 1.23,
+  "line": "I was born screaming.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_blew",
+  "t": 11.27,
+  "dur": 1.37,
+  "line": "The volcano blew its top",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "very wide, push-in 8 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_noname",
+  "t": 12.63,
+  "dur": 1.57,
+  "line": "before I even had a name.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 11,
+  "id": "11_boomname",
+  "t": 14.2,
+  "dur": 1.3,
+  "line": "Mom calls me Boom.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 12,
+  "id": "12_holdit",
+  "t": 15.5,
+  "dur": 1.37,
+  "line": "Every day, I hold it in.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 13,
+  "id": "13_toe",
+  "t": 16.87,
+  "dur": 0.9,
+  "line": "When I stub my toe,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %, shake"
+ },
+ {
+  "n": 14,
+  "id": "14_in1",
+  "t": 17.77,
+  "dur": 0.93,
+  "line": "I hold it in.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 15,
+  "id": "15_soccer",
+  "t": 18.7,
+  "dur": 0.9,
+  "line": "When we win at soccer,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 16,
+  "id": "16_in2",
+  "t": 19.6,
+  "dur": 1,
+  "line": "I hold it in.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "17_rumble",
+  "t": 20.6,
+  "dur": 3.2,
+  "line": "Then one night, the volcano started rumbling on its own.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 8 %, shake"
+ },
+ {
+  "n": 18,
+  "id": "18_nobody",
+  "t": 23.8,
+  "dur": 1.13,
+  "line": "Nobody had yelled.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 19,
+  "id": "19_panic",
+  "t": 24.93,
+  "dur": 1.2,
+  "line": "The whole town panicked.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 32 %"
+ },
+ {
+  "n": 20,
+  "id": "20_fireballs",
+  "t": 26.13,
+  "dur": 1.7,
+  "line": "Fireballs flew over the houses.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %, shake"
+ },
+ {
+  "n": 21,
+  "id": "21_realize",
+  "t": 27.83,
+  "dur": 1.1,
+  "line": "And I realized something.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 22,
+  "id": "22_notangry",
+  "t": 28.93,
+  "dur": 0.97,
+  "line": "It wasn't angry.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 8 %"
+ },
+ {
+  "n": 23,
+  "id": "23_lonely",
+  "t": 29.9,
+  "dur": 1.4,
+  "line": "It was lonely.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 24,
+  "id": "24_heard",
+  "t": 31.3,
+  "dur": 1.83,
+  "line": "It only ever heard us when we yelled.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 25,
+  "id": "25_roof",
+  "t": 33.13,
+  "dur": 3.83,
+  "line": "So I climbed onto the roof, and I yelled the loudest hello in history.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 15 %, shake"
+ },
+ {
+  "n": 26,
+  "id": "26_stopped",
+  "t": 36.97,
+  "dur": 1.17,
+  "line": "The rumbling stopped.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 8 %"
+ },
+ {
+  "n": 27,
+  "id": "27_fireworks",
+  "t": 38.13,
+  "dur": 1.73,
+  "line": "And the volcano shot fireworks.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 13 %"
+ },
+ {
+  "n": 28,
+  "id": "28_friday",
+  "t": 39.87,
+  "dur": 2.93,
+  "line": "Now every Friday night, the whole town yells together.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 29,
+  "id": "29_momloud",
+  "t": 42.8,
+  "dur": 1.27,
+  "line": "Mom yells the loudest.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_you",
+  "t": 44.07,
+  "dur": 1.83,
+  "line": "What would you yell?",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ }
+]
