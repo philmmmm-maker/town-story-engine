@@ -1,0 +1,1680 @@
+{
+ "cast": {
+  "red": "red",
+  "nora": "nora",
+  "jax": "jax",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In this town, everyone has three hearts.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     2.5,
+     0
+    ],
+    "lily": [
+     -4.5,
+     0.5,
+     20
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "drop",
+     "height": 9,
+     "face": "joy",
+     "at": 0.35
+    },
+    {
+     "who": "lily",
+     "do": "drop",
+     "height": 9,
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "drop",
+     "height": 9,
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": "w5",
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "kai"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Trip on the stairs, and you lose one.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     0,
+     1.6,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "stairs",
+     "pos": [
+      0,
+      -2.2,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "fall",
+     "face": "pain",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      0,
+      1.6,
+      6.2
+     ],
+     "hide": "w6"
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": "w6",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      0,
+      1.6,
+      6.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "lily",
+      "prop:stairs"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Lose all three, and you wake up back in bed.",
+   "set": "bedroom",
+   "place": {
+    "zoe": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 HEARTS",
+     "hearts": 0,
+     "empty": 3,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -6.5,
+      -3.0,
+      6.0
+     ],
+     "hide": "w5"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": "w5",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -6.5,
+      -3.0,
+      6.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -6.5,
+      "y": -3
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone has three hearts.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -9.4,
+     2.5,
+     15
+    ],
+    "lily": [
+     -4.7,
+     2.5,
+     5
+    ],
+    "zoe": [
+     4.7,
+     2.5,
+     -5
+    ],
+    "mia": [
+     9.4,
+     2.5,
+     -15
+    ],
+    "nora": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 0.1
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": 0.22
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": 0.33999999999999997
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0.45999999999999996
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": 0.58
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0.15,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "kai"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0.27,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "lily"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0.39,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "nora"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0.51,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "zoe"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0.63,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "mia"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Except me.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -9.4,
+     2.5,
+     15
+    ],
+    "lily": [
+     -4.7,
+     2.5,
+     5
+    ],
+    "zoe": [
+     4.7,
+     2.5,
+     -5
+    ],
+    "mia": [
+     9.4,
+     2.5,
+     -15
+    ],
+    "red": [
+     0,
+     3.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "drop",
+     "height": 8,
+     "face": "worried",
+     "at": 0.15
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "turn": -35,
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "turn": -35,
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "turn": 35,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "turn": 35,
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "kai"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "lily"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "zoe"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "mia"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.8
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I have one.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": "w2",
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "red"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So I never run.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -5,
+     2.2,
+     90
+    ],
+    "kai": [
+     -12,
+     -1.8,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      -1,
+      2.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      14,
+      -1.8
+     ],
+     "at": 0.05
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 140,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "My friend Nora always walks next to me, just in case.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -6,
+     0.4,
+     90
+    ],
+    "nora": [
+     -6,
+     4.2,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      3,
+      0.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      3,
+      4.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "turn": 40,
+     "at": "w8"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1,
+      "y": 2.3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "at": 0
+    },
+    {
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 30,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "One day, Jax yelled, last one to the park loses a heart!",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     2.5,
+     0
+    ],
+    "red": [
+     -4.6,
+     1.0,
+     40
+    ],
+    "nora": [
+     4.6,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18
+     },
+     "face": "evil",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -4.6,
+      1.0
+     ],
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w10"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LAST ONE = -1 HEART",
+     "pos": [
+      0,
+      2.5,
+      7.4
+     ],
+     "show": "w4",
+     "size": 0.42
+    }
+   ],
+   "not_shown": {
+    "park": "he shouts it outside school; the race ends at the park, the next place"
+   },
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "Everyone ran.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -6,
+     -3.0,
+     90
+    ],
+    "kai": [
+     -10,
+     0.6,
+     90
+    ],
+    "lily": [
+     -14,
+     4.2,
+     90
+    ],
+    "zoe": [
+     -18,
+     -3.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      16,
+      -3.0
+     ],
+     "at": 0.0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      12,
+      0.6
+     ],
+     "at": 0.03
+    },
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      8,
+      4.2
+     ],
+     "at": 0.06
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "to": [
+      4,
+      -3.0
+     ],
+     "at": 0.09
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I walked.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -3,
+     2.6,
+     90
+    ],
+    "nora": [
+     -3,
+     -1.2,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      0,
+      2.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      0,
+      -1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 140,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Jax tripped.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -4,
+     1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      2,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "face": "pain",
+     "at": "w1+0.1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": 140,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Two hearts.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0.08,
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "jax"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.08,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He tripped again.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     -8,
+     1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -1,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "face": "pain",
+     "at": "w1+0.15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": 140,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "One heart.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0.08,
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "jax"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.08,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then he crashed into the slide.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     -4,
+     0.0,
+     120
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -13.2,
+      -6.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "face": "dizzy",
+     "at": "w2+0.1"
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w2+0.1",
+     0.6
+    ]
+   ],
+   "frames": [
+    {
+     "name": "slide",
+     "pos": [
+      -15,
+      -9,
+      3.2
+     ],
+     "size": [
+      3,
+      11,
+      6.4
+     ]
+    }
+   ],
+   "not_shown": {
+    "slide": "the playground set's own slide, framed by the shot"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prop:slide",
+     "size": "wide",
+     "az": 70,
+     "height": "chest",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "jax": [
+     -12.6,
+     -6.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "vanish",
+     "at": 0.12
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Back in bed.",
+   "set": "bedroom",
+   "place": {
+    "jax": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": "w2",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -6.5,
+      -3.0,
+      6.0
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -6.5,
+      "y": -3
+     },
+     "size": "medium",
+     "height": "high",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I walked into the park last.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     9,
+     3.5,
+     -90
+    ],
+    "nora": [
+     9,
+     7.2,
+     -90
+    ],
+    "kai": [
+     -5,
+     1.0,
+     60
+    ],
+    "lily": [
+     -2,
+     -1.5,
+     30
+    ],
+    "zoe": [
+     -7.5,
+     3.5,
+     80
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      3.5,
+      3.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      3.5,
+      7.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "xy": [
+      4,
+      3.5
+     ],
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "My heart started to shake.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0,
+     "size": 0.6,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "red",
+     "shake": [
+      "w2",
+      "w4+0.5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Nora grabbed my hand, and gave me one of hers.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     -1.9,
+     2.5,
+     35
+    ],
+    "nora": [
+     1.9,
+     2.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "contacts": [
+    [
+     "nora",
+     "red",
+     "w2",
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ],
+     "hide": "w8"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ],
+     "hide": "w8"
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": "w8",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ]
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": "w8",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ]
+    }
+   ],
+   "not_shown": {
+    "gave": "the heart moves from Nora's meter to his on the signs"
+   },
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Now we both have two.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     -1.9,
+     2.5,
+     25
+    ],
+    "nora": [
+     1.9,
+     2.5,
+     -25
+    ],
+    "kai": [
+     -7,
+     0.5,
+     40
+    ],
+    "zoe": [
+     7,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "high_five",
+     "to": "nora",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w3+0.15"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ]
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Would you share yours?",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      30
+     ],
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0,
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "red"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

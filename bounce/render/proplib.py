@@ -660,12 +660,31 @@ def card_pile(k):
         k.box((0.5, 0.36, 0.05), (x, 0.05, z + 0.03), "#ef4444", rot=(0, 0, 20), rough=0.6, bevel=0.0)   # stamps/hearts
 
 
+def window_broken(k):
+    """A school window in its own wall panel, one pane smashed (dark hole, crack lines), glass shards on the floor."""
+    k.box((7.0, 0.5, 8.5), (0, 0, 4.25), "#e7dcc8", rough=0.85, bevel=0.05)                     # wall panel
+    k.box((5.0, 0.62, 4.2), (0, 0, 5.0), "#f8fafc", rough=0.5, bevel=0.05)                      # frame
+    for (x, z) in ((-1.15, 6.0), (1.15, 6.0), (1.15, 4.0)):
+        k.box((2.1, 0.66, 1.85), (x, 0, z), "#9bd4f5", emit=0.6, rough=0.1, bevel=0.0)           # glass
+    k.box((2.1, 0.66, 1.85), (-1.15, 0, 4.0), "#111827", rough=0.9, bevel=0.0)                  # smashed pane: hole
+    for (x, z, r, l) in ((-1.15, 4.0, 30, 1.5), (-1.15, 4.0, -40, 1.4), (-1.15, 4.0, 95, 1.2),
+                         (-0.4, 5.1, 60, 1.0), (-1.9, 5.0, -70, 0.9)):
+        k.box((l, 0.7, 0.07), (x, 0, z), "#e5f6ff", rot=(0, r, 0), bevel=0.0)                   # jagged glass edges
+    k.box((5.4, 0.9, 0.25), (0, 0.5, 2.85), "#f8fafc", rough=0.5, bevel=0.04)                   # sill
+    import random as _r
+    rr = _r.Random(7)
+    for i in range(14):                                                                         # shards on the floor
+        k.box((rr.uniform(0.25, 0.7), rr.uniform(0.2, 0.5), 0.06), (rr.uniform(-2.8, 1.5), rr.uniform(0.8, 3.0), 0.04),
+              "#cdeeff", emit=0.4, rot=(0, 0, rr.uniform(0, 180)), bevel=0.0)
+    k.cyl(0.5, 1.0, (1.6, 2.2, 0.5), "#f97316", rot=(90, 0, 0), sides=16, bevel=0.04)            # the ball that did it
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cake cake13 card_pile").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cake cake13 card_pile window_broken").split()}
 
 
 def build(name, parent=None):
