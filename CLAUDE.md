@@ -17,6 +17,11 @@ Most people using this folder are beginners: often young, often new to coding an
 - When something fails, don't dump the error on them. Explain in one sentence, fix it, and carry on.
 - Celebrate when the video is done and tell them exactly where the file is.
 
+## How to write code (Ponytail Lite)
+
+When changing the code of this folder, follow the coding rules in @AGENTS.md (keep it simple, reuse what exists,
+smallest change that works). They are about code only: keep talking to the user as the section above says.
+
 ## Skills (use them)
 
 | when the user... | use skill |
