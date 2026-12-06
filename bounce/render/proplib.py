@@ -688,12 +688,32 @@ def window_broken(k):
     k.cyl(0.5, 1.0, (1.6, 2.2, 0.5), "#f97316", rot=(90, 0, 0), sides=16, bevel=0.04)            # the ball that did it
 
 
+def rain_cloud(k):
+    """A small grey storm cloud (base at z=0) with rain streaks hanging below it, to float over someone sad."""
+    for (x, y, z, r) in ((0, 0, 0.9, 1.15), (-1.1, 0.1, 0.7, 0.85), (1.1, -0.1, 0.7, 0.9), (-0.5, -0.3, 1.5, 0.8),
+                         (0.6, 0.2, 1.45, 0.75), (0, 0.5, 0.6, 0.8)):
+        k.sphere(r, (x, y, z), "#6b7280", scale=(1, 0.8, 0.75), rough=0.9)
+    import random as _r
+    rr = _r.Random(3)
+    for i in range(16):
+        x, y = rr.uniform(-1.5, 1.5), rr.uniform(-0.9, 0.9)
+        k.box((0.07, 0.07, rr.uniform(0.6, 1.1)), (x, y, -rr.uniform(0.6, 4.6)), "#93c5fd", emit=0.3, bevel=0.0)
+
+
+def umbrella(k):
+    """A red umbrella, base of the handle at z=0, open canopy on top (held upright in the right hand)."""
+    k.torus(0.18, 0.05, (0.18, 0, 0.1), "#111827", rot=(90, 0, 0))                       # hook handle
+    k.cyl(0.06, 3.3, (0, 0, 1.75), "#1f2937", sides=10, bevel=0.0)                       # pole
+    k.cyl(1.9, 0.75, (0, 0, 3.4), "#dc2626", r2=0.12, sides=8, rough=0.6, bevel=0.02)  # canopy
+    k.cyl(0.05, 0.3, (0, 0, 3.9), "#111827", sides=8, bevel=0.0)                         # tip
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cake cake13 card_pile window_broken trash_can").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cake cake13 card_pile window_broken trash_can rain_cloud umbrella").split()}
 
 
 def build(name, parent=None):

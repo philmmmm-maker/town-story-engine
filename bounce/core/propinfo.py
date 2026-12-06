@@ -75,6 +75,8 @@ PROPS = {
     "cake13":       dict(size=(3.8, 3.8, 3.8)),
     "card_pile":    dict(size=(4.0, 3.2, 1.2)),
     "trash_can":    dict(size=(2.0, 2.0, 2.7)),
+    "rain_cloud":   dict(size=(4.0, 2.4, 2.4)),             # base at z=0; rain hangs below, place it over a head
+    "umbrella":     dict(size=(3.8, 3.8, 4.1), hand=True, grip=(0.0, -0.3, -1.7)),
     "window_broken": dict(size=(7.0, 0.6, 8.5)),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
@@ -106,10 +108,11 @@ def seat(set_name, name, props=()):
         k = int(name[5:] or 1) - 1
         for p in props:
             if p.get("prop") == "swing_set":
-                ox, oy = SWING_SEATS[k]
+                sc = p.get("scale", 1.0)              # a scaled swing set spreads its seats too
+                ox, oy = SWING_SEATS[k][0] * sc, SWING_SEATS[k][1] * sc
                 c, s = math.cos(math.radians(p.get("yaw", 0))), math.sin(math.radians(p.get("yaw", 0)))
                 x, y = p["pos"][0] + ox * c - oy * s, p["pos"][1] + ox * s + oy * c
-                return dict(x=x, y=y, yaw=p.get("yaw", 0), h=1.66)
+                return dict(x=x, y=y, yaw=p.get("yaw", 0), h=1.66 * sc)
         raise ValueError("sit on %r: the beat has no swing_set prop" % name)
     x, y, yaw, h = SEATS[set_name][name]
     return dict(x=x, y=y, yaw=yaw, h=h)
