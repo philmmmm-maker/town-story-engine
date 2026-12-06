@@ -1,0 +1,2042 @@
+{
+ "cast": {
+  "red": "red",
+  "mia": "mia",
+  "ben": "ben",
+  "lily": "lily",
+  "gary": "gary",
+  "fogg": "fogg",
+  "kai": "kai",
+  "zoe": "zoe",
+  "nora": "nora",
+  "jax": "jax",
+  "mayor": "mayor"
+ },
+ "beats": [
+  {
+   "text": "In this town, your name tag shows how many days you have left.",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     -9,
+     2.5,
+     -90
+    ],
+    "red": [
+     3,
+     2.5,
+     0
+    ],
+    "lily": [
+     6.5,
+     2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      -1.5,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": "w4",
+     "size": 1.0,
+     "over": "red"
+    },
+    {
+     "text": "212",
+     "show": "w6",
+     "size": 1.0,
+     "over": "lily"
+    },
+    {
+     "text": "1",
+     "show": "w9",
+     "size": 1.0,
+     "over": "ben"
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.5,
+      "y": 2.3
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ]
+  },
+  {
+   "text": "When it hits zero, poof.",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     -1.5,
+     2.5,
+     0
+    ],
+    "lily": [
+     3,
+     2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "size": 1.0,
+     "over": "ben",
+     "hide": "w3"
+    },
+    {
+     "text": "0",
+     "show": "w3",
+     "size": 1.0,
+     "over": "ben",
+     "hide": "w4",
+     "color": "#ef4444"
+    }
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "You're gone.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     2,
+     2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "shock",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Grandpa's tag says 3.",
+   "set": "driveway",
+   "place": {
+    "gary": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "wave",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "show": "w2",
+     "size": 1.0,
+     "over": "gary",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The mailman's says 40.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "40",
+     "show": "w2",
+     "size": 1.0,
+     "over": "fogg"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mine says 9,999.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18
+     },
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": "w2",
+     "size": 1.2,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone treats me like a king.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     2,
+     0
+    ],
+    "kai": [
+     -3.5,
+     4,
+     15
+    ],
+    "zoe": [
+     3.5,
+     4,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18,
+      "larm.swing": 150,
+      "larm.raise": -18
+     },
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "My best friend Mia's tag says 1.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": "w5",
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Just one.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "size": 1.3,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She laughed, but she stopped coming to school.",
+   "set": "bedroom",
+   "place": {
+    "mia": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "cry",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Here's the thing nobody uses.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      3,
+      6
+     ],
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "You can give your days away.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -1.4,
+     2.5,
+     60
+    ],
+    "zoe": [
+     1.4,
+     2.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "high_five",
+     "to": "zoe",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3,000",
+     "show": 0,
+     "size": 1.0,
+     "over": "kai",
+     "hide": "w2+0.1"
+    },
+    {
+     "text": "2,000",
+     "show": "w2+0.1",
+     "size": 1.0,
+     "over": "kai"
+    },
+    {
+     "text": "5",
+     "show": 0,
+     "size": 1.0,
+     "over": "zoe",
+     "hide": "w2+0.1",
+     "color": "#ef4444"
+    },
+    {
+     "text": "1,005",
+     "show": "w2+0.1",
+     "size": 1.0,
+     "over": "zoe",
+     "color": "#22c55e"
+    }
+   ],
+   "not_shown": {
+    "give": "days are given with a high five, shown with the tags changing"
+   },
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "One high five, one thousand days.",
+   "set": "school_front",
+   "place": {
+    "zoe": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18,
+      "larm.swing": 150,
+      "larm.raise": -18
+     },
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1,000",
+     "show": "w3",
+     "size": 1.3,
+     "over": "zoe",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "But nobody shares.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 30,
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": -30,
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "8,000",
+     "show": 0,
+     "size": 1.0,
+     "over": "jax",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Not even the mayor.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "look",
+     "turn": -30,
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,000",
+     "show": "w3",
+     "size": 1.0,
+     "over": "mayor",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So that night, I ran to Mia's house and raised my hand.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     -10,
+     3,
+     -90
+    ],
+    "mia": [
+     2.5,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -1.5,
+      3
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": -50,
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18
+     },
+     "face": "happy",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 60,
+     "follow": true,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0.5,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "She shook her head.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "mia": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "turn": 35,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "turn": -35,
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "You'll lose everything, she said.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "mia": [
+     2.2,
+     3,
+     -30
+    ],
+    "red": [
+     -2.2,
+     3,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -2.2,
+      3
+     ],
+     "face": "cry",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444"
+    },
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Her tag started blinking.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "mia": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "hide": "w2",
+     "color": "#ef4444"
+    },
+    {
+     "text": "0",
+     "show": "w2",
+     "size": 1.0,
+     "over": "mia",
+     "hide": "w2+0.2",
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "1",
+     "show": "w2+0.2",
+     "size": 1.0,
+     "over": "mia",
+     "hide": "w3",
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0",
+     "show": "w3",
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Zero.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "mia": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "show": 0,
+     "size": 1.4,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I grabbed her hand.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     -3,
+     3,
+     -90
+    ],
+    "mia": [
+     1.3,
+     3,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      -1.3,
+      3
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "contacts": [
+    [
+     "red",
+     "mia",
+     "w1",
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Slap.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     -1.3,
+     3,
+     40
+    ],
+    "mia": [
+     1.3,
+     3,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "high_five",
+     "to": "mia",
+     "at": "w0+0.05"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#ef4444"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "One thousand.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "mia": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1,000",
+     "show": 0,
+     "size": 1.3,
+     "over": "mia",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Slap.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     -1.3,
+     3,
+     40
+    ],
+    "mia": [
+     1.3,
+     3,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "high_five",
+     "to": "mia",
+     "at": "w0+0.05"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1,000",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Two thousand.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "mia": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2,000",
+     "show": 0,
+     "size": 1.3,
+     "over": "mia",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Slap.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     -1.3,
+     3,
+     40
+    ],
+    "mia": [
+     1.3,
+     3,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "high_five",
+     "to": "mia",
+     "at": "w0+0.05"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2,000",
+     "show": 0,
+     "size": 1.0,
+     "over": "mia",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Three thousand.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "mia": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3,000",
+     "show": 0,
+     "size": 1.3,
+     "over": "mia",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone stared at my tag, waiting for it to drop.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -4,
+     5,
+     15
+    ],
+    "kai": [
+     -1.9,
+     6.5,
+     5
+    ],
+    "gary": [
+     4,
+     5,
+     -15
+    ],
+    "zoe": [
+     1.9,
+     6.5,
+     -5
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "It didn't move.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "turn": 25,
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "9,999.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.5,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The tags only have four numbers.",
+   "set": "baseplate_night",
+   "place": {
+    "red": [
+     -2.5,
+     3,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      1.5,
+      3
+     ],
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "show": "w4",
+     "size": 1.4,
+     "pos": [
+      0,
+      3,
+      5
+     ]
+    },
+    {
+     "text": "9",
+     "show": "w4+0.1",
+     "size": 1.4,
+     "pos": [
+      1.2,
+      3,
+      5
+     ]
+    },
+    {
+     "text": "9",
+     "show": "w4+0.2",
+     "size": 1.4,
+     "pos": [
+      2.4,
+      3,
+      5
+     ]
+    },
+    {
+     "text": "9",
+     "show": "w4+0.3",
+     "size": 1.4,
+     "pos": [
+      3.6,
+      3,
+      5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.5,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mine was never 9,999.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "It was more.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "hide": "w2",
+     "color": "#22c55e"
+    },
+    {
+     "text": "99,999",
+     "show": "w2",
+     "size": 1.2,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Way more.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18,
+      "larm.swing": 150,
+      "larm.raise": -18
+     },
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999,999",
+     "show": 0,
+     "size": 1.3,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Now there's a line outside my house every morning.",
+   "set": "driveway",
+   "place": {
+    "red": [
+     -3,
+     4,
+     40
+    ],
+    "nora": [
+     2,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "followers": [
+    {
+     "leader": "nora",
+     "n": 7,
+     "cols": 1,
+     "gap": 3.0,
+     "row": 3.0,
+     "back": 3.0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Hands up.",
+   "set": "driveway",
+   "place": {
+    "red": [
+     -1.3,
+     3,
+     40
+    ],
+    "nora": [
+     1.3,
+     3,
+     -40
+    ],
+    "kai": [
+     2.8,
+     6.5,
+     -10
+    ],
+    "zoe": [
+     4,
+     9.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "high_five",
+     "to": "nora",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18,
+      "larm.swing": 150,
+      "larm.raise": -18
+     },
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "rarm.raise": -18
+     },
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9,999",
+     "show": 0,
+     "size": 1.0,
+     "over": "red",
+     "color": "#22c55e"
+    }
+   ],
+   "not_shown": {
+    "hands": "shown as a high five and raised hands"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
