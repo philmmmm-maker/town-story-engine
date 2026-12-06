@@ -1,0 +1,132 @@
+{
+ "ash": {
+  "skin": "#e0ac84",
+  "hair": {
+   "style": "tufts",
+   "color": "#2a1a12"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2a8fd6",
+    "strip": "#f4f2ee",
+    "trim": "#1a5a8a"
+   },
+   "sleeves": {
+    "color": "#2a8fd6"
+   },
+   "legs": {
+    "color": "#2b2b33",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "bro": {
+  "skin": "#e0ac84",
+  "hair": {
+   "style": "curly",
+   "color": "#2a1a12"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#e8c030",
+    "color2": "#f4f2ee",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#e8c030",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3a5a3a",
+    "length": 0.6,
+    "shoes": "#141826"
+   }
+  }
+ },
+ "mom": {
+  "skin": "#d9a27a",
+  "hair": {
+   "style": "bob",
+   "color": "#6a3a22"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#7a4a9a",
+    "trim": "#e8d8f0"
+   },
+   "sleeves": {
+    "color": "#7a4a9a"
+   },
+   "legs": {
+    "color": "#4a3a50",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "teacher": {
+  "skin": "#b98562",
+  "hair": {
+   "style": "sidePart",
+   "color": "#1c1a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#2a6f9a",
+    "color2": "#143a58"
+   },
+   "sleeves": {
+    "color": "#2a6f9a"
+   },
+   "legs": {
+    "color": "#2b2726"
+   }
+  }
+ },
+ "grandpa": {
+  "skin": "#f0d0b0",
+  "hair": {
+   "style": "bald",
+   "color": "#e6e2da"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#8a5a3a",
+    "color2": "#e8d8b8",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#8a5a3a"
+   },
+   "legs": {
+    "color": "#5a4a3a",
+    "shoes": "#2a2220"
+   }
+  }
+ },
+ "bully": {
+  "skin": "#c48a62",
+  "hair": {
+   "style": "tufts",
+   "color": "#c86a2a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#c8302a",
+    "color2": "#5a1410"
+   },
+   "sleeves": {
+    "color": "#c8302a"
+   },
+   "legs": {
+    "color": "#2a2a30",
+    "shoes": "#141826"
+   }
+  }
+ }
+}
