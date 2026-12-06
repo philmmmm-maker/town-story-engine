@@ -237,7 +237,7 @@
      "who": "kai",
      "do": "give",
      "to": "jax",
-     "item": "pizza",
+     "item": "pizza_box",
      "at": "w2"
     },
     {
@@ -492,14 +492,14 @@
    "set": "school_front",
    "place": {
     "jax": [
-     -1.6,
-     2.5,
-     30
+     -1.4,
+     5.8,
+     200
     ],
     "mia": [
-     1.6,
-     2.5,
-     -30
+     0.8,
+     1.5,
+     20
     ]
    },
    "do": [
@@ -544,24 +544,11 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": 2.5
-     },
-     "size": "medium",
+     "on": "mia",
+     "size": "close",
      "height": "chest",
      "az": 0,
      "at": 0
-    },
-    {
-     "on": {
-      "x": 0,
-      "y": 2.5
-     },
-     "size": "close",
-     "height": "chest",
-     "az": -20,
-     "at": "w9"
     }
    ]
   },
@@ -685,7 +672,7 @@
       "x": 0,
       "y": 3
      },
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0,
      "at": 0
@@ -731,7 +718,7 @@
    ],
    "signs": [
     {
-     "text": "4",
+     "text": "6",
      "show": 0,
      "size": 1.0,
      "over": "nora"
@@ -743,7 +730,7 @@
      "over": "kai"
     },
     {
-     "text": "6",
+     "text": "4",
      "show": 0,
      "size": 1.0,
      "over": "zoe"
@@ -823,7 +810,7 @@
    ],
    "signs": [
     {
-     "text": "4",
+     "text": "6",
      "show": 0,
      "size": 1.0,
      "over": "nora"
@@ -835,7 +822,7 @@
      "over": "kai"
     },
     {
-     "text": "6",
+     "text": "4",
      "show": 0,
      "size": 1.0,
      "over": "zoe"
@@ -928,14 +915,18 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 1,
-      "y": -5
-     },
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
      "size": "wide",
      "height": "chest",
-     "az": 70,
-     "at": 0
+     "az": 160,
+     "at": "w6"
     }
    ]
   },
@@ -1481,14 +1472,18 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 1,
-      "y": -6
-     },
-     "size": "wide",
+     "on": "theo",
+     "size": "medium",
      "height": "chest",
-     "az": 70,
+     "az": -20,
      "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
     }
    ]
   },
