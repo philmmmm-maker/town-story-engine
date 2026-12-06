@@ -1,0 +1,498 @@
+{
+ "cast": {
+  "ben": "ben",
+  "nora": "nora",
+  "kai": "kai",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "Mom, can we buy the mansion?",
+   "set": "mansion",
+   "place": {
+    "ben": [
+     -8,
+     4,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "to": [
+      0,
+      4
+     ],
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "POV: YOU ASKED MOM FOR THE MANSION",
+     "pos": [
+      0,
+      4,
+      9.0
+     ],
+     "show": 0,
+     "size": 0.55
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "We have a mansion at home.",
+   "set": "mansion",
+   "place": {
+    "ben": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MOM",
+     "pos": [
+      -2.2,
+      4,
+      7.2
+     ],
+     "show": 0,
+     "size": 0.8,
+     "hide": "w5+0.6",
+     "color": "#f472b6"
+    },
+    {
+     "text": "THE MANSION AT HOME:",
+     "pos": [
+      -60,
+      -6,
+      10.5
+     ],
+     "show": "w5+0.6",
+     "size": 0.9,
+     "sfx": "ui_error"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_scratch",
+     0.0,
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "home": "the mansion at home is the tiny shack shown right after this line"
+   },
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -60,
+      "y": -6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w5+0.6"
+    }
+   ]
+  },
+  {
+   "text": "Mom, there's no roof.",
+   "set": "tiny_house",
+   "place": {
+    "ben": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "to": [
+      0,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "nod": 25,
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "It's called a skylight.",
+   "set": "tiny_house",
+   "place": {
+    "ben": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "nod": 30,
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MOM",
+     "pos": [
+      -2.4,
+      1.5,
+      7.0
+     ],
+     "show": 0,
+     "size": 0.8,
+     "color": "#f472b6"
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Where's my bed?",
+   "set": "tiny_house",
+   "place": {
+    "ben": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "look",
+     "turn": 40,
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "turn": -40,
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "not_shown": {
+    "bed": "the joke: there is no bed"
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "You're on it.",
+   "set": "tiny_house",
+   "place": {
+    "ben": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "lie",
+     "x": 0,
+     "y": 0.5,
+     "z": 0.1,
+     "yaw": 0,
+     "face": "dizzy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "MOM",
+     "pos": [
+      -2.4,
+      2.5,
+      4.0
+     ],
+     "show": 0,
+     "size": 0.8,
+     "color": "#f472b6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "high",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "One day.",
+   "set": "mansion",
+   "place": {
+    "nora": [
+     -2.5,
+     4,
+     15
+    ],
+    "kai": [
+     2.5,
+     4.5,
+     -15
+    ],
+    "zoe": [
+     0,
+     7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": 0.15
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0.3
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "ONE DAY...",
+     "pos": [
+      0,
+      5,
+      9.5
+     ],
+     "show": 0,
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.4
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 5
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mansion, can we buy",
+   "set": "tiny_house",
+   "place": {
+    "ben": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "MOM",
+     "pos": [
+      -2.4,
+      1.5,
+      7.0
+     ],
+     "show": 0,
+     "size": 0.8,
+     "color": "#f472b6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
