@@ -23,10 +23,10 @@
    "do": [
     {
      "who": "kai",
-     "do": "drop",
-     "height": 9,
+     "do": "jump",
+     "height": 3.5,
      "face": "grin",
-     "at": 0.3
+     "at": 0.1
     },
     {
      "who": "kai",
@@ -102,8 +102,9 @@
     {
      "text": "\"I LOVE BROCCOLI\"",
      "show": 0.1,
-     "size": 0.42,
-     "over": "lily"
+     "size": 0.4,
+     "over": "lily",
+     "z": 5.9
     }
    ],
    "life": [
@@ -113,9 +114,9 @@
    "shots": [
     {
      "on": "lily",
-     "size": "wide",
-     "height": "high",
-     "az": 15,
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
      "at": 0
     }
    ]
@@ -151,7 +152,8 @@
      "show": 0.05,
      "size": 0.45,
      "over": "zoe",
-     "hide": "w5"
+     "hide": "w5",
+     "z": 5.9
     }
    ],
    "life": [
@@ -164,8 +166,8 @@
       "x": 0,
       "y": 2
      },
-     "size": "wide",
-     "height": "high",
+     "size": "medium",
+     "height": "chest",
      "az": -10,
      "at": 0
     }
@@ -370,7 +372,7 @@
       "teacher",
       "prop:window"
      ],
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "at": 0
@@ -469,8 +471,8 @@
    "shots": [
     {
      "on": "jax",
-     "size": "wide",
-     "height": "high",
+     "size": "medium",
+     "height": "chest",
      "az": 10,
      "at": 0
     }

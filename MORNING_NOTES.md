@@ -1,0 +1,35 @@
+# Good morning! Here's what I made while you slept
+
+I followed the video guide's rules: story first, a strong hook, few places, faces toward the camera, and a
+twist plus a question at the end. You were asleep, so I picked the stories myself. Tell me what to change!
+
+| # | video | file (in this folder) | length |
+|---|---|---|---|
+| 4 | We have a mansion at home (your doc's script 3) | `mansion_at_home_preview.mp4` | 15 s |
+| 5 | Three Hearts | `three_hearts_preview.mp4` | 30 s |
+| 6 | Thirteen O'Clock | `thirteen_preview.mp4` | 31 s |
+| 7 | Liar's Floor | `liars_floor_preview.mp4` | 29 s |
+
+The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md).
+
+## Please check
+- **Listen to each one.** I can't hear audio, so I don't know how the voice and music sound.
+- These are **previews** (half size). This computer is too slow for full quality. On your own computer, type
+  `python make_video.py final <name>` to make the full 1080x1920 version.
+
+## Small things I chose (say if you want them different)
+- **Three Hearts:** "the park" is shouted outside school, and the race ends at the park. The heart moving from
+  Nora to the hero is shown on the heart signs (there's no "give a heart" move).
+- **Thirteen:** the knock on the door is a "KNOCK KNOCK" sign plus the sound. The door itself isn't shown.
+- **Liar's Floor:** "I was at home" is Jax's lie, so we stay in the hallway. "Everyone clapped" is shown as
+  cheering and hopping.
+- **Mansion:** Mom's last line was kept word for word. If you want a perfect loop, it could end on
+  "Mom, can we buy—".
+
+## New things I added to the video maker
+- Heart meters on signs (red hearts, grey empty hearts) that can shake.
+- New props: a birthday cake with number candles, a pile of birthday cards, and a broken school window.
+
+## Next ideas (stories that would be longer, closer to what the guide says goes viral: about 60-100 s)
+- A part 2 for any of these (each ends with a question for the comments).
+- "Respawn thief": someone in town steals other people's respawns.
