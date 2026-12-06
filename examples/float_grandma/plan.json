@@ -1,0 +1,906 @@
+{
+ "cast": {
+  "red": "red",
+  "grandma": "grandma",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe",
+  "nora": "nora"
+ },
+ "beats": [
+  {
+   "text": "In this town, when you're happy, you float.",
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     2.5,
+     0
+    ],
+    "lily": [
+     -5.4,
+     1.0,
+     25
+    ],
+    "zoe": [
+     5.4,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "jump",
+     "height": 3.5,
+     "face": "joy",
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 2.5,
+     "dur": 0.8,
+     "at": "w6"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "A good grade, and you're one step up.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "fly",
+     "h": 1.0,
+     "dur": 0.5,
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "A+",
+     "show": "w1",
+     "size": 0.6,
+     "over": "lily",
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "A birthday, and you're over the trees.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "h": 13,
+     "dur": 1.0,
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HAPPY BIRTHDAY",
+     "show": 0.05,
+     "size": 0.4,
+     "pos": [
+      0,
+      3,
+      6.4
+     ],
+     "hide": "w3",
+     "color": "#f472b6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Everyone floats sometimes.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -5,
+     3,
+     20
+    ],
+    "nora": [
+     0,
+     3.5,
+     0
+    ],
+    "lily": [
+     5,
+     3,
+     -20
+    ]
+   },
+   "flying": {
+    "kai": 2.0,
+    "nora": 4.0,
+    "lily": 1.0
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Except my grandma.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She hasn't floated in ten years.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LAST FLOAT: 2016",
+     "show": "w3",
+     "size": 0.38,
+     "pos": [
+      0,
+      1.5,
+      6.3
+     ],
+     "color": "#9ca3af"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "So I tried to make her happy.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2.4,
+     2.5,
+     35
+    ],
+    "grandma": [
+     2.4,
+     1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 90,
+      "larm.swing": 90
+     },
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I told a joke.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2.4,
+     2.5,
+     35
+    ],
+    "grandma": [
+     2.4,
+     1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHY DID THE CHICKEN...",
+     "show": 0.1,
+     "size": 0.3,
+     "pos": [
+      -2.4,
+      2.5,
+      6.4
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.4,
+     1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I did a dance.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2.4,
+     2.5,
+     25
+    ],
+    "grandma": [
+     2.4,
+     1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 150,
+      "larm.swing": 40,
+      "rarm.raise": -30,
+      "larm.raise": 40
+     },
+     "face": "joy",
+     "at": 0.05
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.4,
+     1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I slipped and fell on my face.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2.4,
+     3.0,
+     20
+    ],
+    "grandma": [
+     2.4,
+     1.0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "fall",
+     "face": "pain",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She smiled.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.4,
+     1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "One inch.",
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     2.4,
+     1.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "fly",
+     "h": 0.4,
+     "dur": 0.3,
+     "at": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1 INCH",
+     "show": 0.15,
+     "size": 0.4,
+     "pos": [
+      2.4,
+      1.5,
+      6.2
+     ],
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then I found Grandpa's old photo and gave it to her.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2.0,
+     1.5,
+     30
+    ],
+    "grandma": [
+     2.0,
+     1.5,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "shelf_photo",
+     "name": "photo",
+     "on": "dining_table",
+     "x": -3
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "give",
+     "to": "grandma",
+     "item": "homework",
+     "at": "w7"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "teary",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "red",
+      "prop:photo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "She laughed so hard she flew over the roof.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "fly",
+     "h": 16,
+     "dur": 1.2,
+     "at": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Now every night, we float together.",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     -2.2,
+     3,
+     25
+    ],
+    "grandma": [
+     2.2,
+     3,
+     -25
+    ]
+   },
+   "flying": {
+    "red": 5.0,
+    "grandma": 5.0
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "contacts": [
+    [
+     "red",
+     "grandma",
+     0,
+     "end"
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 3
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "What would make you float?",
+   "set": "driveway",
+   "look": "night",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ]
+   },
+   "flying": {
+    "red": 1.5
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      30
+     ],
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
