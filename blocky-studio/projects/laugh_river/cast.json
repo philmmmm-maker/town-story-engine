@@ -1,0 +1,155 @@
+{
+ "ash": {
+  "skin": "#e0ac84",
+  "hair": {
+   "style": "tufts",
+   "color": "#2a1a12"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2a8fd6",
+    "strip": "#f4f2ee",
+    "trim": "#1a5a8a"
+   },
+   "sleeves": {
+    "color": "#2a8fd6"
+   },
+   "legs": {
+    "color": "#2b2b33",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "bro": {
+  "skin": "#e0ac84",
+  "hair": {
+   "style": "curly",
+   "color": "#2a1a12"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#e8c030",
+    "color2": "#f4f2ee",
+    "bands": 5
+   },
+   "sleeves": {
+    "color": "#e8c030",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#3a5a3a",
+    "length": 0.6,
+    "shoes": "#141826"
+   }
+  }
+ },
+ "mom": {
+  "skin": "#d9a27a",
+  "hair": {
+   "style": "bob",
+   "color": "#6a3a22"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "coat",
+    "color": "#7a4a9a",
+    "trim": "#e8d8f0"
+   },
+   "sleeves": {
+    "color": "#7a4a9a"
+   },
+   "legs": {
+    "color": "#4a3a50",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "teacher": {
+  "skin": "#b98562",
+  "hair": {
+   "style": "sidePart",
+   "color": "#1c1a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#2a6f9a",
+    "color2": "#143a58"
+   },
+   "sleeves": {
+    "color": "#2a6f9a"
+   },
+   "legs": {
+    "color": "#2b2726"
+   }
+  }
+ },
+ "grandpa": {
+  "skin": "#f0d0b0",
+  "hair": {
+   "style": "bald",
+   "color": "#e6e2da"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#8a5a3a",
+    "color2": "#e8d8b8",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#8a5a3a"
+   },
+   "legs": {
+    "color": "#5a4a3a",
+    "shoes": "#2a2220"
+   }
+  }
+ },
+ "mila": {
+  "skin": "#e8b896",
+  "hair": {
+   "style": "ponytail",
+   "color": "#3a2216"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2fae6a",
+    "strip": "#f4f2ee",
+    "trim": "#1a6a40"
+   },
+   "sleeves": {
+    "color": "#2fae6a"
+   },
+   "legs": {
+    "color": "#3a4a6a",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "clown": {
+  "skin": "#f6e2d0",
+  "hair": {
+   "style": "curly",
+   "color": "#e8302a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#f0c030",
+    "color2": "#3a8ae8",
+    "bands": 4
+   },
+   "sleeves": {
+    "color": "#e8302a"
+   },
+   "legs": {
+    "color": "#3a8ae8",
+    "shoes": "#e8302a"
+   }
+  }
+ }
+}

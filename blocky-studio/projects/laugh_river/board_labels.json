@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.47,
+  "line": "In this world, every laugh makes the river rise.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 26 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_nojokes",
+  "t": 2.47,
+  "dur": 1.67,
+  "line": "So nobody here tells jokes.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 3,
+  "id": "03_ever",
+  "t": 4.13,
+  "dur": 0.63,
+  "line": "Ever.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_clown",
+  "t": 4.77,
+  "dur": 1.87,
+  "line": "Then a clown moved into our street.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 5,
+  "id": "05_slip",
+  "t": 6.63,
+  "dur": 2.1,
+  "line": "On his first day, he slipped on a banana.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_snort",
+  "t": 8.73,
+  "dur": 1.17,
+  "line": "Grandpa snorted.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_shoes",
+  "t": 9.9,
+  "dur": 1.5,
+  "line": "The water touched our shoes.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 8,
+  "id": "08_giggle",
+  "t": 11.4,
+  "dur": 0.97,
+  "line": "Mom giggled.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_knees",
+  "t": 12.37,
+  "dur": 1.13,
+  "line": "It reached our knees.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 10,
+  "id": "10_dance",
+  "t": 13.5,
+  "dur": 1.9,
+  "line": "Then the clown did a silly little dance.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 11,
+  "id": "11_laughed",
+  "t": 15.4,
+  "dur": 1.47,
+  "line": "The whole town laughed at once.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 26 %, shake"
+ },
+ {
+  "n": 12,
+  "id": "12_pool",
+  "t": 16.87,
+  "dur": 1.73,
+  "line": "Now our street is a swimming pool,",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "wide, push-in 20 %"
+ },
+ {
+  "n": 13,
+  "id": "13_serious",
+  "t": 18.6,
+  "dur": 2.6,
+  "line": "and nobody wants to be serious ever again.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 14,
+  "id": "14_you",
+  "t": 21.2,
+  "dur": 2.57,
+  "line": "Would you trade your street for a pool?",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 7 %"
+ }
+]
