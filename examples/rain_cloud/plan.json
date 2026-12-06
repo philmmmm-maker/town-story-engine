@@ -1,0 +1,1194 @@
+{
+ "cast": {
+  "milo": "milo",
+  "ivy": "ivy",
+  "mom": "mom",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, a rain cloud follows you when you're sad.",
+   "set": "school_front",
+   "place": {
+    "milo": [
+     0,
+     2.5,
+     0
+    ],
+    "lily": [
+     -5.0,
+     1.0,
+     25
+    ],
+    "kai": [
+     5.0,
+     1.0,
+     -25
+    ]
+   },
+   "props": [
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      2.5,
+      6.2
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       0,
+       2.5,
+       0,
+       16,
+       0,
+       1.0
+      ],
+      [
+       0.45,
+       0,
+       2.5,
+       0,
+       6.2,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": 0.45
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "cry",
+     "at": "w9"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.0,
+     0.5
+    ],
+    [
+     "thunder",
+     0.4,
+     0.5
+    ],
+    [
+     "rain_light",
+     0.4,
+     0.3
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mine never leaves.",
+   "set": "school_front",
+   "place": {
+    "milo": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      2.5,
+      6.2
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "turn": 40,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "milo",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "At school, everyone stays away so they don't get wet.",
+   "set": "school_hall",
+   "place": {
+    "milo": [
+     0,
+     2.5,
+     0
+    ],
+    "kai": [
+     -3.4,
+     2.0,
+     -60
+    ],
+    "lily": [
+     3.4,
+     2.0,
+     60
+    ],
+    "zoe": [
+     -6.0,
+     -1.5,
+     -45
+    ]
+   },
+   "props": [
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      2.5,
+      6.2
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "backwards",
+     "dist": 3.5,
+     "dur": 0.9,
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "backwards",
+     "dist": 3.5,
+     "dur": 0.9,
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "backwards",
+     "dist": 2.5,
+     "dur": 0.9,
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Even my mom holds an umbrella at dinner.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -4,
+     -9.0,
+     0
+    ],
+    "milo": [
+     4,
+     -9.0,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      4,
+      -10.0,
+      6.1000000000000005
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "chair4",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "umbrella",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Then a new girl sat next to me.",
+   "set": "playground",
+   "place": {
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ],
+    "ivy": [
+     6.0,
+     1.5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      -2.86,
+      -1.0,
+      5.9
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "ivy",
+     "do": "walk",
+     "to": [
+      2.86,
+      1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": "w4",
+     "face": "neutral"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She got soaked, and she didn't move.",
+   "set": "playground",
+   "place": {
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ],
+    "ivy": [
+     2.86,
+     1.2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      -1.0,
+      5.9
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -2.86,
+       -1.0,
+       0,
+       5.9,
+       0,
+       1.0
+      ],
+      [
+       "w1",
+       0,
+       -1.0,
+       0,
+       6.2,
+       0,
+       1.7
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": 0,
+     "face": "blank"
+    }
+   ],
+   "sfx": [
+    [
+     "splash",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She said, I like the rain.",
+   "set": "playground",
+   "place": {
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ],
+    "ivy": [
+     2.86,
+     1.2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      -1.0,
+      6.2
+     ],
+     "scale": 1.7
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2.86,
+      "y": 1.8
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "My cloud got smaller.",
+   "set": "playground",
+   "place": {
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ],
+    "ivy": [
+     2.86,
+     1.2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      -1.0,
+      6.2
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       0,
+       -1.0,
+       0,
+       6.2,
+       0,
+       1.7
+      ],
+      [
+       "w3",
+       -1.0,
+       -1.0,
+       0,
+       6.5,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And smaller.",
+   "set": "playground",
+   "place": {
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ],
+    "ivy": [
+     2.86,
+     1.2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      -1.0,
+      6.2
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -1.0,
+       -1.0,
+       0,
+       6.5,
+       0,
+       1.0
+      ],
+      [
+       "w1",
+       -1.0,
+       -1.0,
+       0,
+       6.9,
+       0,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w1",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2.86,
+      "y": 1.8
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And then it moved over her.",
+   "set": "playground",
+   "place": {
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ],
+    "ivy": [
+     2.86,
+     1.2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      2.86,
+      -1.0,
+      6.2
+     ],
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -1.0,
+       -1.0,
+       0,
+       6.9,
+       0,
+       0.55
+      ],
+      [
+       "w3",
+       -1.0,
+       -1.0,
+       0,
+       6.9,
+       0,
+       0.55
+      ],
+      [
+       "w5",
+       2.86,
+       -1.0,
+       0,
+       5.9,
+       0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Turns out she was the saddest kid in town.",
+   "set": "playground",
+   "place": {
+    "ivy": [
+     2.86,
+     1.2,
+     0
+    ],
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      2.86,
+      -1.0,
+      5.9
+     ],
+     "scale": 1.0
+    }
+   ],
+   "do": [
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "face": "sob",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SADDEST KID IN TOWN",
+     "show": "w4",
+     "size": 0.32,
+     "pos": [
+      2.86,
+      1.2,
+      8.6
+     ],
+     "color": "#60a5fa"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2.86,
+      "y": 1.8
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "She just never let anyone see.",
+   "set": "school_front",
+   "place": {
+    "ivy": [
+     0,
+     2.5,
+     0
+    ],
+    "kai": [
+     -3.0,
+     1.2,
+     25
+    ],
+    "lily": [
+     3.0,
+     1.2,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "ivy",
+     "do": "wave",
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "look": "dusk",
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "ivy",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Now we share one cloud, and two umbrellas.",
+   "set": "school_front",
+   "place": {
+    "milo": [
+     -1.8,
+     2.5,
+     20
+    ],
+    "ivy": [
+     1.8,
+     2.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      2.5,
+      7.800000000000001
+     ],
+     "scale": 1.5
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "hold",
+     "item": "umbrella",
+     "at": "w5"
+    },
+    {
+     "who": "ivy",
+     "do": "hold",
+     "item": "umbrella",
+     "at": "w5"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Would you sit in the rain for a friend?",
+   "set": "playground",
+   "place": {
+    "milo": [
+     -2.86,
+     1.2,
+     0
+    ],
+    "ivy": [
+     2.86,
+     1.2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      0,
+      -1.0
+     ],
+     "scale": 1.3
+    },
+    {
+     "prop": "rain_cloud",
+     "name": "cloud",
+     "pos": [
+      0,
+      -1.0,
+      6.300000000000001
+     ],
+     "scale": 1.7
+    }
+   ],
+   "do": [
+    {
+     "who": "milo",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "ivy",
+     "do": "sit",
+     "on": "swing2",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
