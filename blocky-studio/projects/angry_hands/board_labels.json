@@ -1,0 +1,282 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.97,
+  "line": "In this world, when you get angry, your hands catch fire.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_kitchen",
+  "t": 2.97,
+  "dur": 2.43,
+  "line": "You see, one bad mood can burn down a kitchen.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 3,
+  "id": "03_calm",
+  "t": 5.4,
+  "dur": 1.97,
+  "line": "So everyone in my town stays calm.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 4,
+  "id": "04_count",
+  "t": 7.37,
+  "dur": 2.6,
+  "line": "Grandpa counts to ten before he answers anything.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05_teacher",
+  "t": 9.97,
+  "dur": 1.9,
+  "line": "Teachers smile, even when we fail.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 6,
+  "id": "06_me",
+  "t": 11.87,
+  "dur": 2.53,
+  "line": "And me? I'm the calmest kid who ever lived.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 50 %"
+ },
+ {
+  "n": 7,
+  "id": "07_shoes",
+  "t": 14.4,
+  "dur": 1.43,
+  "line": "My little brother hides my shoes.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 8,
+  "id": "08_smile1",
+  "t": 15.83,
+  "dur": 1.33,
+  "line": "I just smile.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_paint",
+  "t": 17.17,
+  "dur": 1.3,
+  "line": "He paints my homework green.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 10,
+  "id": "10_smile2",
+  "t": 18.47,
+  "dur": 1.3,
+  "line": "I just smile.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 11,
+  "id": "11_winter",
+  "t": 19.77,
+  "dur": 2.1,
+  "line": "Then winter came, and one freezing night,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 25 %"
+ },
+ {
+  "n": 12,
+  "id": "12_out",
+  "t": 21.87,
+  "dur": 2.4,
+  "line": "every fire in town went out at once.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 28 %"
+ },
+ {
+  "n": 13,
+  "id": "13_bowl",
+  "t": 24.27,
+  "dur": 1.27,
+  "line": "The bowls went cold.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 14,
+  "id": "14_dark",
+  "t": 25.53,
+  "dur": 1.3,
+  "line": "The houses went dark.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 14 %"
+ },
+ {
+  "n": 15,
+  "id": "15_shiver",
+  "t": 26.83,
+  "dur": 1.73,
+  "line": "We were all shivering in the street.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_someone",
+  "t": 28.57,
+  "dur": 1.8,
+  "line": "Someone had to get angry, and fast.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 17,
+  "id": "17_toy",
+  "t": 30.37,
+  "dur": 1.33,
+  "line": "Mom stepped on a toy.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %, shake"
+ },
+ {
+  "n": 18,
+  "id": "18_nothing1",
+  "t": 31.7,
+  "dur": 0.77,
+  "line": "Nothing.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_cards",
+  "t": 32.47,
+  "dur": 1.43,
+  "line": "Grandpa lost at cards.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 20,
+  "id": "20_nothing2",
+  "t": 33.9,
+  "dur": 0.77,
+  "line": "Nothing.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "21_cookie",
+  "t": 34.67,
+  "dur": 1.97,
+  "line": "Then my brother ate my last cookie,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium"
+ },
+ {
+  "n": 22,
+  "id": "22_slowly",
+  "t": 36.63,
+  "dur": 1.73,
+  "line": "right in front of me, slowly.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 23,
+  "id": "23_torches",
+  "t": 38.37,
+  "dur": 1.43,
+  "line": "My hands lit up like torches.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %, shake"
+ },
+ {
+  "n": 24,
+  "id": "24_run",
+  "t": 39.8,
+  "dur": 1.23,
+  "line": "I ran down the street",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 25,
+  "id": "25_lit",
+  "t": 41.03,
+  "dur": 1.9,
+  "line": "and lit every fire in town.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 26,
+  "id": "26_cheer",
+  "t": 42.93,
+  "dur": 1.03,
+  "line": "Everyone cheered.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 27,
+  "id": "27_hide",
+  "t": 43.97,
+  "dur": 2.03,
+  "line": "Now every winter, they hide my cookies.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 28,
+  "id": "28_you",
+  "t": 46,
+  "dur": 2.3,
+  "line": "What would make you that angry?",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ }
+]

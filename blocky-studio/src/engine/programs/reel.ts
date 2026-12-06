@@ -80,7 +80,7 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     const built = vfx.get(v.type)(v as Record<string, any>, seed + k * 101);
     scene.add(built.object);
     const q = v as Record<string, any>;   // "follow": index of the actor this effect travels with, "lag": frames it trails behind
-    return { ...built, follow: typeof q.follow === "number" ? (q.follow as number) : -1, lag: (q.lag as number) ?? 0 };
+    return { ...built, follow: typeof q.follow === "number" ? (q.follow as number) : -1, lag: (q.lag as number) ?? 0, base: built.object.position.clone() };
   });
   const crowds = (spec.crowds ?? []).map((c, k) => {
     const built = buildCrowd({ ...c, seed: c.seed ?? seed + k });
@@ -111,7 +111,7 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     for (const v of fx) {
       if (v.follow >= 0 && actors[v.follow]) {
         const who = actors[v.follow], [x, z] = who.at(local - v.lag);
-        v.object.position.set(x - who.a.pos[0], 0, z - who.a.pos[1]);
+        v.object.position.set(v.base.x + x - who.a.pos[0], v.base.y, v.base.z + z - who.a.pos[1]);   // keep the effect's own position, add the walk
       }
       v.update(local, camera);
     }
