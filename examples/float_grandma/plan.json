@@ -399,9 +399,9 @@
     {
      "text": "WHY DID THE CHICKEN...",
      "show": 0.1,
-     "size": 0.3,
+     "size": 0.22,
      "pos": [
-      -2.4,
+      -0.6,
       2.5,
       6.4
      ]
@@ -743,13 +743,10 @@
      "at": 0
     },
     {
-     "on": {
-      "x": 0,
-      "y": 1.5
-     },
+     "on": "grandma",
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": -40,
      "at": "w6"
     }
    ]
@@ -820,8 +817,8 @@
     ]
    },
    "flying": {
-    "red": 5.0,
-    "grandma": 5.0
+    "red": 3.5,
+    "grandma": 3.5
    },
    "do": [
     {
@@ -851,12 +848,12 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": 3
-     },
+     "on": [
+      "red",
+      "grandma"
+     ],
      "size": "medium",
-     "height": "chest",
+     "height": "ground",
      "az": 0,
      "at": 0
     }

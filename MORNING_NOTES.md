@@ -9,8 +9,9 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 5 | Three Hearts | `three_hearts_preview.mp4` | 30 s |
 | 6 | Thirteen O'Clock | `thirteen_preview.mp4` | 31 s |
 | 7 | Liar's Floor | `liars_floor_preview.mp4` | 29 s |
+| 8 | Float | `float_grandma_preview.mp4` | 26 s |
 
-The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md).
+The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md).
 
 ## Please check
 - **Listen to each one.** I can't hear audio, so I don't know how the voice and music sound.
@@ -23,6 +24,8 @@ The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md).
 - **Thirteen:** the knock on the door is a "KNOCK KNOCK" sign plus the sound. The door itself isn't shown.
 - **Liar's Floor:** "I was at home" is Jax's lie, so we stay in the hallway. "Everyone clapped" is shown as
   cheering and hopping.
+- **Float:** Grandpa's old photo uses the homework sheet as the thing being handed over (there is no photo-in-hand
+  prop yet). The photo frame is shown on the table first.
 - **Mansion:** Mom's last line was kept word for word. If you want a perfect loop, it could end on
   "Mom, can we buy—".
 
