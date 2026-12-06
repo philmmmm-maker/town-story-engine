@@ -617,12 +617,13 @@ def build_beat(plan, i):
             reactions.append((t, a))
         elif verb == "loop":                         # repeated arm motion: scrub / stir / sharpen
             A.loop(a, t, at(d["until"]) if "until" in d else dur, kind=d.get("kind", "scrub"))
-        elif verb == "sit":                          # {"on": "chair2" | "bench1" | "bed" | "swing1" | "floor", "h"}
+        elif verb == "sit":                          # {"on": "chair2" | "bench1" | "bed" | "swing1" | "floor", "dx"}
             on = d.get("on", "floor")
             if on == "floor":
                 st_ = dict(h=0.0)
             else:
                 st_ = propinfo.seat(b.get("set", "baseplate"), on, b.get("props", []))
+                st_["x"] += d.get("dx", 0.0)             # "dx": shift along a long seat (two on one bench)
             st_["box"] = False
             done = SI.sit(a, t, seat=st_, scene=S, face=d.get("face"))
             if on.startswith("swing"):
