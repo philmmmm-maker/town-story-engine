@@ -1214,6 +1214,27 @@ def update_cutaways(cam_pos, target=None):
                 oo.hide_render = hide
 
 
+def _heart_mesh(name, size, material, depth=0.35):
+    """Extruded heart shape in the x-z plane, facing +y, about `size` studs tall, centred."""
+    pts = []
+    for i in range(48):
+        t = 2 * math.pi * i / 48
+        hx = 16 * math.sin(t) ** 3
+        hz = 13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)
+        pts.append((hx / 34.0 * size, (hz + 2.5) / 30.0 * size))
+    n = len(pts)
+    verts = [(px, -depth / 2, pz) for px, pz in pts] + [(px, depth / 2, pz) for px, pz in pts]
+    faces = [list(range(n))[::-1], list(range(n, 2 * n))]
+    faces += [[i, (i + 1) % n, n + (i + 1) % n, n + i] for i in range(n)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    me.update()
+    ob = bpy.data.objects.new(name, me)
+    ob.data.materials.append(material)
+    _link(ob)
+    return ob
+
+
 def _sign(p, fps):
     """Floating sign (plan "signs"): bold text on a dark rounded panel, facing the +y camera side, pops in."""
     import sets_school
@@ -1221,16 +1242,39 @@ def _sign(p, fps):
     sz = p.get("size", 1.0)
     root = bpy.data.objects.new("sign", None)
     bpy.context.scene.collection.objects.link(root)
-    txt = str(p["text"])
-    w = max(2.0, 0.85 * len(txt) * sz + 1.0)
+    txt = str(p.get("text", ""))
+    nh, ne = p.get("hearts"), p.get("empty", 0) or 0
+    if nh is not None:                          # heart meter: {"hearts": 2, "empty": 1} (the fonts have no heart glyph)
+        w = max(2.0, (nh + ne) * 1.55 * sz + 0.9)
+    else:
+        w = max(2.0, 0.85 * len(txt) * sz + 1.0)
     pan = box("sign_panel", (0, 0, 0), (w, 0.25, 1.7 * sz), emit_mat("sign_panel", "#111827", 1.0), bevel=0.35)
     pan.parent = root
     rim = box("sign_rim", (0, -0.03, 0), (w + 0.3, 0.2, 1.7 * sz + 0.3), emit_mat("sign_rim", p.get("color", "#facc15"), 1.5),
               bevel=0.4)
     rim.parent = root
-    t = sets_school.text(txt, (0, 0.2, -0.45 * sz), 1.15 * sz, "#ffffff", emit=2.5)
-    t.parent = root
+    if nh is not None:
+        n = nh + ne
+        for i in range(n):
+            hx = (i - (n - 1) / 2.0) * 1.55 * sz
+            col, em = ("#ef2b3c", 2.2) if i < nh else ("#4b5563", 0.6)
+            h = _heart_mesh("sign_heart", 1.25 * sz, emit_mat("heart_%s" % col, col, em))
+            h.location = (hx, 0.22, 0.0)
+            h.parent = root
+    else:
+        t = sets_school.text(txt, (0, 0.2, -0.45 * sz), 1.15 * sz, "#ffffff", emit=2.5)
+        t.parent = root
     root.location = (x, y, z)
+    if p.get("shake"):                          # "shake": ["w3", "w6"] - the sign trembles
+        a, b2 = p["shake"]
+        f0, f1 = int(round(a * fps)) + 1, int(round(b2 * fps)) + 1
+        root.keyframe_insert("location", frame=f0)
+        for k, fr in enumerate(range(f0 + 1, f1, 2)):
+            amp = 0.22 * sz * (1.0 if k % 2 else -1.0)
+            root.location = (x + amp, y, z + 0.5 * abs(amp) * (1 if k % 3 else -1))
+            root.keyframe_insert("location", frame=fr)
+        root.location = (x, y, z)
+        root.keyframe_insert("location", frame=f1)
     s0 = p.get("show", 0.0)
     for (tt, sc) in ((max(0.0, s0 - 0.01), 0.001), (s0, 0.2), (s0 + 0.12, 1.2), (s0 + 0.22, 1.0)):
         root.scale = (sc, sc, sc)

@@ -800,7 +800,8 @@ def build_beat(plan, i):
         if "hide" in sg:
             vis.append([at(sg["hide"]), False])
         S.props.append(dict(kind="sign", text=sg["text"], pos=pos, vis=vis, show=show, color=sg.get("color", "#facc15"),
-                            size=sg.get("size", 1.0), name="sign"))
+                            size=sg.get("size", 1.0), name="sign", hearts=sg.get("hearts"), empty=sg.get("empty", 0),
+                            shake=[at(sg["shake"][0]), at(sg["shake"][1])] if sg.get("shake") else None))
         S.effect(show, "sfx", name=sg.get("sfx", "ding"), gain=0.5)
     for pr in b.get("props", []):
         if pr.get("prop"):                           # prop library: {"prop": "cookie_jar", "on": "dining_table", "x"}

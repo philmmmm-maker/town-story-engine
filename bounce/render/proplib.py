@@ -606,12 +606,66 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+# ------------------------------------------------------------------ birthday props (thirteen, 2026-12-06)
+
+def _digit(k, d, x0, z0, h, color):
+    """A number candle: the digit built from bars (7-segment style), h studs tall, standing at (x0, z0)."""
+    w, t = h * 0.55, h * 0.16
+    segs = {"a": (0, h, w, t), "b": (w / 2, h * 0.75, t, h / 2), "c": (w / 2, h * 0.25, t, h / 2),
+            "d": (0, 0, w, t), "e": (-w / 2, h * 0.25, t, h / 2), "f": (-w / 2, h * 0.75, t, h / 2),
+            "g": (0, h / 2, w, t)}
+    on = {"1": "bc", "2": "abged", "3": "abgcd", "0": "abcdef"}[d]
+    for sname in on:
+        sx, sz, bw, bh = segs[sname]
+        k.box((bw, 0.18, bh), (x0 - sx, 0, z0 + sz), color, rough=0.4, bevel=0.03)
+    k.box((0.1, 0.1, 0.3), (x0, 0, z0 + h + 0.25), "#f8fafc", rough=0.6, bevel=0.0)              # wick
+    k.box((0.22, 0.22, 0.38), (x0, 0, z0 + h + 0.55), "#fbbf24", emit=6.0, bevel=0.08)            # flame
+
+
+def cake(k, number="12"):
+    """Round two-layer birthday cake on a plate with number candles (says "12")."""
+    k.cyl(1.9, 0.12, (0, 0, 0.06), "#f8fafc", rough=0.3)                                          # plate
+    k.cyl(1.55, 0.9, (0, 0, 0.57), "#f9a8d4", rough=0.6)                                          # bottom layer
+    k.cyl(1.58, 0.14, (0, 0, 1.05), "#fdf2f8", rough=0.5)                                         # cream band
+    k.cyl(1.15, 0.7, (0, 0, 1.45), "#f472b6", rough=0.6)                                          # top layer
+    k.cyl(1.18, 0.12, (0, 0, 1.84), "#fdf2f8", rough=0.5)                                         # frosting
+    import math as _m2
+    for i in range(10):                                                                           # sprinkles
+        a = i * 0.63
+        k.box((0.14, 0.14, 0.08), (0.8 * _m2.cos(a), 0.8 * _m2.sin(a), 1.92),
+              ("#38bdf8", "#facc15", "#a3e635")[i % 3], bevel=0.0)
+    n = len(number)
+    for i, d in enumerate(number):
+        _digit(k, d, -(i - (n - 1) / 2.0) * 0.85, 1.9, 0.9, "#38bdf8")
+
+
+def cake13(k):
+    cake(k, "13")
+
+
+def card_pile(k):
+    """A heap of birthday-card envelopes (fifty years of cards): stacked, slightly turned, many colours."""
+    import random as _r
+    rr = _r.Random(13)
+    cols = ("#fde68a", "#fecaca", "#bfdbfe", "#bbf7d0", "#f5d0fe", "#fff7ed", "#fca5a5")
+    z = 0.0
+    for layer in range(9):
+        r = 1.5 - layer * 0.15
+        for j in range(6 - layer // 2):
+            x, y = rr.uniform(-r, r), rr.uniform(-r * 0.7, r * 0.7)
+            k.box((1.1, 0.75, 0.09), (x, y, z + 0.05), cols[rr.randrange(len(cols))],
+                  rot=(0, 0, rr.uniform(-40, 40)), rough=0.7, bevel=0.02)
+        z += 0.12
+    for x in (-0.3, 0.35):
+        k.box((0.5, 0.36, 0.05), (x, 0.05, z + 0.03), "#ef4444", rot=(0, 0, 20), rough=0.6, bevel=0.0)   # stamps/hearts
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon cake cake13 card_pile").split()}
 
 
 def build(name, parent=None):
