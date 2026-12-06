@@ -1,0 +1,1083 @@
+{
+ "cast": {
+  "theo": "theo",
+  "jax": "jax",
+  "lily": "lily",
+  "kai": "kai",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "In this town, everyone has a price tag over their head.",
+   "set": "school_front",
+   "place": {
+    "theo": [
+     -9,
+     2.0,
+     -90
+    ],
+    "jax": [
+     3.5,
+     1.5,
+     -15
+    ],
+    "lily": [
+     7.5,
+     0.5,
+     -30
+    ],
+    "kai": [
+     -0.5,
+     0.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      -4.5,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "turn",
+     "yaw": 0,
+     "at": 0.9
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1,000,000",
+     "over": "jax",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$500",
+     "over": "lily",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$20",
+     "over": "kai",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$1",
+     "over": "theo",
+     "show": 1.0,
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mine says one dollar.",
+   "set": "school_front",
+   "place": {
+    "theo": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "turn": 25,
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1",
+     "over": "theo",
+     "show": 0,
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Jax's says one million.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     2.0,
+     0
+    ],
+    "lily": [
+     -4.2,
+     0.5,
+     25
+    ],
+    "kai": [
+     4.2,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1,000,000",
+     "over": "jax",
+     "show": 0,
+     "size": 0.5,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$500",
+     "over": "lily",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$20",
+     "over": "kai",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "At lunch, everyone sits with the big numbers.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     3.0,
+     0.0,
+     -10
+    ],
+    "lily": [
+     8.5,
+     1.5,
+     -90
+    ],
+    "kai": [
+     -2.0,
+     2.5,
+     90
+    ],
+    "mia": [
+     9.5,
+     -2.6,
+     -90
+    ],
+    "theo": [
+     -9.0,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      6.0,
+      1.2
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      0.2,
+      2.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      6.8,
+      -2.2
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1,000,000",
+     "over": "jax",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$1",
+     "over": "theo",
+     "show": 0,
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then Jax tripped and dropped his tray.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     -4.0,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "tray",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      -1.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "fall",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Everyone laughed, and walked away.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     -1.0,
+     0
+    ],
+    "lily": [
+     -3.6,
+     2.0,
+     30
+    ],
+    "kai": [
+     3.6,
+     2.0,
+     -30
+    ],
+    "mia": [
+     -6.8,
+     1.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "lie",
+     "x": 0,
+     "y": -1.0,
+     "z": 0,
+     "yaw": 90,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "point",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      -12,
+      5.0
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      12,
+      3.0
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      -14,
+      0.0
+     ],
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.8
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": -1.0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "So I gave him my pizza.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     -2.6,
+     1.0,
+     90
+    ],
+    "jax": [
+     2.6,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "give",
+     "to": "jax",
+     "item": "pizza_slice",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1",
+     "over": "theo",
+     "show": 0,
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$1,000,000",
+     "over": "jax",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "My tag started to glow.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "theo",
+     "do": "look",
+     "turn": 0,
+     "nod": 1,
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1",
+     "over": "theo",
+     "show": 0,
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop",
+     "hide": "w2"
+    },
+    {
+     "text": "$1",
+     "over": "theo",
+     "show": "w2",
+     "size": 0.55,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "The number was gone.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1",
+     "over": "theo",
+     "show": 0,
+     "size": 0.55,
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "hide": "w3"
+    },
+    {
+     "text": "$",
+     "over": "theo",
+     "show": "w3",
+     "size": 0.55,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "It said, priceless.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$",
+     "over": "theo",
+     "show": 0,
+     "size": 0.55,
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "hide": "w2"
+    },
+    {
+     "text": "PRICELESS",
+     "over": "theo",
+     "show": "w2",
+     "size": 0.5,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "And Jax's tag?",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 0,
+     "nod": 1,
+     "at": 0.2
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1,000,000",
+     "over": "jax",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "It dropped to one dollar.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "$1,000,000",
+     "over": "jax",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "hide": "w1"
+    },
+    {
+     "text": "$1",
+     "over": "jax",
+     "show": "w1",
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "He smiled for the first time.",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     -2.4,
+     1.0,
+     25
+    ],
+    "jax": [
+     2.4,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "grin",
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "PRICELESS",
+     "over": "theo",
+     "show": 0,
+     "size": 0.4,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$1",
+     "over": "jax",
+     "show": 0,
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "What would your tag say?",
+   "set": "cafeteria",
+   "place": {
+    "theo": [
+     -2.4,
+     1.0,
+     0
+    ],
+    "jax": [
+     2.4,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "wave",
+     "at": 0.1,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      0,
+      30
+     ],
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "PRICELESS",
+     "over": "theo",
+     "show": 0,
+     "size": 0.4,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "$1",
+     "over": "jax",
+     "show": 0,
+     "size": 0.45,
+     "color": "#e5e7eb",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "?",
+     "over": null,
+     "show": "w3",
+     "size": 0.8,
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "pos": [
+      0,
+      1.0,
+      7.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
