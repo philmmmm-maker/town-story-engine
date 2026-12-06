@@ -1,0 +1,920 @@
+{
+ "cast": {
+  "red": "red",
+  "nora": "nora",
+  "kai": "kai",
+  "lily": "lily",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "Part two.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     -2.6,
+     2.5,
+     20
+    ],
+    "nora": [
+     2.6,
+     2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "jump",
+     "height": 3.5,
+     "face": "joy",
+     "at": 0.05
+    },
+    {
+     "who": "nora",
+     "do": "jump",
+     "height": 3.0,
+     "face": "joy",
+     "at": 0.15
+    }
+   ],
+   "signs": [
+    {
+     "text": "PART 2",
+     "pos": [
+      0,
+      2.5,
+      9.6
+     ],
+     "show": 0.05,
+     "size": 0.8,
+     "color": "#facc15"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Nora gave me one of her hearts.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     -1.9,
+     2.5,
+     35
+    ],
+    "nora": [
+     1.9,
+     2.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "contacts": [
+    [
+     "nora",
+     "red",
+     "w1",
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ],
+     "hide": "w3"
+    },
+    {
+     "text": "3 HEARTS",
+     "hearts": 3,
+     "empty": 0,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ],
+     "hide": "w3"
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": "w3",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ]
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": "w3",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ]
+    }
+   ],
+   "not_shown": {
+    "gave": "the heart moves from Nora's meter to his on the signs"
+   },
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Now we both have two.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "red": [
+     -1.9,
+     2.5,
+     25
+    ],
+    "nora": [
+     1.9,
+     2.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "high_five",
+     "to": "nora",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ]
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "But at recess, Nora tripped on the slide.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     0,
+     -1.5,
+     0
+    ],
+    "kai": [
+     -7,
+     -3.0,
+     40
+    ],
+    "zoe": [
+     7,
+     -3.0,
+     -40
+    ]
+   },
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      0.5,
+      -6.5,
+      0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "nora",
+     "do": "run",
+     "to": [
+      0,
+      3.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "fall",
+     "face": "pain",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": [
+      "nora",
+      "prop:slide"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "One heart left.",
+   "set": "playground",
+   "look": "day",
+   "place": {
+    "nora": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0.08,
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "nora"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.08,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Then she slipped in the hallway.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "scurry",
+     "to": [
+      0,
+      3.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "fall_back",
+     "face": "pain",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Her last heart started to shake.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0,
+     "size": 0.6,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "nora",
+     "shake": [
+      "w3",
+      "w5+0.5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I knew what I had to do.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0,
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "red"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "I grabbed her hand, and gave it back.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -1.9,
+     2.5,
+     35
+    ],
+    "nora": [
+     1.9,
+     2.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "contacts": [
+    [
+     "red",
+     "nora",
+     "w1",
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ],
+     "hide": "w6"
+    },
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ],
+     "hide": "w6"
+    },
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": "w6",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      -1.9,
+      2.5,
+      6.6
+     ]
+    },
+    {
+     "text": "2 HEARTS",
+     "hearts": 2,
+     "empty": 1,
+     "show": "w6",
+     "size": 0.45,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "pos": [
+      1.9,
+      2.5,
+      6.6
+     ]
+    }
+   ],
+   "not_shown": {
+    "gave": "the heart moves from his meter to Nora's on the signs"
+   },
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Now I'm down to one again.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": "w4",
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "red"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "But this time, the whole class walks next to me.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -6,
+     1.0,
+     90
+    ],
+    "nora": [
+     -6,
+     4.8,
+     90
+    ],
+    "kai": [
+     -6,
+     -2.8,
+     90
+    ],
+    "lily": [
+     -9.6,
+     2.9,
+     90
+    ],
+    "zoe": [
+     -9.6,
+     -0.9,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      3,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      3,
+      4.8
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      3,
+      -2.8
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      -0.6000000000000001,
+      2.9
+     ],
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "to": [
+      -0.6000000000000001,
+      -0.9
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0,
+     "size": 0.5,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "red"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 140,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Who would walk next to you?",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      0,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      30
+     ],
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 HEARTS",
+     "hearts": 1,
+     "empty": 2,
+     "show": 0,
+     "size": 0.55,
+     "color": "#ef2b3c",
+     "sfx": "ui_pop",
+     "over": "red"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}
