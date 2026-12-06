@@ -1,0 +1,17 @@
+{
+  "boom":    { "skin": "#e0ac84", "hair": { "style": "spikyTop", "color": "#3a2618" },
+               "outfit": { "torso": { "kind": "varsity", "color": "#2fa34a", "strip": "#f4f2ee", "trim": "#1d6a30" },
+                           "sleeves": { "color": "#2fa34a" }, "legs": { "color": "#2b3a67", "shoes": "#141826" } } },
+  "mom":     { "skin": "#d9a27a", "hair": { "style": "bob", "color": "#6a3a22" },
+               "outfit": { "torso": { "kind": "coat", "color": "#7a4a9a", "trim": "#e8d8f0" },
+                           "sleeves": { "color": "#7a4a9a" }, "legs": { "color": "#4a3a50", "shoes": "#f2f0ee" } } },
+  "teacher": { "skin": "#b98562", "hair": { "style": "sidePart", "color": "#1c1a1a" },
+               "outfit": { "torso": { "kind": "plaid", "color": "#2a6f9a", "color2": "#143a58" },
+                           "sleeves": { "color": "#2a6f9a" }, "legs": { "color": "#2b2726" } } },
+  "grandpa": { "skin": "#f0d0b0", "hair": { "style": "bald", "color": "#e6e2da" },
+               "outfit": { "torso": { "kind": "stripes", "color": "#8a5a3a", "color2": "#e8d8b8", "bands": 6 },
+                           "sleeves": { "color": "#8a5a3a" }, "legs": { "color": "#5a4a3a", "shoes": "#2a2220" } } },
+  "pal":     { "skin": "#8a5a3a", "hair": { "style": "curly", "color": "#1c1a1a" },
+               "outfit": { "torso": { "kind": "plain", "color": "#e8e4dc" },
+                           "sleeves": { "color": "#e8e4dc", "length": 0.4 }, "legs": { "color": "#3a3a3a", "length": 0.6 } } }
+}
