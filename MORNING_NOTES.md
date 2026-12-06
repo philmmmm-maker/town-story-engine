@@ -10,8 +10,9 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 6 | Thirteen O'Clock | `thirteen_preview.mp4` | 31 s |
 | 7 | Liar's Floor | `liars_floor_preview.mp4` | 29 s |
 | 8 | Float | `float_grandma_preview.mp4` | 26 s |
+| 9 | Float, part 2 | `float_part2_preview.mp4` | 22 s |
 
-The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md).
+The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
 ## Please check
 - **Listen to each one.** I can't hear audio, so I don't know how the voice and music sound.
@@ -30,6 +31,7 @@ The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, flo
   "Mom, can we buy—".
 
 ## New things I added to the video maker
+- Fixed the free voice cutting off the end of long scripts (it now speaks one sentence at a time).
 - Heart meters on signs (red hearts, grey empty hearts) that can shake.
 - New props: a birthday cake with number candles, a pile of birthday cards, and a broken school window.
 
