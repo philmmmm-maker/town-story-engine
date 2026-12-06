@@ -781,6 +781,7 @@
      "text": "9,000",
      "show": "w3",
      "size": 1.0,
+     "z": 8.2,
      "over": "mayor",
      "color": "#22c55e"
     }
@@ -1665,63 +1666,31 @@
    "set": "baseplate_night",
    "place": {
     "red": [
-     -2.5,
+     0,
      3,
-     20
+     0
     ]
    },
    "do": [
     {
      "who": "red",
-     "do": "point",
-     "xy": [
-      1.5,
-      3
-     ],
+     "do": "face",
      "face": "shock",
      "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w4"
     }
    ],
    "signs": [
     {
-     "text": "9",
+     "text": "9 9 9 9",
      "show": "w4",
-     "size": 1.4,
-     "pos": [
-      0,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "9",
-     "show": "w4+0.1",
-     "size": 1.4,
-     "pos": [
-      1.2,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "9",
-     "show": "w4+0.2",
-     "size": 1.4,
-     "pos": [
-      2.4,
-      3,
-      5
-     ]
-    },
-    {
-     "text": "9",
-     "show": "w4+0.3",
-     "size": 1.4,
-     "pos": [
-      3.6,
-      3,
-      5
-     ]
+     "size": 1.1,
+     "over": "red",
+     "color": "#facc15"
     }
    ],
    "life": [
@@ -1730,10 +1699,7 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0.5,
-      "y": 3
-     },
+     "on": "red",
      "size": "medium",
      "height": "chest",
      "az": 0,
@@ -1862,7 +1828,7 @@
     {
      "text": "9,999,999",
      "show": 0,
-     "size": 1.3,
+     "size": 1.0,
      "over": "red",
      "color": "#22c55e"
     }
@@ -1881,7 +1847,7 @@
    "shots": [
     {
      "on": "red",
-     "size": "medium",
+     "size": "close",
      "height": "chest",
      "az": 0,
      "at": 0
