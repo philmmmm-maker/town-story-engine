@@ -1,0 +1,892 @@
+{
+ "cast": {
+  "kid": "red",
+  "dad": "dad",
+  "mom": "mom",
+  "kai": "kai",
+  "mia": "mia",
+  "milo": "milo"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "kid": [
+     -9,
+     2.0,
+     -90
+    ],
+    "kai": [
+     3.5,
+     1.5,
+     -15
+    ],
+    "mia": [
+     7.0,
+     0.5,
+     -30
+    ],
+    "milo": [
+     -1.0,
+     0.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "run",
+     "to": [
+      -4.5,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "turn",
+     "yaw": 0,
+     "at": 0.9
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "80%",
+     "over": "kai",
+     "show": 0,
+     "size": 0.42,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "64%",
+     "over": "mia",
+     "show": 0,
+     "size": 0.42,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "35%",
+     "over": "milo",
+     "show": 0,
+     "size": 0.42,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "100%",
+     "over": "kid",
+     "show": 0.9,
+     "size": 0.42,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "In this town, everyone has a battery over their head."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kid": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "over": "kid",
+     "show": 0,
+     "size": 0.5,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kid",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Mine is always full."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": 0,
+     "nod": 1,
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.5,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      99
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "My dad's is always at one percent."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "fall",
+     "face": "sleep",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.42,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w3"
+    }
+   ],
+   "text": "He falls asleep everywhere."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -4,
+     -10,
+     0
+    ],
+    "mom": [
+     0,
+     -10,
+     0
+    ],
+    "kid": [
+     8,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "sit",
+     "on": "chair3",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "sit",
+     "on": "chair5",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": 0,
+     "nod": 12,
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.42,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "At dinner."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": 0,
+     "nod": 12,
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.42,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     "w1",
+     0.3
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ],
+   "text": "In the driveway."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ],
+    "kai": [
+     -3.8,
+     1.0,
+     30
+    ],
+    "mia": [
+     4.6,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.42,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Even standing up."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "kid": [
+     -1.5,
+     0.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "sleep",
+     "x": -1.5,
+     "y": 0.0,
+     "z": 0.1,
+     "yaw": 90,
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "over": "kid",
+     "show": 0,
+     "size": 0.42,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 0.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Tonight, I found out why."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "kid": [
+     -1.5,
+     0.0,
+     0
+    ],
+    "dad": [
+     2.6,
+     0.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "sleep",
+     "x": -1.5,
+     "y": 0.0,
+     "z": 0.1,
+     "yaw": 90,
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "over": "kid",
+     "show": 0,
+     "size": 0.42,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "1%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.42,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "hide": "w10"
+    },
+    {
+     "text": "0%",
+     "over": "dad",
+     "show": "w10",
+     "size": 0.42,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "shake": [
+      "w10",
+      "w12"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w10",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.6,
+      "y": 0.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.6,
+      "y": 0.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w8"
+    }
+   ],
+   "text": "While I slept, he held my hand, and his battery went into mine."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -4,
+     -10,
+     0
+    ],
+    "kid": [
+     -12.0,
+     -9.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "walk",
+     "to": [
+      -8.2,
+      -9.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "give",
+     "to": "dad",
+     "item": "mug",
+     "at": "w8"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "over": "kid",
+     "show": 0,
+     "size": 0.42,
+     "color": "#4ade80",
+     "sfx": "ui_pop",
+     "hide": "w9"
+    },
+    {
+     "text": "50%",
+     "over": "kid",
+     "show": "w9",
+     "size": 0.42,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.42,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "hide": "w9"
+    },
+    {
+     "text": "50%",
+     "over": "dad",
+     "show": "w9",
+     "size": 0.42,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -6.1,
+      "y": -9.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "So this morning, I held his hand, and gave some back."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "kid": [
+     -2.0,
+     1.5,
+     15
+    ],
+    "dad": [
+     2.0,
+     1.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "point",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "50%",
+     "over": "kid",
+     "show": 0,
+     "size": 0.42,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "50%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.42,
+     "color": "#facc15",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "What does your battery say?"
+  }
+ ]
+}
