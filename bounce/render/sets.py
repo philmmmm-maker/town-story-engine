@@ -1146,8 +1146,6 @@ def occluder_blocks(g, cam_pos, target):
     d = [target[i] - cam_pos[i] for i in range(3)]
     n = max(1e-6, sum(v * v for v in d) ** 0.5)
     end = [target[i] - d[i] / n * 1.2 for i in range(3)]
-    if all(g["lo"][i] - 1.0 <= target[i] <= g["hi"][i] + 1.0 for i in range(2)):
-        return False                                # the subject sits on it (a bench): keep it
     return _seg_hits_box(cam_pos, end, g["lo"], g["hi"])
 
 
