@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.37,
+  "line": "In this world, a birthday wish only comes true",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 22 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 2.37,
+  "dur": 2.73,
+  "line": "if you blow out every candle in one breath.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_hundred",
+  "t": 5.1,
+  "dur": 1.73,
+  "line": "Grandpa turned one hundred today.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_candles",
+  "t": 6.83,
+  "dur": 1.17,
+  "line": "One hundred candles.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 5,
+  "id": "05_bonfire",
+  "t": 8,
+  "dur": 1.8,
+  "line": "The cake was basically a bonfire.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 6,
+  "id": "06_blew",
+  "t": 9.8,
+  "dur": 1.77,
+  "line": "He took a huge breath, and blew.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 7,
+  "id": "07_out",
+  "t": 11.57,
+  "dur": 1.23,
+  "line": "Ninety nine went out.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_lit",
+  "t": 12.8,
+  "dur": 1.07,
+  "line": "One stayed lit.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_gasp",
+  "t": 13.87,
+  "dur": 1.07,
+  "line": "Everyone gasped.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_leaned",
+  "t": 14.93,
+  "dur": 1.27,
+  "line": "Then my little brother leaned in",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 11,
+  "id": "11_last",
+  "t": 16.2,
+  "dur": 1.6,
+  "line": "and blew out the last one.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 12,
+  "id": "12_true",
+  "t": 17.8,
+  "dur": 1.47,
+  "line": "Grandpa's wish came true.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 13,
+  "id": "13_second",
+  "t": 19.27,
+  "dur": 1.53,
+  "line": "He wished for a second cake.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 14,
+  "id": "14_you",
+  "t": 20.8,
+  "dur": 1.97,
+  "line": "What would you wish for?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ }
+]
