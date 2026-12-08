@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 1.43,
+  "line": "In this town, if you tell a lie,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 19 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_legs",
+  "t": 1.43,
+  "dur": 1.6,
+  "line": "your pants catch on fire.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_nobody",
+  "t": 3.03,
+  "dur": 1.17,
+  "line": "So nobody lies.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 4,
+  "id": "04_vase",
+  "t": 4.2,
+  "dur": 2.23,
+  "line": "Until my brother broke Mom's favorite vase.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_asked",
+  "t": 6.43,
+  "dur": 1.23,
+  "line": "Mom asked who did it.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 6,
+  "id": "06_cat",
+  "t": 7.67,
+  "dur": 1.07,
+  "line": "He said, the cat.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 7,
+  "id": "07_whoosh",
+  "t": 8.73,
+  "dur": 0.67,
+  "line": "Whoosh.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_campfire",
+  "t": 9.4,
+  "dur": 1.87,
+  "line": "His pants lit up like a campfire.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 9,
+  "id": "09_ran",
+  "t": 11.27,
+  "dur": 1.07,
+  "line": "He ran straight to the river",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 10,
+  "id": "10_jumped",
+  "t": 12.33,
+  "dur": 1.1,
+  "line": "and jumped in.",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 11,
+  "id": "11_stood",
+  "t": 13.43,
+  "dur": 1.8,
+  "line": "Mom just stood there, holding the cat.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 12,
+  "id": "12_nothing",
+  "t": 15.23,
+  "dur": 1.23,
+  "line": "The cat said nothing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 13,
+  "id": "13_smart",
+  "t": 16.47,
+  "dur": 0.87,
+  "line": "Smart cat.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 14,
+  "id": "14_you",
+  "t": 17.33,
+  "dur": 2.23,
+  "line": "Have you ever told a lie?",
+  "look": "DAY_SUN",
+  "set": "waterStreet",
+  "camera": "close-up, push-in 7 %"
+ }
+]
