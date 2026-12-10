@@ -1,0 +1,690 @@
+{
+ "cast": {
+  "me": "ben",
+  "kai": "kai",
+  "mia": "mia",
+  "lily": "lily",
+  "principal": "principal"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ],
+    "mia": [
+     -4.0,
+     0.5,
+     25
+    ],
+    "lily": [
+     4.0,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": 0.2
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRRR",
+     "over": "me",
+     "show": 0,
+     "size": 0.7,
+     "color": "#fb923c",
+     "z": 6.6,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.2
+     ]
+    },
+    {
+     "text": "grr",
+     "over": "mia",
+     "show": "w8",
+     "size": 0.35,
+     "color": "#facc15",
+     "z": 6.6,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "me",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w7"
+    }
+   ],
+   "text": "In this town, when your stomach growls, words pop out of it."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Mine is the loudest at school."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -5.6,
+     1.5,
+     0
+    ],
+    "me": [
+     -1.6,
+     1.5,
+     0
+    ],
+    "mia": [
+     2.4,
+     1.5,
+     0
+    ],
+    "lily": [
+     6.2,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRRR",
+     "over": "me",
+     "show": "w6",
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 6.6,
+     "sfx": "ui_pop",
+     "shake": [
+      "w6",
+      "w6+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thunder",
+     "w6",
+     0.25
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.2,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ],
+   "text": "In line this morning, it said GRRR."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -5.6,
+     1.5,
+     0
+    ],
+    "me": [
+     -1.6,
+     1.5,
+     0
+    ],
+    "mia": [
+     2.4,
+     1.5,
+     0
+    ],
+    "lily": [
+     6.2,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "turn",
+     "yaw": 70,
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "turn",
+     "yaw": -70,
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "turn",
+     "yaw": -60,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "blushing",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "GRRR",
+     "over": "me",
+     "show": 0,
+     "size": 0.45,
+     "color": "#fb923c",
+     "z": 6.6,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.2,
+      "y": 1.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Everyone turned around."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "blushing",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FEED ME",
+     "over": "me",
+     "show": "w3",
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 6.6,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Then it said FEED ME."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "principal": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Even the principal laughed."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "tray",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "YES",
+     "over": "me",
+     "show": "w4",
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "So I opened my lunch right there."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "blushing",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "ME TOO",
+     "over": "kai",
+     "show": "w4",
+     "size": 0.55,
+     "color": "#facc15",
+     "z": 6.6,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Then Kai's stomach said ME TOO."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     -2.6,
+     1.0,
+     90
+    ],
+    "kai": [
+     2.6,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "give",
+     "to": "kai",
+     "item": "pizza_slice",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Now we share lunch every day."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     -2.4,
+     1.0,
+     0
+    ],
+    "kai": [
+     2.4,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "YUM",
+     "over": "me",
+     "show": "w3",
+     "size": 0.4,
+     "color": "#4ade80",
+     "z": 6.6,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "YUM",
+     "over": "kai",
+     "show": "w3",
+     "size": 0.4,
+     "color": "#4ade80",
+     "z": 6.6,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "What would your stomach say?"
+  }
+ ]
+}
