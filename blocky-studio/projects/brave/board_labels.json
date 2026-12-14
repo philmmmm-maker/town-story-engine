@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.63,
+  "line": "In this town, when you're brave, your hair catches fire.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_brave",
+  "t": 2.63,
+  "dur": 2.2,
+  "line": "Not hurting fire. Brave fire.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_spark",
+  "t": 4.83,
+  "dur": 2.13,
+  "line": "My brother has never even had a spark.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_scared",
+  "t": 6.97,
+  "dur": 1.33,
+  "line": "He's scared of everything.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 5,
+  "id": "05_spiders",
+  "t": 8.3,
+  "dur": 0.8,
+  "line": "Spiders.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 6,
+  "id": "06_dark",
+  "t": 9.1,
+  "dur": 0.77,
+  "line": "The dark.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 7,
+  "id": "07_dog",
+  "t": 9.87,
+  "dur": 1.1,
+  "line": "Grandpa's dog.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 8,
+  "id": "08_dropped",
+  "t": 10.97,
+  "dur": 2.47,
+  "line": "Then yesterday, a little girl dropped her ice cream",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 9,
+  "id": "09_front",
+  "t": 13.43,
+  "dur": 1.8,
+  "line": "right in front of that dog.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_stepped",
+  "t": 15.23,
+  "dur": 1.63,
+  "line": "My brother stepped in front of her.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 11,
+  "id": "11_whoosh",
+  "t": 16.87,
+  "dur": 0.63,
+  "line": "Whoosh.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 12,
+  "id": "12_torch",
+  "t": 17.5,
+  "dur": 1.5,
+  "line": "His hair lit up like a torch.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 13,
+  "id": "13_licked",
+  "t": 19,
+  "dur": 1.37,
+  "line": "The dog just licked him.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 14,
+  "id": "14_you",
+  "t": 20.37,
+  "dur": 2.53,
+  "line": "What would make your hair catch fire?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ }
+]
