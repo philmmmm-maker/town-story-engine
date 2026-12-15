@@ -1,0 +1,664 @@
+{
+ "cast": {
+  "me": "red",
+  "kai": "kai",
+  "mia": "mia",
+  "sis": "ivy",
+  "dad": "dad",
+  "mom": "mom",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -4.6,
+     1.0,
+     25
+    ],
+    "me": [
+     0,
+     2.0,
+     0
+    ],
+    "mia": [
+     4.6,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "HUNGRY",
+     "over": "kai",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "text": "WHAT?!",
+     "over": "me",
+     "show": 0.15,
+     "size": 0.55,
+     "color": "#f8fafc",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.15,
+      1.1
+     ]
+    },
+    {
+     "text": "BORED",
+     "over": "mia",
+     "show": 0.3,
+     "size": 0.45,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.3,
+      1.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "In this town, your thoughts float over your head."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -2.0,
+     2.0,
+     30
+    ],
+    "mia": [
+     2.0,
+     2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -2.0,
+      2.0
+     ],
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "I ATE YOUR CAKE",
+     "over": "kai",
+     "show": "w2",
+     "size": 0.35,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "So nobody can keep a secret."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "PIZZA",
+     "over": "sis",
+     "show": "w3",
+     "size": 0.55,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My sister's said PIZZA all day."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": 0,
+     "nod": 12,
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NAP",
+     "over": "dad",
+     "show": "w2",
+     "size": 0.55,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Dad's said NAP."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "HELP?",
+     "over": "mom",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then Mom asked who wants to help clean."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -4,
+     -10,
+     0
+    ],
+    "sis": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "chair4",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "NOPE",
+     "over": "dad",
+     "show": "w2",
+     "size": 0.5,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    },
+    {
+     "text": "NOPE",
+     "over": "sis",
+     "show": "w2",
+     "size": 0.5,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -10
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Everyone's said NOPE."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Except Grandma."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandma": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOKIES",
+     "over": "grandma",
+     "show": "w2",
+     "size": 0.55,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Hers said COOKIES."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "sis": [
+     -2.2,
+     -2.0,
+     20
+    ],
+    "grandma": [
+     2.2,
+     -2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w6"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOKIES",
+     "over": "grandma",
+     "show": 0,
+     "size": 0.4,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "YUM",
+     "over": "sis",
+     "show": "w8",
+     "size": 0.4,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "She cleaned the whole house, then gave us all cookies."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOKIES",
+     "over": "grandma",
+     "show": 0,
+     "size": 0.5,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "What would yours say right now?"
+  }
+ ]
+}

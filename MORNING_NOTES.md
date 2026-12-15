@@ -23,6 +23,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 19 | Signal | `signal_preview.mp4` | 19 s |
 | 20 | Lie Counter | `liecount_preview.mp4` | 18 s |
 | 21 | Superpower | `superpower_preview.mp4` | 18 s |
+| 22 | Thoughts | `thoughts_preview.mp4` | 16 s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
