@@ -1,0 +1,921 @@
+{
+ "cast": {
+  "me": "red",
+  "sis": "ivy",
+  "kai": "kai",
+  "milo": "milo"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -7,
+     2.0,
+     90
+    ],
+    "milo": [
+     7,
+     2.0,
+     -90
+    ],
+    "me": [
+     -6.5,
+     -1.0,
+     20
+    ],
+    "sis": [
+     6.5,
+     -1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      -1.8,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "run",
+     "to": [
+      1.8,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 1.2
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 1.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "FULL",
+     "over": "kai",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "FULL",
+     "over": "milo",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0 BARS",
+     "over": "me",
+     "show": 0,
+     "size": 0.35,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0 BARS",
+     "over": "sis",
+     "show": 0,
+     "size": 0.35,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "In this town, everyone has signal bars over their head."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -2.2,
+     2.0,
+     20
+    ],
+    "milo": [
+     2.2,
+     2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "wave",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FULL",
+     "over": "kai",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "FULL",
+     "over": "milo",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w5",
+     0.3
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Full bars means you're really close with someone."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     -2.6,
+     2.0,
+     -30
+    ],
+    "sis": [
+     2.6,
+     2.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "keep": true
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 BARS",
+     "over": "me",
+     "show": "w5",
+     "size": 0.45,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0 BARS",
+     "over": "sis",
+     "show": "w5",
+     "size": 0.45,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "My sister and I have zero bars."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": 0,
+     "nod": 15,
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 BARS",
+     "over": "sis",
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ],
+   "text": "She's always on her phone."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     20
+    ],
+    "sis": [
+     2.6,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "phone",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "sis",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 BARS",
+     "over": "me",
+     "show": 0,
+     "size": 0.35,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0 BARS",
+     "over": "sis",
+     "show": 0,
+     "size": 0.35,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "thunder",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then last night, the power went out."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "sis": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 BARS",
+     "over": "sis",
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef4444",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "No phone."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     0,
+     2.5,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "console",
+     "pos": [
+      0,
+      -2.0
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "No TV."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "sis": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "card_pile",
+     "pos": [
+      0,
+      -0.9
+     ],
+     "scale": 0.55
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 BARS",
+     "over": "me",
+     "show": 0,
+     "size": 0.28,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "z": 5.2
+    },
+    {
+     "text": "0 BARS",
+     "over": "sis",
+     "show": 0,
+     "size": 0.28,
+     "color": "#ef4444",
+     "sfx": "ui_pop",
+     "z": 5.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "So we sat on the floor and played cards."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "sis": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "card_pile",
+     "pos": [
+      0,
+      -0.9
+     ],
+     "scale": 0.55
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 BAR",
+     "over": "sis",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "z": 5.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ],
+   "text": "One bar."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "sis": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "card_pile",
+     "pos": [
+      0,
+      -0.9
+     ],
+     "scale": 0.55
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 BARS",
+     "over": "me",
+     "show": 0,
+     "size": 0.45,
+     "color": "#facc15",
+     "sfx": "ui_pop",
+     "z": 5.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ],
+   "text": "Two bars."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "sis": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "card_pile",
+     "pos": [
+      0,
+      -0.9
+     ],
+     "scale": 0.55
+    }
+   ],
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "FULL",
+     "over": "me",
+     "show": "w2",
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop",
+     "z": 5.2
+    },
+    {
+     "text": "FULL",
+     "over": "sis",
+     "show": "w2",
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop",
+     "z": 5.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "By morning, full bars."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     -1.9,
+     2.0,
+     15
+    ],
+    "sis": [
+     1.9,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "wave",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FULL",
+     "over": "me",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "FULL",
+     "over": "sis",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Who do you have full bars with?"
+  }
+ ]
+}
