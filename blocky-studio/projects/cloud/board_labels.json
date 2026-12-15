@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 1.57,
+  "line": "In this town, when you get angry,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 2,
+  "id": "02_grows",
+  "t": 1.57,
+  "dur": 2.2,
+  "line": "a rain cloud grows over your head.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_checkers",
+  "t": 3.77,
+  "dur": 1.5,
+  "line": "My brother lost at checkers.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 4,
+  "id": "04_tiny",
+  "t": 5.27,
+  "dur": 0.97,
+  "line": "Tiny cloud.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 5,
+  "id": "05_again",
+  "t": 6.23,
+  "dur": 0.93,
+  "line": "He lost again.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 6,
+  "id": "06_bigger",
+  "t": 7.17,
+  "dur": 0.93,
+  "line": "Bigger cloud.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_dessert",
+  "t": 8.1,
+  "dur": 1.57,
+  "line": "Then Mom said, no dessert.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 8,
+  "id": "08_thunder",
+  "t": 9.67,
+  "dur": 0.7,
+  "line": "Thunder.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_soaked",
+  "t": 10.37,
+  "dur": 0.93,
+  "line": "He was soaked.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 10,
+  "id": "10_grandpa",
+  "t": 11.3,
+  "dur": 2.23,
+  "line": "So Grandpa played him, and lost on purpose.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 11,
+  "id": "11_vanished",
+  "t": 13.53,
+  "dur": 1.37,
+  "line": "The cloud just vanished.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 12,
+  "id": "12_you",
+  "t": 14.9,
+  "dur": 2.4,
+  "line": "What makes your cloud go away?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ }
+]
