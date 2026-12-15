@@ -1,6 +1,6 @@
 // Clothing is flat print on the boxes: canvas textures for the torso front, torso sides/back, sleeves and legs.
 import * as THREE from "three";
-import { drawFace, EXPRESSIONS, faceKey, type FaceOpts } from "./faces";
+import { drawCheeks, drawFace, EXPRESSIONS, faceKey, type FaceOpts } from "./faces";
 
 export type TorsoPrint =
   | { kind: "plain"; color: string }
@@ -121,14 +121,19 @@ export const headTexture = (skin: string, expression: string, opts?: FaceOpts) =
     for (let x = 0; x < 1024; x += 4) { const ang = Math.abs((x / 1024 - 0.5) * Math.PI * 2), k = Math.min(1, Math.max(0, (ang - 0.75) / 1.3)); g.fillStyle = `rgba(70,30,22,${(0.3 * k * k).toFixed(3)})`; g.fillRect(x, 0, 4, 512); }
     const top = g.createLinearGradient(0, 0, 0, 150); top.addColorStop(0, "rgba(60,25,18,0.34)"); top.addColorStop(1, "rgba(60,25,18,0)"); g.fillStyle = top; g.fillRect(0, 0, 1024, 150);
     const chin = g.createLinearGradient(0, 430, 0, 512); chin.addColorStop(0, "rgba(60,25,18,0)"); chin.addColorStop(1, "rgba(60,25,18,0.36)"); g.fillStyle = chin; g.fillRect(0, 430, 1024, 82);
-    const F = 512, face = document.createElement("canvas");
-    face.width = face.height = F;
-    drawFace(face.getContext("2d")!, F, spec, opts);
-    // columns covering angles -80..80 degrees around the front
-    for (let x = 0; x < 1024; x++) {
-      const ang = (x / 1024 - 0.5) * Math.PI * 2;
-      if (Math.abs(ang) > 1.4) continue;
-      const sx = (0.5 + Math.sin(ang) / 2) * F;
-      g.drawImage(face, sx, 0, 1, F, x, 0, 1, 512);
-    }
+    wrapFace(g, (f, F) => drawFace(f, F, spec, opts));
   });
+/** paint a square face drawing around the head: columns covering angles -80..80 degrees around the front */
+const wrapFace = (g: CanvasRenderingContext2D, draw: (f: CanvasRenderingContext2D, F: number) => void) => {
+  const F = 512, face = document.createElement("canvas");
+  face.width = face.height = F;
+  draw(face.getContext("2d")!, F);
+  for (let x = 0; x < 1024; x++) {
+    const ang = (x / 1024 - 0.5) * Math.PI * 2;
+    if (Math.abs(ang) > 1.4) continue;
+    const sx = (0.5 + Math.sin(ang) / 2) * F;
+    g.drawImage(face, sx, 0, 1, F, x, 0, 1, 512);
+  }
+};
+/** glow map for the blush faces: black head, lit cheeks */
+export const cheekGlowTexture = () => tex("cheekglow", 1024, 512, (g) => { g.fillStyle = "#000"; g.fillRect(0, 0, 1024, 512); wrapFace(g, drawCheeks); });

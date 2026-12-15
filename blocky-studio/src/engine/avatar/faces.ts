@@ -4,7 +4,7 @@
 export type Eyes = "open" | "closedWavy" | "arcs" | "hollow" | "halfLid" | "chevron" | "dots" | "lines";
 export type Brows = "none" | "angry" | "worried" | "oneArch";
 export type Mouth = "smallD" | "bigD" | "frown" | "dash" | "smirk" | "grit" | "teethGrid" | "zigzag" | "smileU" | "wideU" | "o" | "scream" | "wavy";
-export type FaceSpec = { eyes: Eyes; brows?: Brows; mouth: Mouth; look?: [number, number]; cheeks?: boolean };
+export type FaceSpec = { eyes: Eyes; brows?: Brows; mouth: Mouth; look?: [number, number]; cheeks?: boolean; glow?: number };
 /** per-frame changes laid over an expression: a talking mouth, a blink, where the eyes look */
 export type FaceOpts = { mouth?: Mouth; blink?: boolean; look?: [number, number] };
 const LOCKED_MOUTHS: Mouth[] = ["scream", "grit", "teethGrid", "zigzag"]; // too specific to be replaced by a talking mouth
@@ -30,6 +30,8 @@ export const EXPRESSIONS: Record<string, FaceSpec> = {
   dotSmile: { eyes: "dots", mouth: "wideU" }, // E16
   eyesClosedTalk: { eyes: "lines", mouth: "smallD" },
   mouthSmall: { eyes: "open", mouth: "o" },
+  blush: { eyes: "arcs", mouth: "wideU", glow: 1.2 }, // glowing pink cheeks (light-bulb blush)
+  blushHot: { eyes: "closedWavy", mouth: "bigD", glow: 3 },
 };
 
 const INK = "#0b0b0b";
@@ -142,8 +144,15 @@ export const drawFace = (g: CanvasRenderingContext2D, S: number, base: FaceSpec,
       g.fillStyle = INK; break;
     }
   }
+  if (spec.glow) drawCheeks(g, S);
   if (spec.cheeks) {
     g.beginPath(); g.arc(P(0.3), P(0.8), P(0.035), Math.PI * 0.6, Math.PI * 1.4); g.stroke();
     g.beginPath(); g.arc(P(0.7), P(0.8), P(0.035), -Math.PI * 0.4, Math.PI * 0.4); g.stroke();
   }
+};
+
+/** the pink glowing cheeks of the blush faces (also drawn alone as the head's glow map) */
+export const drawCheeks = (g: CanvasRenderingContext2D, S: number) => {
+  g.fillStyle = "#ff4f8a";
+  for (const u of [0.2, 0.8]) { g.beginPath(); g.arc(u * S, 0.7 * S, 0.09 * S, 0, Math.PI * 2); g.fill(); }
 };
