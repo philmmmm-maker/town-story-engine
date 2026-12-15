@@ -203,7 +203,7 @@ vfx.add("fireballs", (p, seed) => {
   const hot = new THREE.Color("#ffd27a"), mid = new THREE.Color("#e0723b"), end = new THREE.Color("#3a1a12");
   const posAt = (i: number, f: number, out: THREE.Vector3) => {
     // launch k of ball i happens at frame k * every * count + i * every (+ jitter); position restarts at each launch
-    const cycle = every * count, t0 = i * every + hash01(i, seed) * every * 0.6;
+    const cycle = every * count, t0 = p.delay !== undefined ? p.delay + i * every : i * every + hash01(i, seed) * every * 0.6;   // delay: exact first launch, no jitter
     const k = Math.floor((f - t0) / cycle), age = f - t0 - k * cycle;
     const j = (a: number) => (hash01(i * 31 + k * 7 + a, seed) - 0.5) * 2;
     out.set(from[0] + j(1) * spread[0] + vel[0] * age, from[1] + j(2) * spread[1] + vel[1] * age, from[2] + j(3) * spread[2] + vel[2] * age);
