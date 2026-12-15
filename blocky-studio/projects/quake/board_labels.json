@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3,
+  "line": "In this town, when your tummy rumbles, the whole town shakes.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_skipped",
+  "t": 3,
+  "dur": 1.43,
+  "line": "My brother skipped breakfast.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 3,
+  "id": "03_rumble1",
+  "t": 4.43,
+  "dur": 0.73,
+  "line": "Rumble.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_dishes",
+  "t": 5.17,
+  "dur": 0.97,
+  "line": "The dishes shook.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_rumble2",
+  "t": 6.13,
+  "dur": 0.73,
+  "line": "Rumble.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_tea",
+  "t": 6.87,
+  "dur": 1.4,
+  "line": "Grandpa spilled his tea.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_pizza",
+  "t": 8.27,
+  "dur": 1.23,
+  "line": "Then he smelled pizza.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 8,
+  "id": "08_quake",
+  "t": 9.5,
+  "dur": 0.83,
+  "line": "Earthquake.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 14 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_throw",
+  "t": 10.33,
+  "dur": 1.43,
+  "line": "Mom threw him a sandwich.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_stopped",
+  "t": 11.77,
+  "dur": 1.1,
+  "line": "Everything stopped.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 11,
+  "id": "11_always",
+  "t": 12.87,
+  "dur": 1.23,
+  "line": "Always eat breakfast.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 12,
+  "id": "12_you",
+  "t": 14.1,
+  "dur": 2.17,
+  "line": "What is your tummy saying?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ }
+]
