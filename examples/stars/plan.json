@@ -1,0 +1,656 @@
+{
+ "cast": {
+  "grandpa": "gary",
+  "dad": "dad",
+  "mom": "mom",
+  "sis": "lily"
+ },
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "jump",
+     "height": 3.0,
+     "at": 0.1
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "joy",
+     "at": 0.1
+    },
+    {
+     "who": "grandpa",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "7 STARS",
+     "over": "grandpa",
+     "show": 0.2,
+     "size": 0.6,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.2,
+      1.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.2,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandpa",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "grandpa",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    }
+   ],
+   "text": "In this town, a score pops over your head after every bite."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Dad made pancakes."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "sad",
+     "at": 0.2
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 STARS",
+     "over": "grandpa",
+     "show": 0.1,
+     "size": 0.6,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.1,
+      0.7
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandpa",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Two stars."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Mom made soup."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 STARS",
+     "over": "grandpa",
+     "show": 0.1,
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.1,
+      0.7
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandpa",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Three stars."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "sis": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "tray",
+     "at": "w4"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then my little sister made a sandwich."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "sis": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "PEANUT BUTTER",
+     "over": "sis",
+     "show": 0,
+     "size": 0.4,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w2"
+    },
+    {
+     "text": "PICKLES",
+     "over": "sis",
+     "show": "w2",
+     "size": 0.45,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w4"
+    },
+    {
+     "text": "KETCHUP",
+     "over": "sis",
+     "show": "w4",
+     "size": 0.45,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Peanut butter, pickles and ketchup."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -2.4,
+     -1.0,
+     15
+    ],
+    "mom": [
+     2.4,
+     -1.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "at": 0.1
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "at": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": -1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Everyone held their breath."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w1"
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandpa",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Grandpa took a bite."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 STARS",
+     "over": "grandpa",
+     "show": 0.05,
+     "size": 0.7,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.05,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.05,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "grandpa",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Ten stars."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     -4,
+     -10,
+     0
+    ],
+    "sis": [
+     -0.4,
+     -9.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 STARS",
+     "over": "grandpa",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2.4,
+      "y": -9.6
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Now Grandpa only eats her sandwiches."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "wave",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "What would you cook?"
+  }
+ ]
+}
