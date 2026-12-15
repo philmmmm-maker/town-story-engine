@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.6,
+  "line": "In this town, every time you laugh, a rainbow pops over your head.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_never",
+  "t": 3.6,
+  "dur": 1.43,
+  "line": "My grandma never laughs.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 3,
+  "id": "03_cartoons",
+  "t": 5.03,
+  "dur": 1.13,
+  "line": "Not at cartoons.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_jokes",
+  "t": 6.17,
+  "dur": 1.03,
+  "line": "Not at jokes.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 5,
+  "id": "05_dance",
+  "t": 7.2,
+  "dur": 1.67,
+  "line": "Then Grandpa did a silly dance.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 6,
+  "id": "06_snort",
+  "t": 8.87,
+  "dur": 0.93,
+  "line": "Grandma snorted.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_tiny",
+  "t": 9.8,
+  "dur": 1.43,
+  "line": "A tiny rainbow.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 8,
+  "id": "08_hard",
+  "t": 11.23,
+  "dur": 1.13,
+  "line": "Then she laughed so hard,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_sky",
+  "t": 12.37,
+  "dur": 2.23,
+  "line": "the whole sky turned into rainbows.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 12 %"
+ },
+ {
+  "n": 10,
+  "id": "10_every",
+  "t": 14.6,
+  "dur": 1.7,
+  "line": "Now Grandpa dances every day.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 11,
+  "id": "11_you",
+  "t": 16.3,
+  "dur": 1.93,
+  "line": "What makes you laugh?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium"
+ }
+]
