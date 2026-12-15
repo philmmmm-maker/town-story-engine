@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.57,
+  "line": "In this town, every hiccup blows a giant bubble.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_dinner",
+  "t": 2.57,
+  "dur": 1.53,
+  "line": "My brother got hiccups at dinner.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 3,
+  "id": "03_one",
+  "t": 4.1,
+  "dur": 1.47,
+  "line": "Hic. One bubble.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_two",
+  "t": 5.57,
+  "dur": 1.53,
+  "line": "Hic. Two bubbles.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_hold",
+  "t": 7.1,
+  "dur": 1.4,
+  "line": "Mom said, hold your breath.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 6,
+  "id": "06_held",
+  "t": 8.5,
+  "dur": 0.87,
+  "line": "He held it.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_fifty",
+  "t": 9.37,
+  "dur": 1.6,
+  "line": "Then he hiccuped fifty times.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_filled",
+  "t": 10.97,
+  "dur": 1.77,
+  "line": "The whole kitchen filled with bubbles.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 9,
+  "id": "09_pop",
+  "t": 12.73,
+  "dur": 1.7,
+  "line": "Grandpa popped one with his fork.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 10,
+  "id": "10_best",
+  "t": 14.43,
+  "dur": 1.07,
+  "line": "Best dinner ever.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 11,
+  "id": "11_you",
+  "t": 15.5,
+  "dur": 2.17,
+  "line": "What would your hiccups do?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ }
+]

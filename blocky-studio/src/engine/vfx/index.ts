@@ -14,6 +14,18 @@ export const vfx = new Registry<VfxBuilder>("vfx");
 const hdr = (hex: string, k: number) => new THREE.Color(hex).multiplyScalar(k);
 let DISC: THREE.Texture | null = null;
 const disc = () => (DISC ??= softDiscTexture(128, 0.05));
+/** soap bubble: clear middle, bright rim and a small highlight (steam with bubble: true draws these) */
+let BUBBLE: THREE.Texture | undefined;
+const bubble = () => {
+  if (BUBBLE) return BUBBLE;
+  const S = 128, c = document.createElement("canvas");
+  c.width = c.height = S;
+  const g = c.getContext("2d")!, rim = g.createRadialGradient(S / 2, S / 2, S * 0.3, S / 2, S / 2, S * 0.48);
+  rim.addColorStop(0, "rgba(255,255,255,0.05)"); rim.addColorStop(0.8, "rgba(255,255,255,0.75)"); rim.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = rim; g.fillRect(0, 0, S, S);
+  g.fillStyle = "rgba(255,255,255,0.9)"; g.beginPath(); g.ellipse(S * 0.36, S * 0.32, S * 0.08, S * 0.05, -0.6, 0, Math.PI * 2); g.fill();
+  return (BUBBLE = new THREE.CanvasTexture(c));
+};
 
 /** irregular starburst: a soft core with uneven rays (the reference fireballs and hand fire read as spiky stars) */
 const starTextures: THREE.Texture[] = [];
@@ -285,7 +297,7 @@ vfx.add("steam", (p, seed) => {
   const n = p.count ?? 12, at: [number, number, number] = p.pos ?? [0, 0, 0], spread = p.spread ?? 4, rise = p.rise ?? 6, size = p.size ?? 6, period = p.period ?? 120;
   const g = new THREE.Group(), r = rng(seed);
   const puffs = Array.from({ length: n }, () => {
-    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: disc(), color: p.color ?? "#e6e2de", transparent: true, depthWrite: false, opacity: 0 }));
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: p.bubble ? bubble() : disc(), color: p.color ?? "#e6e2de", transparent: true, depthWrite: false, opacity: 0 }));
     g.add(s);
     return { s, x: (r() - 0.5) * spread, z: (r() - 0.5) * spread, ph: r(), k: 0.7 + r() * 0.6 };
   });
