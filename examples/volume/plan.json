@@ -1,0 +1,549 @@
+{
+ "cast": {
+  "gma": "grandma",
+  "dad": "dad",
+  "bro": "ben",
+  "kai": "kai",
+  "mia": "mia",
+  "teacher": "teacher"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     -5.2,
+     1.0,
+     20
+    ],
+    "dad": [
+     0,
+     2.0,
+     0
+    ],
+    "bro": [
+     5.2,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "jump",
+     "height": 3.0,
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "jump",
+     "height": 2.0,
+     "at": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL 5",
+     "over": "dad",
+     "show": 0,
+     "size": 0.5,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    },
+    {
+     "text": "VOL 2",
+     "over": "gma",
+     "show": 0.2,
+     "size": 0.42,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "VOL 10",
+     "over": "bro",
+     "show": 0.4,
+     "size": 0.42,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.4,
+      1.2
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w6"
+    }
+   ],
+   "text": "In this town, everyone has a volume number over their head."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "wave",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL 2",
+     "over": "gma",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.5"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Grandma is a two."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL 5",
+     "over": "dad",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.5"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Dad is a five."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL 10",
+     "over": "bro",
+     "show": "w5",
+     "size": 0.55,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w5",
+      "w5+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "My little brother is a ten."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ],
+    "kai": [
+     -4.4,
+     0.8,
+     20
+    ],
+    "mia": [
+     4.4,
+     0.8,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL 10",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.4
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "At school, he sneezed."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL 11",
+     "over": "bro",
+     "show": 0,
+     "size": 0.7,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.0,
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Eleven."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -2.6,
+     2.0,
+     15
+    ],
+    "teacher": [
+     0,
+     0.6,
+     0
+    ],
+    "mia": [
+     2.6,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "shock",
+     "at": 0.2
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.4
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Everyone covered their ears."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL 1",
+     "over": "bro",
+     "show": 0,
+     "size": 0.5,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Now he has to whisper."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "wave",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "VOL ?",
+     "over": "bro",
+     "show": 0,
+     "size": 0.5,
+     "color": "#f8fafc",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "What's your volume?"
+  }
+ ]
+}
