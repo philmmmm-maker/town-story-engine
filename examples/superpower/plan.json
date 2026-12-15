@@ -1,0 +1,744 @@
+{
+ "cast": {
+  "me": "red",
+  "kai": "kai",
+  "sis": "ivy",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ],
+    "kai": [
+     -4.6,
+     1.0,
+     25
+    ],
+    "mia": [
+     4.6,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": 0.2
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "over": "me",
+     "show": 0,
+     "size": 0.7,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w7",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "text": "???",
+     "over": "me",
+     "show": "w7",
+     "size": 0.6,
+     "color": "#f8fafc",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w7",
+      "w7+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w7"
+    }
+   ],
+   "text": "In this town, when you turn ten, your superpower appears over your head."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     0,
+     -12.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      0,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SPEED",
+     "over": "kai",
+     "show": "w4",
+     "size": 0.55,
+     "color": "#22d3ee",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0,
+     "follow": true
+    }
+   ],
+   "text": "My best friend got SPEED."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "STRENGTH",
+     "over": "sis",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My sister got STRENGTH."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NAPPING",
+     "over": "me",
+     "show": "w2",
+     "size": 0.55,
+     "color": "#c084fc",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Mine said NAPPING."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kai": [
+     -4.6,
+     1.5,
+     15
+    ],
+    "me": [
+     0,
+     2.0,
+     0
+    ],
+    "sis": [
+     4.6,
+     1.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "NAPPING",
+     "over": "me",
+     "show": 0,
+     "size": 0.4,
+     "color": "#c084fc",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Everyone laughed."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "kai": [
+     2.5,
+     0.5,
+     0
+    ],
+    "mia": [
+     0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.2
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "NAPPING",
+     "over": "me",
+     "show": 0,
+     "size": 0.3,
+     "color": "#c084fc",
+     "z": 5.2,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then came the big sleepover."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "kai": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "mia": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "lie",
+     "x": -3.5,
+     "y": 0.0,
+     "z": 0.1,
+     "yaw": 90,
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Nobody could sleep."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -1.5,
+     0.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "x": -1.5,
+     "y": 0.0,
+     "z": 0.1,
+     "yaw": 90,
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "Zzz",
+     "over": "me",
+     "show": "w3",
+     "size": 0.45,
+     "color": "#f8fafc",
+     "z": 3.0,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 0.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "I fell asleep in two seconds."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "kai": [
+     -3.5,
+     -1.5,
+     0
+    ],
+    "mia": [
+     3.5,
+     -1.5,
+     0
+    ],
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "sleep",
+     "x": -4.5,
+     "y": -1.5,
+     "z": 0.1,
+     "yaw": 90,
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "sleep",
+     "x": 4.5,
+     "y": -1.5,
+     "z": 0.1,
+     "yaw": -90,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NAPPING",
+     "over": "me",
+     "show": 0,
+     "size": 0.4,
+     "color": "#c084fc",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "In the morning, I was the only one awake."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "on": "dining_table",
+     "x": -2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "I got all the cookies."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "wave",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "NAPPING",
+     "over": "me",
+     "show": 0,
+     "size": 0.5,
+     "color": "#c084fc",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "What would your power be?"
+  }
+ ]
+}
