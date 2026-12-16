@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.2,
+  "line": "In this town, when you're late, your shoes leave a trail of fire.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_overslept",
+  "t": 3.2,
+  "dur": 1.23,
+  "line": "My dad overslept.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %, shake"
+ },
+ {
+  "n": 3,
+  "id": "03_car",
+  "t": 4.43,
+  "dur": 1.23,
+  "line": "He ran to the car.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 4,
+  "id": "04_trail1",
+  "t": 5.67,
+  "dur": 0.9,
+  "line": "Fire trail.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 5,
+  "id": "05_keys",
+  "t": 6.57,
+  "dur": 1.43,
+  "line": "He ran back for his keys.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 6,
+  "id": "06_trail2",
+  "t": 8,
+  "dur": 0.9,
+  "line": "Fire trail.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 27 %"
+ },
+ {
+  "n": 7,
+  "id": "07_coffee",
+  "t": 8.9,
+  "dur": 1.43,
+  "line": "He ran back for his coffee.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 8,
+  "id": "08_trail3",
+  "t": 10.33,
+  "dur": 0.9,
+  "line": "Fire trail.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 27 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_stripes",
+  "t": 11.23,
+  "dur": 1.43,
+  "line": "Now our street has racing stripes.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 10,
+  "id": "10_you",
+  "t": 12.67,
+  "dur": 2.23,
+  "line": "Are you ever late?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ }
+]
