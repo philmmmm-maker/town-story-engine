@@ -1,0 +1,649 @@
+{
+ "cast": {
+  "dad": "dad",
+  "mom": "mom",
+  "kid": "mia"
+ },
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -5.0,
+     0.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "run",
+     "to": [
+      0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "pain",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.55,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w5"
+    },
+    {
+     "text": "5%",
+     "over": "dad",
+     "show": "w5",
+     "size": 0.6,
+     "color": "#f87171",
+     "z": 5.6,
+     "sfx": "ui_pop",
+     "shake": [
+      "w5",
+      "w5+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w9"
+    }
+   ],
+   "text": "In this town, a bar over your head shows how hungry you are."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -2.5,
+     -2.0,
+     30
+    ],
+    "kid": [
+     4.0,
+     -2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "walk",
+     "to": [
+      1.0,
+      3.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "sus",
+     "at": 0.3
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -0.7,
+      "y": 0.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    }
+   ],
+   "text": "My dad skipped breakfast."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "50%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Fifty percent."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "dad": [
+     -2.5,
+     -2.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "walk",
+     "to": [
+      1.0,
+      3.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "50%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.45,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -0.7,
+      "y": 0.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    }
+   ],
+   "text": "He skipped lunch."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "teary",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Ten percent."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "eat",
+     "item": "mailbag",
+     "at": 0.1
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.4,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ],
+   "text": "Then he tried to eat the mail."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "fall",
+     "at": 0.15
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.65,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.0,
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Zero."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -2.2,
+     2.0,
+     30
+    ],
+    "dad": [
+     2.2,
+     2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "give",
+     "to": "dad",
+     "item": "pizza_box",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Mom gave him a whole pizza."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "over": "dad",
+     "show": 0,
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.6
+    ],
+    [
+     "hit_soft",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "A hundred percent."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "kid": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0,
+     "until": "w2"
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "kid",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kid",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "When did you last eat?"
+  }
+ ]
+}
