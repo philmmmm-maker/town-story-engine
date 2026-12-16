@@ -1,0 +1,668 @@
+{
+ "cast": {
+  "bro": "theo",
+  "kai": "kai",
+  "mia": "mia",
+  "teacher": "teacher"
+ },
+ "beats": [
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ],
+    "kai": [
+     -4.8,
+     0.0,
+     20
+    ],
+    "mia": [
+     4.8,
+     0.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "jump",
+     "height": 3.0,
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": 0.4
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 99",
+     "over": "bro",
+     "show": 0,
+     "size": 0.55,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "text": "COOL 40",
+     "over": "kai",
+     "show": 0.3,
+     "size": 0.4,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "COOL 55",
+     "over": "mia",
+     "show": 0.4,
+     "size": 0.4,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w6"
+    }
+   ],
+   "text": "In this town, a cool meter floats over your head."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 99",
+     "over": "bro",
+     "show": "w5",
+     "size": 0.5,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w5",
+      "w5+0.5"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My big brother is at ninety nine."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "bro": [
+     0,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "walk",
+     "to": [
+      0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 99",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "He walks into school."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "fall",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 99",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then he trips."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 50",
+     "over": "bro",
+     "show": 0,
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.0,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Fifty."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "hold",
+     "item": "tray",
+     "until": "w3",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 50",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "He drops his lunch."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 10",
+     "over": "bro",
+     "show": 0,
+     "size": 0.6,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     0.0,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Ten."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "jump",
+     "height": 1.6,
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 10",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then he does a backflip."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "smug",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL 100",
+     "over": "bro",
+     "show": 0,
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "One hundred."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -2.6,
+     2.0,
+     15
+    ],
+    "teacher": [
+     0,
+     0.6,
+     0
+    ],
+    "mia": [
+     2.6,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.0
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    [
+     "crowd_cheer",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.4
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "The whole hall cheered."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOL ?",
+     "over": "bro",
+     "show": 0,
+     "size": 0.5,
+     "color": "#f8fafc",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How cool are you?"
+  }
+ ]
+}
