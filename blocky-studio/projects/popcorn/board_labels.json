@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.67,
+  "line": "In this town, when you get excited, popcorn pops out of your ears.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 22 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_movies",
+  "t": 3.67,
+  "dur": 2.1,
+  "line": "My brother heard we were going to the movies.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 3,
+  "id": "03_pop1",
+  "t": 5.77,
+  "dur": 0.6,
+  "line": "Pop.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_pop2",
+  "t": 6.37,
+  "dur": 0.63,
+  "line": "Pop.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_icecream",
+  "t": 7,
+  "dur": 1.77,
+  "line": "Then Mom said, ice cream too.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 6,
+  "id": "06_everywhere",
+  "t": 8.77,
+  "dur": 1.2,
+  "line": "Popcorn everywhere.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 16 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_grandpa",
+  "t": 9.97,
+  "dur": 1.17,
+  "line": "Grandpa ate it all.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 8,
+  "id": "08_snacks",
+  "t": 11.13,
+  "dur": 1.53,
+  "line": "We never even bought snacks.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 9,
+  "id": "09_you",
+  "t": 12.67,
+  "dur": 1.97,
+  "line": "What makes you pop?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ }
+]
