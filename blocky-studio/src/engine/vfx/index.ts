@@ -447,11 +447,12 @@ vfx.add("props", (p) => {
     m.rotation.set(THREE.MathUtils.degToRad(it.rotX ?? 0), THREE.MathUtils.degToRad(it.rotY ?? 0), THREE.MathUtils.degToRad(it.rotZ ?? 0));
     m.castShadow = m.receiveShadow = true;
     g.add(m);
-    if (it.vel || it.spin) movers.push({ m, it, p0: m.position.clone(), r0: m.rotation.clone() });
+    if (it.vel || it.spin || it.appear !== undefined) movers.push({ m, it, p0: m.position.clone(), r0: m.rotation.clone() });
   }
-  // optional motion per item: vel [x,y,z] units/s, spin [x,y,z] deg/s, from frame "start" (default 0)
+  // optional per item: vel [x,y,z] units/s, spin [x,y,z] deg/s, from frame "start" (default 0); hidden before frame "appear"
   return { object: g, update: (f) => {
     for (const { m, it, p0, r0 } of movers) {
+      m.visible = it.appear === undefined || f >= it.appear;
       const t = Math.max(0, f - (it.start ?? 0)) / 30, v = it.vel ?? [0, 0, 0], w = it.spin ?? [0, 0, 0], d = THREE.MathUtils.degToRad;
       m.position.set(p0.x + v[0] * t, p0.y + v[1] * t, p0.z + v[2] * t);
       m.rotation.set(r0.x + d(w[0] * t), r0.y + d(w[1] * t), r0.z + d(w[2] * t));
