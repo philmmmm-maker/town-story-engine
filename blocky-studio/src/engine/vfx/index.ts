@@ -435,13 +435,13 @@ vfx.add("cloud", (p, seed) => {
 });
 
 // ---------------------------------------------------------------- props (simple matte primitives)
-// items: [{ shape: "box" | "cyl", pos: [x, y, z] (centre), size: [w, h, d] or [radius, height], color, rotY, rotZ, glow }]
+// items: [{ shape: "box" | "cyl", pos: [x, y, z] (centre), size: [w, h, d] or [radius, height], color, rotY, rotZ, glow, opacity }]
 vfx.add("props", (p) => {
   const g = new THREE.Group(), movers: { m: THREE.Mesh; it: any; p0: THREE.Vector3; r0: THREE.Euler }[] = [];
   for (const it of (p.items ?? []) as any[]) {
     const s = it.size ?? [1, 1, 1];
     const geo = it.shape === "cyl" ? new THREE.CylinderGeometry(s[0], s[2] ?? s[0], s[1], 20) : new THREE.BoxGeometry(s[0], s[1], s[2]);
-    const mat = new THREE.MeshStandardMaterial({ color: it.color ?? "#8a7a6a", roughness: 0.9, emissive: it.glow ? new THREE.Color(it.color ?? "#ffffff") : new THREE.Color(0), emissiveIntensity: it.glow ?? 0 });
+    const mat = new THREE.MeshStandardMaterial({ color: it.color ?? "#8a7a6a", roughness: 0.9, emissive: it.glow ? new THREE.Color(it.color ?? "#ffffff") : new THREE.Color(0), emissiveIntensity: it.glow ?? 0, transparent: (it.opacity ?? 1) < 1, opacity: it.opacity ?? 1 });
     const m = new THREE.Mesh(geo, mat);
     m.position.set(...((it.pos ?? [0, 0, 0]) as [number, number, number]));
     m.rotation.set(THREE.MathUtils.degToRad(it.rotX ?? 0), THREE.MathUtils.degToRad(it.rotY ?? 0), THREE.MathUtils.degToRad(it.rotZ ?? 0));
