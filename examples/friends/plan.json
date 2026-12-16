@@ -1,0 +1,795 @@
+{
+ "cast": {
+  "me": "kai",
+  "girl": "lily",
+  "k1": "ben",
+  "k2": "mia",
+  "k3": "theo"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     2.2,
+     2.0,
+     -15
+    ],
+    "girl": [
+     -2.2,
+     2.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "girl",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "girl",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12 FRIENDS",
+     "over": "girl",
+     "show": 0,
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    },
+    {
+     "text": "0 FRIENDS",
+     "over": "me",
+     "show": "w4",
+     "size": 0.5,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.5
+    ],
+    [
+     "ui_error",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": "w8"
+    }
+   ],
+   "text": "In this town, a number over your head shows how many friends you have."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ],
+    "k1": [
+     -5.2,
+     0.5,
+     30
+    ],
+    "k2": [
+     5.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w10"
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "me",
+     "show": "w10",
+     "size": 0.6,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w10",
+      "w10+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w10",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "On my first day at a new school, mine said zero."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -6.0,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "bench2",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "tray",
+     "at": 0.1
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "me",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Nobody sat with me at lunch."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     2.0,
+     2.0,
+     -20
+    ],
+    "girl": [
+     -5.0,
+     2.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "girl",
+     "do": "walk",
+     "to": [
+      -2.0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "girl",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "girl",
+     "do": "give",
+     "to": "me",
+     "item": "pizza_slice",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "me",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ],
+   "text": "Then a girl shared her pizza with me."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "One."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.5,
+     0
+    ],
+    "girl": [
+     -2.4,
+     -9.0,
+     0
+    ],
+    "k1": [
+     2.4,
+     -9.0,
+     0
+    ],
+    "k2": [
+     -6.0,
+     -10.0,
+     0
+    ],
+    "k3": [
+     6.0,
+     -10.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "girl",
+     "do": "run",
+     "to": [
+      -2.4,
+      -1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "k1",
+     "do": "run",
+     "to": [
+      2.4,
+      -1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "k2",
+     "do": "run",
+     "to": [
+      -6.0,
+      -2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "k3",
+     "do": "run",
+     "to": [
+      6.0,
+      -2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "girl",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "k1",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "k2",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "k3",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "The next day, she brought her friends."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ],
+    "girl": [
+     -3.2,
+     3.5,
+     10
+    ],
+    "k1": [
+     3.2,
+     3.5,
+     -10
+    ],
+    "k2": [
+     -6.4,
+     5.0,
+     15
+    ],
+    "k3": [
+     6.4,
+     5.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.05
+    },
+    {
+     "who": "girl",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    },
+    {
+     "who": "k1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    },
+    {
+     "who": "k2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    },
+    {
+     "who": "k3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "12",
+     "over": "me",
+     "show": 0,
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.6
+    ],
+    [
+     "hit_soft",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Twelve."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -7.2,
+     -2.0,
+     0
+    ],
+    "k3": [
+     0.0,
+     1.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "on": "bench2",
+     "dx": -1.8,
+     "at": 0
+    },
+    {
+     "who": "k3",
+     "do": "sit",
+     "on": "bench2",
+     "dx": 2.8,
+     "at": "w5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "k3",
+     "do": "walk",
+     "to": [
+      -2.6,
+      -1.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "k3",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "k3",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "12",
+     "over": "me",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0",
+     "over": "k3",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w7"
+    },
+    {
+     "text": "1",
+     "over": "k3",
+     "show": "w7",
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w7",
+      "w7+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -5.4,
+      "y": -2.2
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    }
+   ],
+   "text": "Now I save a seat for the new kids."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How many friends do you have?"
+  }
+ ]
+}
