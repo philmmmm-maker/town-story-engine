@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.2,
+  "line": "In this town, when someone is kind, the street lights turn on.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_winter",
+  "t": 3.2,
+  "dur": 1.77,
+  "line": "Last winter, everyone was grumpy.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 3,
+  "id": "03_black",
+  "t": 4.97,
+  "dur": 1.43,
+  "line": "Every night was pitch black.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 4,
+  "id": "04_door",
+  "t": 6.4,
+  "dur": 2.5,
+  "line": "Then my little brother held the door for Grandma.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 5,
+  "id": "05_click1",
+  "t": 8.9,
+  "dur": 1.4,
+  "line": "Click. One light.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_cookie",
+  "t": 10.3,
+  "dur": 1.43,
+  "line": "Grandma gave him a cookie.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 7,
+  "id": "07_click2",
+  "t": 11.73,
+  "dur": 1.37,
+  "line": "Click. Two lights.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 25 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_friday",
+  "t": 13.1,
+  "dur": 2.03,
+  "line": "By Friday, the whole street was glowing.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 9,
+  "id": "09_you",
+  "t": 15.13,
+  "dur": 2.57,
+  "line": "What kind thing did you do today?",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up"
+ }
+]
