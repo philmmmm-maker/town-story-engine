@@ -1,0 +1,604 @@
+{
+ "cast": {
+  "sis": "ivy",
+  "dad": "dad",
+  "mom": "mom"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -5.2,
+     1.0,
+     20
+    ],
+    "sis": [
+     0,
+     2.2,
+     0
+    ],
+    "mom": [
+     5.2,
+     1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "jump",
+     "height": 3.0,
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNOOZE 47",
+     "over": "sis",
+     "show": 0,
+     "size": 0.6,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "text": "0",
+     "over": "dad",
+     "show": 0.3,
+     "size": 0.42,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "1",
+     "over": "mom",
+     "show": 0.45,
+     "size": 0.42,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w8"
+    }
+   ],
+   "text": "In this town, a number over your head shows how many times you hit snooze."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "dad",
+     "show": "w1",
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w1",
+      "w1+0.5"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Dad, zero."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "mom",
+     "show": "w1",
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w1",
+      "w1+0.5"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Mom, one."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "worried",
+     "at": 0.1
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNOOZE 47",
+     "over": "sis",
+     "show": "w2",
+     "size": 0.6,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.7"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft",
+     "w2",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "My sister, forty seven."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "sis": [
+     -5.0,
+     -2.5,
+     0
+    ]
+   },
+   "bus": "w4",
+   "do": [
+    {
+     "who": "sis",
+     "do": "run",
+     "to": [
+      1.5,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNOOZE 47",
+     "over": "sis",
+     "show": 0,
+     "size": 0.4,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "She runs to the bus."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "bus": 0,
+   "do": [
+    {
+     "who": "sis",
+     "do": "shock",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNOOZE 47",
+     "over": "sis",
+     "show": 0,
+     "size": 0.4,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Missed it."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "sis": [
+     4.5,
+     -2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "run",
+     "to": [
+      -1.5,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNOOZE 47",
+     "over": "sis",
+     "show": 0,
+     "size": 0.4,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "She runs to school."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "shock",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "LOCKED",
+     "over": "sis",
+     "show": 0,
+     "size": 0.55,
+     "color": "#ef4444",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.05,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.05,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Locked."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -2.2,
+     2.0,
+     15
+    ],
+    "sis": [
+     2.2,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SATURDAY",
+     "over": "dad",
+     "show": "w2",
+     "size": 0.5,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "It was Saturday."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "sis": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNOOZE ?",
+     "over": "sis",
+     "show": 0,
+     "size": 0.5,
+     "color": "#f8fafc",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sis",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "What's your snooze number?"
+  }
+ ]
+}
