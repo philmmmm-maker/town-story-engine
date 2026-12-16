@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.2,
+  "line": "In this town, when you yawn, a big gust of wind comes out.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_dinner",
+  "t": 3.2,
+  "dur": 2.43,
+  "line": "At dinner, Grandpa told his longest story ever.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 3,
+  "id": "03_me",
+  "t": 5.63,
+  "dur": 1.67,
+  "line": "I yawned. Whoosh.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_napkins",
+  "t": 7.3,
+  "dur": 1.43,
+  "line": "All the napkins flew away.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05_bro",
+  "t": 8.73,
+  "dur": 1.77,
+  "line": "My brother yawned. Whoosh.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 3 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_pizza",
+  "t": 10.5,
+  "dur": 1.3,
+  "line": "The pizza flew away.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_gpa",
+  "t": 11.8,
+  "dur": 2,
+  "line": "Then Grandpa yawned at his own story.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_mom",
+  "t": 13.8,
+  "dur": 1.37,
+  "line": "Mom flew out the window.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_you",
+  "t": 15.17,
+  "dur": 2.03,
+  "line": "Do you yawn at dinner?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up"
+ }
+]
