@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.83,
+  "line": "In this town, when you're happy, flowers grow where you walk.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 2,
+  "id": "02_grumpy",
+  "t": 2.83,
+  "dur": 1.6,
+  "line": "Grandpa was grumpy for years.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 26 %"
+ },
+ {
+  "n": 3,
+  "id": "03_nothing",
+  "t": 4.43,
+  "dur": 1.33,
+  "line": "Nothing grew around him.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 4,
+  "id": "04_pancakes",
+  "t": 5.77,
+  "dur": 1.67,
+  "line": "Then Grandma made him pancakes.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 5,
+  "id": "05_smiled",
+  "t": 7.43,
+  "dur": 1.83,
+  "line": "He smiled. One flower.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 6,
+  "id": "06_laughed",
+  "t": 9.27,
+  "dur": 0.57,
+  "line": "He laughed.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 7,
+  "id": "07_garden",
+  "t": 9.83,
+  "dur": 1.33,
+  "line": "A whole garden.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_street",
+  "t": 11.17,
+  "dur": 1.73,
+  "line": "Now the whole street wants pancakes.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 9,
+  "id": "09_you",
+  "t": 12.9,
+  "dur": 2.03,
+  "line": "What makes you smile?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ }
+]
