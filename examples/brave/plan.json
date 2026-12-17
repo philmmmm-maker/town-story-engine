@@ -1,0 +1,574 @@
+{
+ "cast": {
+  "me": "mia",
+  "bro": "milo",
+  "kid": "lily",
+  "big": "ben"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "bro": [
+     -1.5,
+     -3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "grin",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BRAVE 0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.5,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w8"
+    },
+    {
+     "text": "BRAVE 100",
+     "over": "bro",
+     "show": "w8",
+     "size": 0.55,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w8",
+      "w8+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ],
+   "text": "In this town, a number over your head shows how brave you are."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w5",
+      "w5+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My little brother was always at zero."
+  },
+  {
+   "set": "school_front",
+   "bus": "w2",
+   "place": {
+    "bro": [
+     1.5,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      -4.0,
+      3.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "hide",
+     "at": "w4+0.3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "He hid from the bus."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "props": [
+    {
+     "prop": "swing_set",
+     "pos": [
+      2.0,
+      -1.0
+     ],
+     "scale": 1.3
+    }
+   ],
+   "place": {
+    "kid": [
+     -0.86,
+     -1.0,
+     0
+    ],
+    "bro": [
+     5.5,
+     2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "sit",
+     "on": "swing1",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 2.0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "He hid from the swings."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      4.5,
+      -0.5,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "me": [
+     2.6,
+     5.6,
+     90
+    ],
+    "big": [
+     -1.4,
+     5.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "fall_back",
+     "face": "dizzy",
+     "at": "w5+0.1"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.0,
+      "y": 5.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then a big kid pushed me off the slide."
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      4.5,
+      -0.5,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "bro": [
+     -5.0,
+     3.0,
+     60
+    ],
+    "big": [
+     -1.4,
+     5.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      -4.6,
+      4.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4"
+    },
+    {
+     "who": "big",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "big",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.6,
+      "y": 5.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "My brother ran over and yelled, leave her alone!"
+  },
+  {
+   "set": "playground",
+   "look": "day",
+   "props": [
+    {
+     "prop": "slide",
+     "name": "slide",
+     "pos": [
+      4.5,
+      -0.5,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "100",
+     "over": "bro",
+     "show": 0,
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.6
+    ],
+    [
+     "hit_soft",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "One hundred."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Who is the bravest person you know?"
+  }
+ ]
+}
