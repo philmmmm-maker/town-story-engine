@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.07,
+  "line": "In this town, when you clap, confetti blasts out of your hands.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_play",
+  "t": 3.07,
+  "dur": 0.7,
+  "line": "At my school play,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 3,
+  "id": "03_gpa",
+  "t": 3.77,
+  "dur": 1.73,
+  "line": "Grandpa clapped. Pop.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 4 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_everywhere",
+  "t": 5.5,
+  "dur": 1.23,
+  "line": "Confetti everywhere.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 5,
+  "id": "05_gma",
+  "t": 6.73,
+  "dur": 1.87,
+  "line": "Then Grandma clapped. Pop.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 4 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_more",
+  "t": 8.6,
+  "dur": 0.93,
+  "line": "More confetti.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 7,
+  "id": "07_crowd",
+  "t": 9.53,
+  "dur": 1.47,
+  "line": "Then the whole crowd clapped.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "wide, push-in 11 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_stage",
+  "t": 11,
+  "dur": 1.5,
+  "line": "Nobody could see the stage.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_waves",
+  "t": 12.5,
+  "dur": 1.4,
+  "line": "Now everyone just waves.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 10,
+  "id": "10_you",
+  "t": 13.9,
+  "dur": 2.27,
+  "line": "Do you clap really loud?",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 7 %"
+ }
+]
