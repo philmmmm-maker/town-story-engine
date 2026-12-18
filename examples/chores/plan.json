@@ -1,0 +1,779 @@
+{
+ "cast": {
+  "bro": "milo",
+  "mom": "mom",
+  "me": "mia"
+ },
+ "beats": [
+  {
+   "set": "bedroom",
+   "place": {
+    "bro": [
+     -4.0,
+     -1.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "CHORES 0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.5,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w11"
+    },
+    {
+     "text": "CHORES 10",
+     "over": "bro",
+     "show": "w11",
+     "size": 0.55,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w11",
+      "w11+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w11",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w10"
+    }
+   ],
+   "text": "In this town, a number over your head shows how many chores you did today."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My brother was at zero."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "bro": [
+     0,
+     1.5,
+     180
+    ]
+   },
+   "props": [
+    {
+     "prop": "console",
+     "pos": [
+      0,
+      -1.5
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "bro",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 160,
+     "at": 0
+    }
+   ],
+   "text": "He played games all day."
+  },
+  {
+   "set": "dining_room",
+   "props": [
+    {
+     "prop": "cake",
+     "name": "cake",
+     "on": "dining_table",
+     "x": 0.0
+    }
+   ],
+   "place": {
+    "mom": [
+     -2.4,
+     2.0,
+     25
+    ],
+    "bro": [
+     2.4,
+     2.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "point",
+     "face": "angry",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then Mom said, no cake until you get to ten."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "bro": [
+     -3.0,
+     1.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "hold",
+     "item": "plate_stack",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "walk",
+     "to": [
+      2.5,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -0.3,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    }
+   ],
+   "text": "He washed the dishes."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "bro",
+     "show": 0.0,
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Three."
+  },
+  {
+   "set": "driveway",
+   "props": [
+    {
+     "prop": "trash_can",
+     "name": "trash",
+     "pos": [
+      3.2,
+      0.2,
+      0
+     ]
+    }
+   ],
+   "place": {
+    "bro": [
+     -2.5,
+     2.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "walk",
+     "to": [
+      1.4,
+      1.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "bro",
+     "show": 0.0,
+     "size": 0.45,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     1.0,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.5,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "He took out the trash."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "grin",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "bro",
+     "show": 0.0,
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Six."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "bro": [
+     -3.0,
+     1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      3.0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "bro",
+     "show": 0.0,
+     "size": 0.45,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    }
+   ],
+   "text": "He cleaned his room."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.05
+    }
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "over": "bro",
+     "show": 0.0,
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     0.0,
+     0.6
+    ],
+    [
+     "hit_soft",
+     0.1,
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Ten."
+  },
+  {
+   "set": "dining_room",
+   "props": [
+    {
+     "prop": "cake",
+     "name": "cake",
+     "on": "dining_table",
+     "x": 0.0
+    }
+   ],
+   "place": {
+    "bro": [
+     0.6,
+     -1.0,
+     180
+    ],
+    "mom": [
+     -4.2,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0.2
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "over": "bro",
+     "show": 0.0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0.0,
+      0.8
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 0.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ],
+   "text": "Then he ate the whole cake."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Did you do your chores?"
+  }
+ ]
+}
