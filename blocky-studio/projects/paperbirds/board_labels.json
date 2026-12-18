@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 4.17,
+  "line": "In this town, when you finish your homework, the pages fly away like birds.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_bro",
+  "t": 4.17,
+  "dur": 1.93,
+  "line": "My brother never finished his homework.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 3,
+  "id": "03_mountain",
+  "t": 6.1,
+  "dur": 1.73,
+  "line": "His desk was a mountain of paper.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 4,
+  "id": "04_mom",
+  "t": 7.83,
+  "dur": 0.97,
+  "line": "Mom was mad.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 5 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_night",
+  "t": 8.8,
+  "dur": 1.77,
+  "line": "Then one night, he finished all of it.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 6,
+  "id": "06_whoosh",
+  "t": 10.57,
+  "dur": 0.4,
+  "line": "Whoosh.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 13 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_thousand",
+  "t": 10.97,
+  "dur": 1.73,
+  "line": "A thousand paper birds.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 8,
+  "id": "08_friday",
+  "t": 12.7,
+  "dur": 2.17,
+  "line": "Now every Friday, the sky turns white.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 9,
+  "id": "09_you",
+  "t": 14.87,
+  "dur": 2.23,
+  "line": "Have you finished your homework?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ }
+]
