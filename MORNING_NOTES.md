@@ -36,6 +36,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 32 | Hunger Bar | `hunger_preview.mp4` | 14 s |
 | 33 | Brave Number | `brave_preview.mp4` | 15 s |
 | 34 | Chore Counter | `chores_preview.mp4` | 17 s |
+| 35 | Cookie Count | `cookies_preview.mp4` | 14 s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 

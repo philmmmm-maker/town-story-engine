@@ -1,0 +1,583 @@
+{
+ "cast": {
+  "dad": "dad",
+  "gma": "grandma",
+  "me": "mia",
+  "bro": "milo"
+ },
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -4.5,
+     0.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "run",
+     "to": [
+      0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0.2
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "COOKIES 1",
+     "over": "dad",
+     "show": 0,
+     "size": 0.5,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w4"
+    },
+    {
+     "text": "COOKIES 5",
+     "over": "dad",
+     "show": "w4",
+     "size": 0.5,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w9",
+     "shake": [
+      "w4",
+      "w4+0.5"
+     ]
+    },
+    {
+     "text": "COOKIES 9",
+     "over": "dad",
+     "show": "w9",
+     "size": 0.55,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w9",
+      "w9+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ],
+    [
+     "ui_error",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ],
+   "text": "In this town, a number over your head shows how many cookies you ate."
+  },
+  {
+   "set": "dining_room",
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "dining_table",
+     "x": 0.0
+    }
+   ],
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12 COOKIES",
+     "over": "gma",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Grandma baked twelve cookies."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "me",
+     "show": "w2",
+     "size": 0.6,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "I ate one."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.6,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "My brother ate two."
+  },
+  {
+   "set": "dining_room",
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "jar",
+     "on": "dining_table",
+     "x": 0.0
+    }
+   ],
+   "place": {
+    "gma": [
+     -5.0,
+     1.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "walk",
+     "to": [
+      -1.6,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then Grandma came back, and the plate was empty."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -4.4,
+     2.5,
+     50
+    ],
+    "bro": [
+     4.4,
+     2.5,
+     -50
+    ],
+    "gma": [
+     -2.0,
+     0.0,
+     30
+    ],
+    "dad": [
+     1.2,
+     -0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "me",
+     "show": 0,
+     "size": 0.4,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "2",
+     "over": "bro",
+     "show": 0,
+     "size": 0.4,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Everyone looked at Dad."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "dad",
+     "show": "w3",
+     "size": 0.65,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "His number said nine."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0,
+     "until": "w1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Who eats the most cookies in your house?"
+  }
+ ]
+}
