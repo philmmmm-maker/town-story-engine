@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.13,
+  "line": "In this town, every time you tell a lie,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 2.13,
+  "dur": 2.2,
+  "line": "a red balloon floats out of your head.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 3,
+  "id": "03_teeth",
+  "t": 4.33,
+  "dur": 1.73,
+  "line": "My brother said he brushed his teeth.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "04_pop1",
+  "t": 6.07,
+  "dur": 1.57,
+  "line": "Pop. One balloon.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_homework",
+  "t": 7.63,
+  "dur": 1.47,
+  "line": "He said he did his homework.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "06_pop2",
+  "t": 9.1,
+  "dur": 0.9,
+  "line": "Pop, pop.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_mom",
+  "t": 10,
+  "dur": 1.97,
+  "line": "Then Mom asked, who ate the last cookie?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 8,
+  "id": "08_notme",
+  "t": 11.97,
+  "dur": 1.03,
+  "line": "Not me, he said.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 9,
+  "id": "09_ten",
+  "t": 13,
+  "dur": 0.97,
+  "line": "Ten balloons.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_lift",
+  "t": 13.97,
+  "dur": 1.37,
+  "line": "His feet left the ground.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "wide, push-in 10 %"
+ },
+ {
+  "n": 11,
+  "id": "11_town",
+  "t": 15.33,
+  "dur": 2.97,
+  "line": "Now he floats over the town, still saying, it wasn't me.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %"
+ },
+ {
+  "n": 12,
+  "id": "12_you",
+  "t": 18.3,
+  "dur": 2.23,
+  "line": "Have you ever told a lie?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]

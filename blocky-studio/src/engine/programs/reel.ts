@@ -90,7 +90,9 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
   const update = (local: number) => {
     actors.forEach(({ av, a, at, blob, path }, ai) => {
       const [x, z, dist, heading] = at(local);
-      av.root.position.set(x, 0, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z);
+      const lf = a.lift;   // [y0, units per second, start frame]: the actor floats up
+      const ly = lf ? lf[0] + Math.max(0, local - (lf[2] ?? 0)) * (lf[1] ?? 0) / 30 : 0;
+      av.root.position.set(x, ly, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z);
       const pose: Pose = {};
       for (const c of [...(a.clips ?? [])].sort((p, q) => p.at - q.at)) if (local >= c.at) {
         // a walker's steps follow the ground: the loop advances with the distance covered, not with time
@@ -111,7 +113,8 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
     for (const v of fx) {
       if (v.follow >= 0 && actors[v.follow]) {
         const who = actors[v.follow], [x, z] = who.at(local - v.lag);
-        v.object.position.set(v.base.x + x - who.a.pos[0], v.base.y, v.base.z + z - who.a.pos[1]);   // keep the effect's own position, add the walk
+        const lf = who.a.lift, ly = lf ? lf[0] + Math.max(0, local - v.lag - (lf[2] ?? 0)) * (lf[1] ?? 0) / 30 : 0;
+        v.object.position.set(v.base.x + x - who.a.pos[0], v.base.y + ly, v.base.z + z - who.a.pos[1]);   // keep the effect's own position, add the walk
       }
       v.update(local, camera);
     }

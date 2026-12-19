@@ -28,6 +28,7 @@ export const actorSpec = z.object({
   look: z.tuple([z.number(), z.number()]).optional(),
   /** false = never blink (default: blinks every 2.5 to 4 seconds) */
   blink: z.boolean().optional(),
+  lift: z.array(z.number()).optional(),   // [y0, units per second, start frame]: the actor floats up
   contactShadow: z.number().min(0).max(1).optional(),
   /** item carried in the right hand */
   prop: z.enum(["spear"]).optional(),
