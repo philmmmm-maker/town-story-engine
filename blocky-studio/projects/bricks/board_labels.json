@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.17,
+  "line": "In this town, every time you break a promise,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 2.17,
+  "dur": 1.87,
+  "line": "a brick falls from the sky.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %, shake"
+ },
+ {
+  "n": 3,
+  "id": "03_room",
+  "t": 4.03,
+  "dur": 1.87,
+  "line": "My brother promised to clean his room.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "04_didnt",
+  "t": 5.9,
+  "dur": 0.83,
+  "line": "He didn't.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 5,
+  "id": "05_thunk1",
+  "t": 6.73,
+  "dur": 0.6,
+  "line": "Thunk.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_fish",
+  "t": 7.33,
+  "dur": 1.43,
+  "line": "He promised to feed the fish.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 7,
+  "id": "07_thunk2",
+  "t": 8.77,
+  "dur": 0.63,
+  "line": "Thunk.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 4 %, shake"
+ },
+ {
+  "n": 8,
+  "id": "08_grandma",
+  "t": 9.4,
+  "dur": 1.93,
+  "line": "He promised Grandma he would call her.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 9,
+  "id": "09_thunk3",
+  "t": 11.33,
+  "dur": 1.13,
+  "line": "Thunk, thunk, thunk.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_wall",
+  "t": 12.47,
+  "dur": 2.37,
+  "line": "By Sunday, he was stuck inside a brick wall.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 11,
+  "id": "11_keeps",
+  "t": 14.83,
+  "dur": 1.53,
+  "line": "Now he keeps every promise.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 12,
+  "id": "12_you",
+  "t": 16.37,
+  "dur": 2.47,
+  "line": "Have you ever broken a promise?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]

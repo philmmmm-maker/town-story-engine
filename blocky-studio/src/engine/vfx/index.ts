@@ -455,7 +455,7 @@ vfx.add("props", (p) => {
     for (const { m, it, p0, r0 } of movers) {
       m.visible = it.appear === undefined || f >= it.appear;
       const t = Math.max(0, f - (it.start ?? 0)) / 30, v = it.vel ?? [0, 0, 0], w = it.spin ?? [0, 0, 0], d = THREE.MathUtils.degToRad;
-      m.position.set(p0.x + v[0] * t, p0.y + v[1] * t, p0.z + v[2] * t);
+      m.position.set(p0.x + v[0] * t, Math.max(it.floor ?? -Infinity, p0.y + v[1] * t), p0.z + v[2] * t);   // floor: a falling item lands there
       m.rotation.set(r0.x + d(w[0] * t), r0.y + d(w[1] * t), r0.z + d(w[2] * t));
     }
   } };
