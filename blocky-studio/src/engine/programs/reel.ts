@@ -92,7 +92,9 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       const [x, z, dist, heading] = at(local);
       const lf = a.lift;   // [y0, units per second, start frame]: the actor floats up
       const ly = lf ? lf[0] + Math.max(0, local - (lf[2] ?? 0)) * (lf[1] ?? 0) / 30 : 0;
-      av.root.position.set(x, ly, z); av.root.rotation.y = heading; blob.position.set(x, 0.02, z);
+      av.root.position.set(x, ly, z); av.root.rotation.y = heading;
+      const tp = a.tip;   // [start frame, frames to fall]: the actor tips over flat onto the ground
+      av.root.rotation.x = tp ? Math.PI / 2 * Math.min(1, Math.max(0, (local - tp[0]) / (tp[1] ?? 8)) ** 2) : 0; blob.position.set(x, 0.02, z);
       const pose: Pose = {};
       for (const c of [...(a.clips ?? [])].sort((p, q) => p.at - q.at)) if (local >= c.at) {
         // a walker's steps follow the ground: the loop advances with the distance covered, not with time
