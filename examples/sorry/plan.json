@@ -1,0 +1,634 @@
+{
+ "cast": {
+  "dad": "dad",
+  "gma": "grandma",
+  "me": "mia",
+  "bro": "milo"
+ },
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "gma": [
+     -5.0,
+     5.0,
+     80
+    ],
+    "dad": [
+     1.6,
+     2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "run",
+     "to": [
+      4.5,
+      5.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": 0.6
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0.6
+    }
+   ],
+   "signs": [
+    {
+     "text": "SORRY 0",
+     "over": "gma",
+     "show": "w8",
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w8",
+      "w8+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.6,
+     0.6
+    ],
+    [
+     "ui_pop",
+     "w8",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0.5,
+      "y": 1.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w7"
+    }
+   ],
+   "text": "Grandma just knocked Dad over, and she didn't say sorry."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "bro": [
+     0,
+     1.5,
+     0
+    ],
+    "gma": [
+     4.4,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SORRY ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "SORRY ?",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "SORRY ?",
+     "over": "gma",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w9"
+    }
+   ],
+   "text": "In my town, a number over your head shows how many times you said sorry today."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "over": "me",
+     "show": "w3",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "I said it twice."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.65,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "My brother said it ten times."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "hold",
+     "item": "mug",
+     "at": 0,
+     "until": "w1"
+    },
+    {
+     "who": "bro",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "OOPS",
+     "over": "bro",
+     "show": "w1",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w1",
+      "w1+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "He broke a lot of stuff."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "gma",
+     "show": "w1",
+     "size": 0.55,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "But Grandma's number?"
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "gma",
+     "show": 0,
+     "size": 0.75,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0,
+      0.8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Zero."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gma": [
+     -1.6,
+     2.0,
+     30
+    ],
+    "dad": [
+     2.2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "flex_r",
+     "face": "grin",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "gma",
+     "show": 0,
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "She has never said sorry in her life."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How many times did you say sorry today?"
+  }
+ ]
+}
