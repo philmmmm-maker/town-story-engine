@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 1.67,
+  "line": "In this town, every time you brag,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 18 %"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 1.67,
+  "dur": 1.37,
+  "line": "your hat grows taller.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 3,
+  "id": "03_bike",
+  "t": 3.03,
+  "dur": 1.87,
+  "line": "My brother bragged about his new bike.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "04_grew",
+  "t": 4.9,
+  "dur": 1.03,
+  "line": "His hat grew.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 5,
+  "id": "05_shoes",
+  "t": 5.93,
+  "dur": 1.43,
+  "line": "He bragged about his shoes.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "06_again",
+  "t": 7.37,
+  "dur": 0.9,
+  "line": "It grew again.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 7,
+  "id": "07_best",
+  "t": 8.27,
+  "dur": 1.97,
+  "line": "Then he said he was the best at everything.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 13 %, rising"
+ },
+ {
+  "n": 8,
+  "id": "08_clouds",
+  "t": 10.23,
+  "dur": 1.33,
+  "line": "His hat hit the clouds.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 11 %, rising, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_thanks",
+  "t": 11.57,
+  "dur": 1.47,
+  "line": "Then he said thank you instead.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 10,
+  "id": "10_shrank",
+  "t": 13.03,
+  "dur": 1.37,
+  "line": "His hat shrank right back.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 11,
+  "id": "11_you",
+  "t": 14.4,
+  "dur": 2.13,
+  "line": "What would you brag about?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ }
+]
