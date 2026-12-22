@@ -150,6 +150,8 @@ vfx.add("flame", (p, seed) => {
   return {
     object: g,
     update: (f, cam) => {
+      const a = Math.min(1, Math.max(0, (f - (p.appear ?? -1000)) / 6)); // appear: frame the flame grows in
+      g.scale.setScalar(a); g.visible = a > 0;
       mat.uniforms.uT.value = f / 30;
       quad.quaternion.copy(cam.quaternion);
       const k = 0.85 + 0.15 * Math.sin((f / 8) * Math.PI * 2 + seed) * Math.sin(f * 0.37 + seed * 1.7); // ~8-frame flicker

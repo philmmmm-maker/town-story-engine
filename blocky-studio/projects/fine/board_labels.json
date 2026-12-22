@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.57,
+  "line": "In this town, every time you say it's fine when it's not,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 2.57,
+  "dur": 1.83,
+  "line": "a little fire starts.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 3,
+  "id": "03_toast",
+  "t": 4.4,
+  "dur": 1.23,
+  "line": "Mom burned the toast.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "04_momfine",
+  "t": 5.63,
+  "dur": 1.17,
+  "line": "It's fine, she said.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 5,
+  "id": "05_one",
+  "t": 6.8,
+  "dur": 0.9,
+  "line": "One fire.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 6,
+  "id": "06_shoe",
+  "t": 7.7,
+  "dur": 1.37,
+  "line": "My brother lost his shoe.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 7,
+  "id": "07_brofine",
+  "t": 9.07,
+  "dur": 0.83,
+  "line": "It's fine.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 8,
+  "id": "08_two",
+  "t": 9.9,
+  "dur": 0.93,
+  "line": "Two fires.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 9,
+  "id": "09_glasses",
+  "t": 10.83,
+  "dur": 1.6,
+  "line": "Grandpa sat on his glasses.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 10,
+  "id": "10_gpfine",
+  "t": 12.43,
+  "dur": 0.87,
+  "line": "It's fine.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 11,
+  "id": "11_street",
+  "t": 13.3,
+  "dur": 1.7,
+  "line": "Soon the whole street was on fire.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 7 %"
+ },
+ {
+  "n": 12,
+  "id": "12_you",
+  "t": 15,
+  "dur": 2.6,
+  "line": "Next time, just say how you feel.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]

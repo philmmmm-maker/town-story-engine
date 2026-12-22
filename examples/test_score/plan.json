@@ -1,0 +1,525 @@
+{
+ "cast": {
+  "tch": "teacher",
+  "me": "mia",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "set": "school_hall",
+   "place": {
+    "tch": [
+     -4.5,
+     0.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "tch",
+     "do": "run",
+     "to": [
+      0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "tch",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "tch",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "100% GRADED",
+     "over": "tch",
+     "show": "w4",
+     "size": 0.45,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    },
+    {
+     "on": "tch",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w4"
+    }
+   ],
+   "text": "My teacher said she graded every test."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "tch": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tch",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "tch",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "tch",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "over": "tch",
+     "show": "w2",
+     "size": 0.55,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "tch",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Her number said something else."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     -2.6,
+     2.0,
+     20
+    ],
+    "kai": [
+     2.6,
+     2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "SCORE ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "SCORE ?",
+     "over": "kai",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w10"
+    }
+   ],
+   "text": "In my town, a number over your head shows your test score before you get it back."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "95",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Mine said ninety five."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12",
+     "over": "kai",
+     "show": "w3",
+     "size": 0.65,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "My friend's said twelve."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "tch": [
+     -4.0,
+     0.0,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "tch",
+     "do": "walk",
+     "to": [
+      -0.5,
+      2.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "tch",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "tch",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.5,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    }
+   ],
+   "text": "Then the teacher walked in with our tests."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "tch": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tch",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "tch",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "tch",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 GRADED",
+     "over": "tch",
+     "show": "w3",
+     "size": 0.55,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+1.0"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "tch",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Her number said zero tests graded."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Do you think your teacher grades on time?"
+  }
+ ]
+}
