@@ -51,6 +51,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 47 | Thank You Counter | `thanks_count_preview.mp4` | 16 s |
 | 48 | Excuse Counter | `excuses_preview.mp4` | 14 s |
 | 49 | Question Counter | `questions_preview.mp4` | 16s |
+| 50 | Snack Counter | `snacks_preview.mp4` | 13s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
