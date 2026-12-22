@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 1.83,
+  "line": "In this town, every time you tattle,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 19 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 1.83,
+  "dur": 1.77,
+  "line": "a bell rings over your head.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 3,
+  "id": "03_mom",
+  "t": 3.6,
+  "dur": 1.83,
+  "line": "My brother told Mom I ate candy.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "04_ding1",
+  "t": 5.43,
+  "dur": 0.6,
+  "line": "Ding.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_grandpa",
+  "t": 6.03,
+  "dur": 1.93,
+  "line": "He told Grandpa I stayed up late.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "06_ding2",
+  "t": 7.97,
+  "dur": 0.87,
+  "line": "Ding, ding.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_grandma",
+  "t": 8.83,
+  "dur": 2.07,
+  "line": "Then he told Grandma I broke her vase.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 8,
+  "id": "08_broke",
+  "t": 10.9,
+  "dur": 1.07,
+  "line": "But he broke it.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 9,
+  "id": "09_loud",
+  "t": 11.97,
+  "dur": 2.2,
+  "line": "The bell was so loud, the whole town heard.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 7 %, shake"
+ },
+ {
+  "n": 10,
+  "id": "10_you",
+  "t": 14.17,
+  "dur": 2.23,
+  "line": "Do you know a tattletale?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
