@@ -1,0 +1,626 @@
+{
+ "cast": {
+  "gma": "grandma",
+  "me": "mia",
+  "bro": "milo",
+  "mom": "mom"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     -4.0,
+     3.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "run",
+     "to": [
+      0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 1.2
+    }
+   ],
+   "signs": [
+    {
+     "text": "400",
+     "over": "gma",
+     "show": "w4",
+     "size": 0.7,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w6+0.5"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 2.4
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My grandma laughed four hundred times today."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "bro": [
+     0,
+     1.5,
+     0
+    ],
+    "mom": [
+     4.4,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "HA ?",
+     "over": "me",
+     "show": "w5",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "HA ?",
+     "over": "bro",
+     "show": "w5",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "HA ?",
+     "over": "mom",
+     "show": "w5",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w8"
+    }
+   ],
+   "text": "In my town, a number over your head counts every laugh."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12",
+     "over": "mom",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Mom had twelve."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "30",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "I had thirty."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.7,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My brother had zero."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.55,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ],
+   "text": "He never laughs."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     2.0,
+     2.0,
+     -20
+    ],
+    "gma": [
+     -4.5,
+     2.6,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "run",
+     "to": [
+      -1.4,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.4,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "not_shown": {
+    "tickled": "grandma pokes him"
+   },
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then Grandma tickled him."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "bro",
+     "show": 0,
+     "size": 0.55,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "hide": "w2"
+    },
+    {
+     "text": "999",
+     "over": "bro",
+     "show": "w2",
+     "size": 0.75,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w3+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "His number went crazy."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How many times did you laugh today?"
+  }
+ ]
+}

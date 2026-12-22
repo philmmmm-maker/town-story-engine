@@ -47,6 +47,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 43 | Lucky Number | `lucky_preview.mp4` | 15 s |
 | 44 | Secret Count | `secrets_preview.mp4` | 15 s |
 | 45 | Kindness Meter | `kindness_preview.mp4` | 15 s |
+| 46 | Giggle Counter | `giggles_preview.mp4` | 14 s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
