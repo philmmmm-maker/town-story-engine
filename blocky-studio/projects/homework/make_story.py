@@ -11,7 +11,7 @@ def BOOKS(x, z, n0, n1, appear=None, step=0, h=0.35, w=1.6, d=1.2, scale=1.0, y0
         jx = 0.12 * math.sin(i * 2.3) * scale
         out.append(dict(shape="box", pos=[x + jx, y0 + (i + 0.5) * h * scale, z], size=[w * scale, h * scale * 0.92, d * scale], color=COLS[i % 6], **k))
     return out
-POP = lambda *fs, g=2: [{"type": "pop", "at": f / 30, "gain": g} for f in fs]
+POP = lambda *fs, g=2: [{"type": "pop", "at": f, "gain": g} for f in fs]
 PX, PZ = 2.0, -5.0
 MANUAL_SFX.update({0: POP(6, 12, 18, 24, 30), 21: POP(0, 4, 8, g=3), 30: POP(0, 3, 6, 9, 12, g=4), 38: [{"type": "riser", "at": 0.0, "gain": -4}], 50: POP(2, g=-2)})
 

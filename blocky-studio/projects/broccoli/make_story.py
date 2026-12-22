@@ -13,7 +13,7 @@ def BROC(x, y, z, s=1.0, appear=None):
 PLATE = [dict(shape="cyl", pos=[1.8, 3.0, -3.6], size=[1.0, 0.08], color="#f6f2ea")]
 POT = [dict(shape="cyl", pos=[2.6, 1.4, -5.5], size=[1.6, 2.8, 1.4], color="#5a5a62"), dict(shape="cyl", pos=[2.6, 2.75, -5.5], size=[1.45, 0.1], color="#6aa83a"),
        dict(shape="box", pos=[1.0, 2.4, -5.5], size=[0.5, 0.2, 0.3], color="#3a3a40"), dict(shape="box", pos=[4.2, 2.4, -5.5], size=[0.5, 0.2, 0.3], color="#3a3a40")]
-POP = lambda *fs, g=2: [{"type": "pop", "at": f / 30, "gain": g} for f in fs]
+POP = lambda *fs, g=2: [{"type": "pop", "at": f, "gain": g} for f in fs]
 T = lambda *items: [props(*DINNER(0, -3.6, dish=False), *PLATE, *items)]
 MANUAL_SFX.update({0: POP(4, 14, 24), 9: POP(25), 17: POP(2, g=4), 23: POP(6, g=6), 34: [{"type": "riser", "at": 0.0, "gain": -4}], 41: [{"type": "crowd_cheer", "at": 0.3, "dur": "shot", "gain": -10}]})
 
