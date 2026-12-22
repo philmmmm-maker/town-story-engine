@@ -1,0 +1,581 @@
+{
+ "cast": {
+  "gma": "grandma",
+  "me": "mia",
+  "bro": "milo"
+ },
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "bro": [
+     -4.0,
+     -0.5,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      -0.5,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "fall",
+     "at": 0.7
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "dizzy",
+     "at": 0.7
+    }
+   ],
+   "signs": [
+    {
+     "text": "LUCK 1",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.5,
+     "color": "#f87171",
+     "z": 3.2,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.7,
+     0.5
+    ],
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    }
+   ],
+   "text": "My brother tripped three times before breakfast."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     -2.6,
+     2.0,
+     20
+    ],
+    "gma": [
+     2.6,
+     2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LUCK ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "LUCK ?",
+     "over": "gma",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w8"
+    }
+   ],
+   "text": "In my town, a number over your head shows how lucky you are today."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "50",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "I got fifty."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.65,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "My brother got one."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     -2.5,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "walk",
+     "to": [
+      -0.5,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "fall",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1.0,
+      "y": 1.4
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    }
+   ],
+   "text": "He tripped again."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "ticket",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Then Grandma found a ticket on the ground."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "WINNER!",
+     "over": "gma",
+     "show": "w3",
+     "size": 0.55,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+1.0"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "It was a winning ticket."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "100",
+     "over": "gma",
+     "show": "w3",
+     "size": 0.7,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Her number was one hundred."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How lucky are you today?"
+  }
+ ]
+}

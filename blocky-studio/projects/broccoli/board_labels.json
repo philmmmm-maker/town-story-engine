@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.5,
+  "line": "In this town, every time you complain about dinner,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 18 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 2.5,
+  "dur": 1.7,
+  "line": "your broccoli gets bigger.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_yuck",
+  "t": 4.2,
+  "dur": 1.17,
+  "line": "My brother said yuck.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 4,
+  "id": "04_double",
+  "t": 5.37,
+  "dur": 0.83,
+  "line": "It doubled.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_gross",
+  "t": 6.2,
+  "dur": 1.1,
+  "line": "He said it's gross.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "06_bigger",
+  "t": 7.3,
+  "dur": 1.17,
+  "line": "It got even bigger.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_noteat",
+  "t": 8.47,
+  "dur": 1.6,
+  "line": "Then he said I'm not eating this.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 8,
+  "id": "08_house",
+  "t": 10.07,
+  "dur": 1.8,
+  "line": "The broccoli was taller than the house.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 8 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "09_soup",
+  "t": 11.87,
+  "dur": 1.8,
+  "line": "Grandma made soup for the whole town.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 10,
+  "id": "10_you",
+  "t": 13.67,
+  "dur": 2.57,
+  "line": "What food do you complain about?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
