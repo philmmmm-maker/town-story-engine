@@ -1,0 +1,687 @@
+{
+ "cast": {
+  "dad": "dad",
+  "me": "mia",
+  "bro": "milo"
+ },
+ "beats": [
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": 0.15
+    }
+   ],
+   "signs": [
+    {
+     "text": "ZZZ",
+     "over": "dad",
+     "show": "w2",
+     "size": 0.5,
+     "color": "#c084fc",
+     "z": 3.0,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.8"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ],
+   "text": "Dad fell asleep before us."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -2.0,
+     2.0,
+     15
+    ],
+    "bro": [
+     2.0,
+     2.0,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Again."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "bro": [
+     0,
+     1.5,
+     0
+    ],
+    "dad": [
+     4.8,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": "w9"
+    },
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0:00",
+     "over": "me",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0:00",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "0:00",
+     "over": "dad",
+     "show": "w4",
+     "size": 0.4,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w8"
+    }
+   ],
+   "text": "In my town, a timer over your head shows when you will fall asleep."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 MIN",
+     "over": "me",
+     "show": "w2",
+     "size": 0.5,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Mine said ten minutes."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 HOURS",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "My brother's said two hours."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "dad": [
+     -4.0,
+     0.0,
+     45
+    ],
+    "me": [
+     1.4,
+     3.0,
+     -30
+    ],
+    "bro": [
+     4.8,
+     2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "walk",
+     "to": [
+      -2.0,
+      1.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.6
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    }
+   ],
+   "text": "Dad came in to read us a story."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 SEC",
+     "over": "dad",
+     "show": "w3",
+     "size": 0.55,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "His timer said three seconds."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "over": "dad",
+     "show": 0,
+     "size": 0.65,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.05,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Two."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": 0.25
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "dad",
+     "show": 0,
+     "size": 0.7,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      0,
+      0.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.05,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "One."
+  },
+  {
+   "set": "bedroom",
+   "look": "hall_night",
+   "place": {
+    "me": [
+     -1.5,
+     2.2,
+     10
+    ],
+    "dad": [
+     2.6,
+     1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.5
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Who falls asleep first in your house?"
+  }
+ ]
+}
