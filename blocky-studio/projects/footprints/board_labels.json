@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.13,
+  "line": "In this town, every time you sneak a snack,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 2.13,
+  "dur": 1.83,
+  "line": "you leave glowing footprints.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_sneak",
+  "t": 3.97,
+  "dur": 2.37,
+  "line": "Last night, my brother sneaked into the kitchen.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 4,
+  "id": "04_jar",
+  "t": 6.33,
+  "dur": 2.37,
+  "line": "Glowing steps, all the way to the cookie jar.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 5,
+  "id": "05_sleepwalk",
+  "t": 8.7,
+  "dur": 1.47,
+  "line": "He said he was sleepwalking.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "06_tenx",
+  "t": 10.17,
+  "dur": 2.43,
+  "line": "But the footprints went back and forth ten times.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 7,
+  "id": "07_mom",
+  "t": 12.6,
+  "dur": 1.4,
+  "line": "Mom just followed them to his room.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 14,
+  "dur": 2.8,
+  "line": "Do you sneak snacks at night?",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
