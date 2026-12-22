@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.33,
+  "line": "In this town, when you tell a joke that isn't funny,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 17 %"
+ },
+ {
+  "n": 2,
+  "id": "02_rule",
+  "t": 2.33,
+  "dur": 1.23,
+  "line": "crickets show up.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_cheese",
+  "t": 3.57,
+  "dur": 1.97,
+  "line": "My brother told a joke about cheese.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 4,
+  "id": "04_three",
+  "t": 5.53,
+  "dur": 0.97,
+  "line": "Three crickets.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05_chair",
+  "t": 6.5,
+  "dur": 1.43,
+  "line": "He told one about a chair.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "06_ten",
+  "t": 7.93,
+  "dur": 0.97,
+  "line": "Ten crickets.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_grandpa",
+  "t": 8.9,
+  "dur": 1.57,
+  "line": "Then Grandpa told a joke.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 8,
+  "id": "08_laugh",
+  "t": 10.47,
+  "dur": 2.67,
+  "line": "Everyone laughed so hard, the crickets ran away.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 9,
+  "id": "09_you",
+  "t": 13.13,
+  "dur": 2.2,
+  "line": "Tell me your best joke!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ }
+]
