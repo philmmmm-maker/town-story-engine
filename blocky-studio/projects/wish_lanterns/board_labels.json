@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.87,
+  "line": "In this town, every wish turns into a glowing lantern.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 14 %, rising"
+ },
+ {
+  "n": 2,
+  "id": "02_puppy",
+  "t": 2.87,
+  "dur": 1.4,
+  "line": "My brother wished for a puppy.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 3,
+  "id": "03_blue",
+  "t": 4.27,
+  "dur": 1.6,
+  "line": "Up went a little blue lantern.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, rising"
+ },
+ {
+  "n": 4,
+  "id": "04_quiet",
+  "t": 5.87,
+  "dur": 1.7,
+  "line": "Mom wished for one quiet minute.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 5,
+  "id": "05_purple",
+  "t": 7.57,
+  "dur": 1.03,
+  "line": "Hers was purple.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, rising"
+ },
+ {
+  "n": 6,
+  "id": "06_grandpa",
+  "t": 8.6,
+  "dur": 2.3,
+  "line": "Then Grandpa wished that everyone would be happy.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 7,
+  "id": "07_gold",
+  "t": 10.9,
+  "dur": 1.57,
+  "line": "The whole sky glowed gold.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 4 %, rising"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 12.47,
+  "dur": 2,
+  "line": "What would you wish for?",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]

@@ -56,6 +56,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 52 | Yawn Counter | `yawns_preview.mp4` | 14s |
 | 53 | Bored Counter | `bored_preview.mp4` | 16s |
 | 54 | Bad Joke Counter | `jokes_preview.mp4` | 15s |
+| 55 | Selfie Counter | `selfies_preview.mp4` | 15s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
