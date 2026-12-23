@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.2,
+  "line": "In this town, when you share something, it doubles.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 2,
+  "id": "02_cookie",
+  "t": 2.2,
+  "dur": 1.7,
+  "line": "My brother shared his cookie with me.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 3,
+  "id": "03_pop1",
+  "t": 3.9,
+  "dur": 0.63,
+  "line": "Pop!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_both",
+  "t": 4.53,
+  "dur": 1.17,
+  "line": "Now we both had one.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 5,
+  "id": "05_umbrella",
+  "t": 5.7,
+  "dur": 2.1,
+  "line": "Mom shared her umbrella with a stranger.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 6,
+  "id": "06_pop2",
+  "t": 7.8,
+  "dur": 0.6,
+  "line": "Pop!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 5 %, shake"
+ },
+ {
+  "n": 7,
+  "id": "07_two",
+  "t": 8.4,
+  "dur": 1.03,
+  "line": "Two umbrellas.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 3 %"
+ },
+ {
+  "n": 8,
+  "id": "08_pie",
+  "t": 9.43,
+  "dur": 2.8,
+  "line": "Then Grandma shared her apple pie with the whole street.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 9,
+  "id": "09_everywhere",
+  "t": 12.23,
+  "dur": 1.1,
+  "line": "Pies everywhere!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide"
+ },
+ {
+  "n": 10,
+  "id": "10_you",
+  "t": 13.33,
+  "dur": 1.87,
+  "line": "What would you share?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
