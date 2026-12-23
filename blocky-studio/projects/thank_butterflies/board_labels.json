@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 4.07,
+  "line": "In this town, every time you say thank you, a butterfly flies out.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 2,
+  "id": "02_bus",
+  "t": 4.07,
+  "dur": 1.5,
+  "line": "Mom thanked the bus driver.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 3,
+  "id": "03_orange",
+  "t": 5.57,
+  "dur": 1.33,
+  "line": "One orange butterfly!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 4,
+  "id": "04_forgot",
+  "t": 6.9,
+  "dur": 1.53,
+  "line": "My brother forgot to say it.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 5,
+  "id": "05_none",
+  "t": 8.43,
+  "dur": 1.03,
+  "line": "No butterfly.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 3 %"
+ },
+ {
+  "n": 6,
+  "id": "06_ten",
+  "t": 9.47,
+  "dur": 1.73,
+  "line": "So he said thank you ten times.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 7,
+  "id": "07_garden",
+  "t": 11.2,
+  "dur": 2.57,
+  "line": "The whole street turned into a butterfly garden.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 5 %"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 13.77,
+  "dur": 2.2,
+  "line": "Who will you thank today?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]

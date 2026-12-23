@@ -1,0 +1,96 @@
+[
+ {
+  "t": 1.6333333333333333,
+  "type": "pop_soft"
+ },
+ {
+  "t": 1.6666666666666667,
+  "type": "whoosh_air",
+  "gain": -6
+ },
+ {
+  "t": 5.633333333333334,
+  "type": "pop_soft",
+  "gain": -2
+ },
+ {
+  "t": 5.666666666666667,
+  "type": "whoosh_air",
+  "gain": -8
+ },
+ {
+  "t": 8.566666666666666,
+  "type": "thud",
+  "gain": -8
+ },
+ {
+  "t": 10,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.1,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.2,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.3,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.4,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.5,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.6,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.7,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.8,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 10.9,
+  "type": "pop_soft",
+  "gain": -4
+ },
+ {
+  "t": 11.2,
+  "type": "whoosh_air",
+  "gain": -2
+ },
+ {
+  "t": 11.8,
+  "type": "crowd_cheer",
+  "gain": -6
+ },
+ {
+  "t": 14.1,
+  "type": "pop_soft",
+  "gain": -2
+ },
+ {
+  "t": 14.133333333333333,
+  "type": "whoosh_air",
+  "gain": -8
+ }
+]
