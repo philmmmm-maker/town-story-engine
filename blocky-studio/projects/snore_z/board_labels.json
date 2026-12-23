@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.3,
+  "line": "In this town, when you snore, big Z's float out of your nose.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 2,
+  "id": "02_tiny",
+  "t": 3.3,
+  "dur": 1.87,
+  "line": "My brother snores tiny little Z's.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_medium",
+  "t": 5.17,
+  "dur": 1.53,
+  "line": "Mom snores medium Z's.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 4,
+  "id": "04_grandpa",
+  "t": 6.7,
+  "dur": 1.07,
+  "line": "But Grandpa?",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 5,
+  "id": "05_lamp",
+  "t": 7.77,
+  "dur": 2.73,
+  "line": "His Z's are so big, they knock over the lamp post.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 4 %, shake"
+ },
+ {
+  "n": 6,
+  "id": "06_street",
+  "t": 10.5,
+  "dur": 1.6,
+  "line": "Then the whole street fell asleep.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 7,
+  "id": "07_sky",
+  "t": 12.1,
+  "dur": 1.7,
+  "line": "The night sky filled up with Z's.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 4 %, rising"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 13.8,
+  "dur": 1.83,
+  "line": "Do you snore?",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
