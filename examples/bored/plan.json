@@ -1,0 +1,578 @@
+{
+ "cast": {
+  "me": "mia",
+  "mom": "mom",
+  "bro": "milo"
+ },
+ "beats": [
+  {
+   "set": "bedroom",
+   "place": {
+    "bro": [
+     -4.0,
+     0.0,
+     40
+    ],
+    "me": [
+     2.6,
+     1.6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      -1.4,
+      1.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "14",
+     "over": "bro",
+     "show": "w5",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 3.2,
+     "sfx": "ui_pop",
+     "shake": [
+      "w5",
+      "w5+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w5"
+    }
+   ],
+   "text": "My brother said I'm bored fourteen times this morning."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "me": [
+     0,
+     1.5,
+     0
+    ],
+    "bro": [
+     4.4,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "BORED ?",
+     "over": "mom",
+     "show": "w4",
+     "size": 0.33,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "BORED ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.33,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "BORED ?",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.33,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w8"
+    }
+   ],
+   "text": "In my town, a number over your head counts every time you say you're bored."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "mom",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Mom had zero."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "I had three."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "14",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.7,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My brother had fourteen."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -2.4,
+     1.0,
+     25
+    ],
+    "bro": [
+     2.4,
+     1.0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "14",
+     "over": "bro",
+     "show": 0,
+     "size": 0.4,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then Mom said, okay, you can wash the dishes."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     -2.5,
+     2.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      2.5,
+      2.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "14",
+     "over": "bro",
+     "show": 0,
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.2
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Suddenly, he wasn't bored at all."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "When were you bored today?"
+  }
+ ]
+}
