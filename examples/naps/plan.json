@@ -6,19 +6,24 @@
  },
  "beats": [
   {
-   "set": "dining_room",
+   "set": "driveway",
    "place": {
     "me": [
      -5.0,
-     0.0,
+     0.5,
      25
+    ],
+    "gma": [
+     1.6,
+     1.8,
+     -15
     ]
    },
    "do": [
     {
      "who": "gma",
      "do": "sit",
-     "on": "chair2",
+     "on": "floor",
      "at": 0
     },
     {
@@ -31,8 +36,8 @@
      "who": "me",
      "do": "run",
      "to": [
-      -2.4,
-      1.6
+      -2.6,
+      1.4
      ],
      "at": 0
     },
@@ -79,12 +84,19 @@
     {
      "on": {
       "x": 0,
-      "y": 1.0
+      "y": 1.8
      },
      "size": "wide",
      "height": "chest",
      "az": 0,
      "at": 0
+    },
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w3"
     }
    ],
    "text": "Grandma took six naps today."
@@ -373,19 +385,24 @@
    "text": "Grandma had six."
   },
   {
-   "set": "dining_room",
+   "set": "driveway",
    "place": {
+    "gma": [
+     -2.2,
+     1.8,
+     15
+    ],
     "dad": [
-     0,
-     3.5,
-     -30
+     3.4,
+     2.2,
+     -15
     ]
    },
    "do": [
     {
      "who": "gma",
      "do": "sit",
-     "on": "chair2",
+     "on": "floor",
      "at": 0
     },
     {
@@ -397,7 +414,7 @@
     {
      "who": "dad",
      "do": "sit",
-     "on": "chair5",
+     "on": "floor",
      "at": "w2"
     },
     {
@@ -440,10 +457,10 @@
    "shots": [
     {
      "on": {
-      "x": 0,
-      "y": 1.0
+      "x": 0.6,
+      "y": 2.0
      },
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "at": 0
@@ -452,13 +469,24 @@
    "text": "Then Dad sat down next to her, just for a minute."
   },
   {
-   "set": "dining_room",
-   "place": {},
+   "set": "driveway",
+   "place": {
+    "gma": [
+     -2.2,
+     1.8,
+     15
+    ],
+    "dad": [
+     3.4,
+     2.2,
+     -15
+    ]
+   },
    "do": [
     {
      "who": "gma",
      "do": "sit",
-     "on": "chair2",
+     "on": "floor",
      "at": 0
     },
     {
@@ -470,7 +498,7 @@
     {
      "who": "dad",
      "do": "sit",
-     "on": "chair5",
+     "on": "floor",
      "at": 0
     },
     {
@@ -528,8 +556,8 @@
    "shots": [
     {
      "on": {
-      "x": 0,
-      "y": 1.0
+      "x": 0.6,
+      "y": 2.0
      },
      "size": "medium",
      "height": "chest",
