@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.07,
+  "line": "In this town, every time you whistle, a bird flies out.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 2,
+  "id": "02_one",
+  "t": 3.07,
+  "dur": 2.43,
+  "line": "My brother whistled once. One little bird.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_five",
+  "t": 5.5,
+  "dur": 2.17,
+  "line": "Mom whistled a song. Five birds.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 4,
+  "id": "04_loud",
+  "t": 7.67,
+  "dur": 4.73,
+  "line": "Then Grandpa whistled so loud, a thousand birds came out and carried him away.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, shake"
+ },
+ {
+  "n": 5,
+  "id": "05_sky",
+  "t": 12.4,
+  "dur": 1.7,
+  "line": "Now he waves at us from the sky.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide"
+ },
+ {
+  "n": 6,
+  "id": "06_you",
+  "t": 14.1,
+  "dur": 1.83,
+  "line": "Can you whistle?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
