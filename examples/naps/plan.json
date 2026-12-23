@@ -460,7 +460,7 @@
       "x": 0.6,
       "y": 2.0
      },
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 0,
      "at": 0
@@ -559,7 +559,7 @@
       "x": 0.6,
       "y": 2.0
      },
-     "size": "medium",
+     "size": "wide",
      "height": "chest",
      "az": 10,
      "at": 0
