@@ -1,0 +1,597 @@
+{
+ "cast": {
+  "me": "mia",
+  "dad": "dad",
+  "gma": "grandma"
+ },
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -5.0,
+     0.0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      -2.4,
+      1.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "gma",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 2.6,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Grandma took six naps today."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "me": [
+     0,
+     1.5,
+     0
+    ],
+    "gma": [
+     4.4,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "NAPS ?",
+     "over": "dad",
+     "show": "w4",
+     "size": 0.33,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "NAPS ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.33,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "NAPS ?",
+     "over": "gma",
+     "show": "w4",
+     "size": 0.33,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w8"
+    }
+   ],
+   "text": "In my town, a number over your head counts every nap."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "dad",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Dad had zero."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "I had one."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "gma",
+     "show": "w2",
+     "size": 0.7,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Grandma had six."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     3.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "chair5",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "bored",
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "dad",
+     "show": 0,
+     "size": 0.4,
+     "color": "#4ade80",
+     "z": 2.6,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "6",
+     "over": "gma",
+     "show": 0,
+     "size": 0.4,
+     "color": "#fb923c",
+     "z": 2.6,
+     "sfx": "ui_pop"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Then Dad sat down next to her, just for a minute."
+  },
+  {
+   "set": "dining_room",
+   "place": {},
+   "do": [
+    {
+     "who": "gma",
+     "do": "sit",
+     "on": "chair2",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "sit",
+     "on": "chair5",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "dad",
+     "show": 0,
+     "size": 0.45,
+     "color": "#4ade80",
+     "z": 2.6,
+     "sfx": "ui_pop",
+     "hide": "w3"
+    },
+    {
+     "text": "1",
+     "over": "dad",
+     "show": "w3",
+     "size": 0.6,
+     "color": "#fb923c",
+     "z": 2.6,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    },
+    {
+     "text": "6",
+     "over": "gma",
+     "show": 0,
+     "size": 0.4,
+     "color": "#fb923c",
+     "z": 2.6,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Now Dad had one too."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Who naps the most in your house?"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 1.93,
+  "line": "In this town, when you giggle, you float.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 2,
+  "id": "02_video",
+  "t": 1.93,
+  "dur": 1.83,
+  "line": "My brother giggled at a funny video.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 3,
+  "id": "03_roof",
+  "t": 3.77,
+  "dur": 1.43,
+  "line": "He bumped his head on a roof!",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 3 %, shake"
+ },
+ {
+  "n": 4,
+  "id": "04_dance",
+  "t": 5.2,
+  "dur": 1.9,
+  "line": "Mom giggled at Grandma's silly dance.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 6 %"
+ },
+ {
+  "n": 5,
+  "id": "05_over",
+  "t": 7.1,
+  "dur": 1.4,
+  "line": "She floated right over her.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 4 %"
+ },
+ {
+  "n": 6,
+  "id": "06_joke",
+  "t": 8.5,
+  "dur": 2.27,
+  "line": "Then Grandpa told the funniest joke ever.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 7,
+  "id": "07_clouds",
+  "t": 10.77,
+  "dur": 1.97,
+  "line": "Everybody floated up into the clouds.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, rising"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 12.73,
+  "dur": 2.03,
+  "line": "Who makes you giggle?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
