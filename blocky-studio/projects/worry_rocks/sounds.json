@@ -1,0 +1,94 @@
+[
+ {
+  "t": 2.1333333333333333,
+  "type": "thud",
+  "gain": -4
+ },
+ {
+  "t": 2.3,
+  "type": "thud",
+  "gain": -3
+ },
+ {
+  "t": 2.466666666666667,
+  "type": "thud",
+  "gain": -2
+ },
+ {
+  "t": 4.966666666666667,
+  "type": "thud"
+ },
+ {
+  "t": 5.166666666666667,
+  "type": "thud"
+ },
+ {
+  "t": 5.433333333333334,
+  "type": "thud"
+ },
+ {
+  "t": 6.266666666666667,
+  "type": "pop_soft",
+  "gain": -6
+ },
+ {
+  "t": 6.4,
+  "type": "pop_soft",
+  "gain": -6
+ },
+ {
+  "t": 6.533333333333333,
+  "type": "pop_soft",
+  "gain": -6
+ },
+ {
+  "t": 6.666666666666667,
+  "type": "pop_soft",
+  "gain": -6
+ },
+ {
+  "t": 10.5,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 10.7,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 10.9,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 11.1,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 11.3,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 11.5,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 11.7,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 11.9,
+  "type": "whoosh_quick",
+  "gain": -4
+ },
+ {
+  "t": 12.7,
+  "type": "ding",
+  "gain": -2
+ }
+]
