@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.93,
+  "line": "In this town, every time you whine, a bee buzzes out.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 2,
+  "id": "02_broc",
+  "t": 2.93,
+  "dur": 2.7,
+  "line": "My brother whined about his broccoli. One bee.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_rain",
+  "t": 5.63,
+  "dur": 2.33,
+  "line": "Mom whined about the rain. Three bees.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 4,
+  "id": "04_everything",
+  "t": 7.97,
+  "dur": 1.93,
+  "line": "Then Grandpa whined about everything,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 5,
+  "id": "05_chase",
+  "t": 9.9,
+  "dur": 2.73,
+  "line": "and a giant swarm chased him down the street.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide"
+ },
+ {
+  "n": 6,
+  "id": "06_thanks",
+  "t": 12.63,
+  "dur": 1.5,
+  "line": "So he said thank you instead.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_honey",
+  "t": 14.13,
+  "dur": 1.33,
+  "line": "The bees made him honey.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 15.47,
+  "dur": 2.13,
+  "line": "What do you whine about?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
