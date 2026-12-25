@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 4.37,
+  "line": "In this town, every time you say something kind, a gold coin pops out.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 2,
+  "id": "02_hair",
+  "t": 4.37,
+  "dur": 2.9,
+  "line": "My brother told Mom her hair looked nice. One coin.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_teacher",
+  "t": 7.27,
+  "dur": 2.6,
+  "line": "Mom said thank you to the teacher. Three coins.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 4,
+  "id": "04_everyone",
+  "t": 9.87,
+  "dur": 2.43,
+  "line": "Then Grandpa said nice things to everyone, and",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 5,
+  "id": "05_rain",
+  "t": 12.3,
+  "dur": 2.33,
+  "line": "coins rained down on the whole street.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 3 %"
+ },
+ {
+  "n": 6,
+  "id": "06_cheer",
+  "t": 14.63,
+  "dur": 1.1,
+  "line": "Everybody cheered.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_smile",
+  "t": 15.73,
+  "dur": 1.47,
+  "line": "And Grandpa just smiled.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 17.2,
+  "dur": 2.53,
+  "line": "What kind thing will you say today?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]

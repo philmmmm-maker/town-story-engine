@@ -64,6 +64,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 60 | High Five Counter | `fives_preview.mp4` | 14s |
 | 61 | Hello Counter | `hellos_preview.mp4` | 14s |
 | 62 | Jump Counter | `jumps_preview.mp4` | 14s |
+| 63 | Yes Counter | `yeses_preview.mp4` | 15s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
