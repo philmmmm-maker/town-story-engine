@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 2.83,
+  "line": "In this town, every time you sigh, a leaf blows out.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 2,
+  "id": "02_homework",
+  "t": 2.83,
+  "dur": 2.43,
+  "line": "My brother sighed at his homework. One leaf.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_dishes",
+  "t": 5.27,
+  "dur": 2.3,
+  "line": "Mom sighed at the dishes. Three leaves.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 4,
+  "id": "04_big",
+  "t": 7.57,
+  "dur": 1.53,
+  "line": "Then Grandpa sighed so big,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 5,
+  "id": "05_buried",
+  "t": 9.1,
+  "dur": 2.2,
+  "line": "the whole street got buried in leaves.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "wide, push-in 3 %"
+ },
+ {
+  "n": 6,
+  "id": "06_jump",
+  "t": 11.3,
+  "dur": 1.37,
+  "line": "So we jumped in the pile.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_laugh",
+  "t": 12.67,
+  "dur": 1.27,
+  "line": "Even Grandpa laughed.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "close-up"
+ },
+ {
+  "n": 8,
+  "id": "08_you",
+  "t": 13.93,
+  "dur": 1.93,
+  "line": "What makes you sigh?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ }
+]
