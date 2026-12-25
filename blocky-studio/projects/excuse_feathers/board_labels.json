@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook",
+  "t": 0,
+  "dur": 3.8,
+  "line": "In this town, every time you make an excuse, a feather floats out.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 2,
+  "id": "02_homework",
+  "t": 3.8,
+  "dur": 2.97,
+  "line": "My brother said the dog ate his homework. One feather.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 3,
+  "id": "03_cook",
+  "t": 6.77,
+  "dur": 2.8,
+  "line": "Mom said she was too tired to cook. Three feathers.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 4,
+  "id": "04_many",
+  "t": 9.57,
+  "dur": 2.1,
+  "line": "Then Grandpa made so many excuses,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 5,
+  "id": "05_chicken",
+  "t": 11.67,
+  "dur": 2.73,
+  "line": "he got covered in feathers like a big chicken.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 6,
+  "id": "06_truth",
+  "t": 14.4,
+  "dur": 1.63,
+  "line": "So he finally told the truth.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 7,
+  "id": "07_you",
+  "t": 16.03,
+  "dur": 2.2,
+  "line": "What excuse do you make?",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 5 %"
+ }
+]
