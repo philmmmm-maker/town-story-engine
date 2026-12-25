@@ -1,0 +1,720 @@
+{
+ "cast": {
+  "me": "mia",
+  "dad": "dad",
+  "bro": "milo",
+  "mom": "mom",
+  "gma": "grandma"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -1.0,
+     1.6,
+     20
+    ],
+    "me": [
+     3.2,
+     2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "shrug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "20",
+     "over": "dad",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.0,
+      "y": 1.8
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ],
+   "text": "Dad shrugged twenty times today."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "me": [
+     0,
+     1.5,
+     0
+    ],
+    "dad": [
+     4.4,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SHRUGS ?",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.3,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "SHRUGS ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.3,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "SHRUGS ?",
+     "over": "dad",
+     "show": "w4",
+     "size": 0.3,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w7"
+    }
+   ],
+   "text": "In my town, a number over your head counts every shrug."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My brother had three."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "I had six."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "20",
+     "over": "dad",
+     "show": "w3",
+     "size": 0.7,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Dad had twenty."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -5.4,
+     2.0,
+     40
+    ],
+    "dad": [
+     -1.6,
+     3.0,
+     0
+    ],
+    "bro": [
+     1.6,
+     1.0,
+     0
+    ],
+    "me": [
+     4.8,
+     3.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w11"
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w11"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "confused",
+     "at": "w11"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "confused",
+     "at": "w11"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "confused",
+     "at": "w11"
+    }
+   ],
+   "signs": [
+    {
+     "text": "WHO?",
+     "over": "mom",
+     "show": "w4",
+     "size": 0.45,
+     "color": "#f87171",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ],
+    [
+     "ui_pop",
+     "w11",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w8"
+    }
+   ],
+   "text": "Then Mom asked who made the mess, and everyone shrugged at once."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -5.6,
+     3.2,
+     25
+    ],
+    "bro": [
+     -2.2,
+     0.6,
+     10
+    ],
+    "me": [
+     1.0,
+     3.4,
+     -10
+    ],
+    "gma": [
+     5.2,
+     0.8,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "shrug",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "pose",
+     "pose": "shrug",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "confused",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "blank",
+     "at": 0
+    }
+   ],
+   "signs": [],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Everyone except Grandma."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": 70,
+     "nod": 0,
+     "at": "w2"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "...",
+     "over": "gma",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "gma",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "Grandma just looked away."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How many times did you shrug today?"
+  }
+ ]
+}

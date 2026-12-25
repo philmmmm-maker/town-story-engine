@@ -67,6 +67,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 63 | Yes Counter | `yeses_preview.mp4` | 15s |
 | 64 | Gasp Counter | `gasps_preview.mp4` | 15s |
 | 65 | Point Counter | `points_preview.mp4` | 15s |
+| 66 | Shrug Counter | `shrugs_preview.mp4` | 16s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
