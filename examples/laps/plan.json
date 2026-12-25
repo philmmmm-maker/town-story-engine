@@ -1,0 +1,700 @@
+{
+ "cast": {
+  "me": "mia",
+  "dad": "dad",
+  "bro": "milo",
+  "gma": "grandma"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     -6.0,
+     4.0,
+     90
+    ],
+    "me": [
+     2.6,
+     0.4,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "run",
+     "to": [
+      6.0,
+      4.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "50",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w4",
+      "w4+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "My brother ran fifty laps today."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "me": [
+     0,
+     1.5,
+     0
+    ],
+    "bro": [
+     4.4,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LAPS ?",
+     "over": "dad",
+     "show": "w4",
+     "size": 0.3,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "LAPS ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.3,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "LAPS ?",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.3,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w7"
+    }
+   ],
+   "text": "In my town, a number over your head counts every lap."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "pain",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "dad",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Dad had one."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "12",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "I had twelve."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "50",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.7,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My brother had fifty."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -4.0,
+     0.2,
+     0
+    ],
+    "bro": [
+     0,
+     0.2,
+     0
+    ],
+    "me": [
+     4.0,
+     0.2,
+     0
+    ],
+    "gma": [
+     -9.0,
+     4.2,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "run",
+     "to": [
+      9.0,
+      4.2
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": 40,
+     "nod": 0,
+     "at": "w7"
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "turn": 40,
+     "nod": 0,
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 40,
+     "nod": 0,
+     "at": "w7"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "confused",
+     "at": "w7"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "confused",
+     "at": "w7"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "confused",
+     "at": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "dad",
+     "show": "w9",
+     "size": 0.4,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "?",
+     "over": "bro",
+     "show": "w9",
+     "size": 0.4,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "?",
+     "over": "me",
+     "show": "w9",
+     "size": 0.4,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.8
+    ],
+    [
+     "ui_pop",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w7"
+    }
+   ],
+   "text": "Then Grandma ran one lap so fast, nobody even saw her."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -5.0,
+     2.8,
+     30
+    ],
+    "gma": [
+     0,
+     1.2,
+     0
+    ],
+    "bro": [
+     5.0,
+     2.8,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "point",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "bro",
+     "do": "point",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "gma",
+     "show": "w2",
+     "size": 0.55,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Now everyone wants Grandma on their team."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      0.4,
+      3.6
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How many laps did you run today?"
+  }
+ ]
+}
