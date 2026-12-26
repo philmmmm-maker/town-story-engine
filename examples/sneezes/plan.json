@@ -1,0 +1,701 @@
+{
+ "cast": {
+  "me": "mia",
+  "mom": "mom",
+  "bro": "milo",
+  "gpa": "grandpa"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     -1.0,
+     1.6,
+     20
+    ],
+    "me": [
+     3.2,
+     2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "bored",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "15",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.5,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1.0,
+      "y": 1.8
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": 0
+    }
+   ],
+   "text": "My brother sneezed fifteen times today."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -4.4,
+     2.5,
+     40
+    ],
+    "me": [
+     0,
+     1.5,
+     0
+    ],
+    "bro": [
+     4.4,
+     2.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "scream",
+     "at": "w8"
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SNEEZES ?",
+     "over": "mom",
+     "show": "w4",
+     "size": 0.28,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "SNEEZES ?",
+     "over": "me",
+     "show": "w4",
+     "size": 0.28,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "SNEEZES ?",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.28,
+     "color": "#60a5fa",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w7"
+    }
+   ],
+   "text": "In my town, a number over your head counts every sneeze."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "over": "mom",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "Mom had two."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "over": "me",
+     "show": "w2",
+     "size": 0.65,
+     "color": "#4ade80",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    }
+   ],
+   "text": "I had five."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "bro": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": "w2"
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "15",
+     "over": "bro",
+     "show": "w3",
+     "size": 0.7,
+     "color": "#fb923c",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w3",
+      "w3+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "bro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ],
+   "text": "My brother had fifteen."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -6.4,
+     1.0,
+     15
+    ],
+    "me": [
+     -2.0,
+     0.4,
+     10
+    ],
+    "bro": [
+     3.0,
+     1.0,
+     0
+    ],
+    "gpa": [
+     6.0,
+     3.4,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "gpa",
+     "do": "look",
+     "turn": 0,
+     "nod": 20,
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "fall",
+     "face": "dizzy",
+     "at": "w8",
+     "direction": -1
+    },
+    {
+     "who": "bro",
+     "do": "fall",
+     "face": "dizzy",
+     "at": "w8",
+     "direction": -1
+    },
+    {
+     "who": "me",
+     "do": "fall",
+     "face": "dizzy",
+     "at": "w8",
+     "direction": -1
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "gpa",
+     "show": "w5",
+     "size": 0.5,
+     "color": "#facc15",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w5",
+      "w5+0.6"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w5",
+     0.5
+    ],
+    [
+     "whoosh",
+     "w4",
+     0.9
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w7"
+    }
+   ],
+   "text": "Then Grandpa sneezed just once, and everybody fell right over."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -3.4,
+     2.0,
+     20
+    ],
+    "me": [
+     0,
+     1.4,
+     0
+    ],
+    "bro": [
+     3.4,
+     2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "bro",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "bro",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "BLESS YOU!",
+     "over": "mom",
+     "show": "w4",
+     "size": 0.28,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "BLESS YOU!",
+     "over": "me",
+     "show": "w4",
+     "size": 0.28,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    },
+    {
+     "text": "BLESS YOU!",
+     "over": "bro",
+     "show": "w4",
+     "size": 0.28,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 2.0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "Now we all say bless you very fast."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": 0,
+     "size": 0.6,
+     "color": "#f472b6",
+     "z": 6.4,
+     "sfx": "ui_pop",
+     "shake": [
+      "w2",
+      "w2+0.6"
+     ]
+    }
+   ],
+   "sfx": [],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "me",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ],
+   "text": "How many times did you sneeze today?"
+  }
+ ]
+}
