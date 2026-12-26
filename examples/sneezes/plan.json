@@ -401,24 +401,19 @@
    "set": "driveway",
    "place": {
     "mom": [
-     -6.4,
-     1.0,
+     -3.6,
+     0.4,
      15
     ],
-    "me": [
-     -2.0,
-     0.4,
-     10
-    ],
-    "bro": [
-     3.0,
-     1.0,
+    "gpa": [
+     0,
+     3.4,
      0
     ],
-    "gpa": [
-     6.0,
-     3.4,
-     -35
+    "bro": [
+     3.6,
+     0.4,
+     -15
     ]
    },
    "do": [
@@ -454,12 +449,6 @@
      "at": 0
     },
     {
-     "who": "me",
-     "do": "face",
-     "face": "happy",
-     "at": 0
-    },
-    {
      "who": "mom",
      "do": "fall",
      "face": "dizzy",
@@ -468,13 +457,6 @@
     },
     {
      "who": "bro",
-     "do": "fall",
-     "face": "dizzy",
-     "at": "w8",
-     "direction": -1
-    },
-    {
-     "who": "me",
      "do": "fall",
      "face": "dizzy",
      "at": "w8",
