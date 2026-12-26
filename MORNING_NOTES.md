@@ -72,6 +72,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 68 | Facepalm Counter | `facepalms_preview.mp4` | 15s |
 | 69 | Lap Counter | `laps_preview.mp4` | 15s |
 | 70 | Cheer Counter | `cheers_preview.mp4` | 14s |
+| 71 | Worry Counter | `worries_preview.mp4` | 15s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
