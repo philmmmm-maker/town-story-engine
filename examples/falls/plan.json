@@ -594,7 +594,8 @@
      "who": "me",
      "do": "fall",
      "face": "joy",
-     "at": "w5"
+     "at": "w5",
+     "direction": -1
     },
     {
      "who": "me",
