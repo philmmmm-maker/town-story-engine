@@ -74,6 +74,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 70 | Cheer Counter | `cheers_preview.mp4` | 14s |
 | 71 | Worry Counter | `worries_preview.mp4` | 15s |
 | 72 | Spin Counter | `spins_preview.mp4` | 16s |
+| 73 | Fall Counter | `falls_preview.mp4` | 15s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
