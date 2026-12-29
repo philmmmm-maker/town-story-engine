@@ -1,0 +1,66 @@
+[
+ {
+  "t": 2.6666666666666665,
+  "type": "pop_soft",
+  "gain": -5
+ },
+ {
+  "t": 5.7,
+  "type": "pop_soft",
+  "gain": -5
+ },
+ {
+  "t": 8.333333333333334,
+  "type": "pop_soft",
+  "gain": -5
+ },
+ {
+  "t": 8.533333333333333,
+  "type": "pop_soft",
+  "gain": -7
+ },
+ {
+  "t": 11,
+  "type": "riser",
+  "gain": -2
+ },
+ {
+  "t": 12.2,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 12.2,
+  "type": "pop_soft",
+  "gain": -6
+ },
+ {
+  "t": 12.333333333333334,
+  "type": "pop_soft",
+  "gain": -7
+ },
+ {
+  "t": 12.466666666666667,
+  "type": "pop_soft",
+  "gain": -8
+ },
+ {
+  "t": 12.6,
+  "type": "pop_soft",
+  "gain": -9
+ },
+ {
+  "t": 12.733333333333333,
+  "type": "pop_soft",
+  "gain": -10
+ },
+ {
+  "t": 12.866666666666667,
+  "type": "pop_soft",
+  "gain": -11
+ },
+ {
+  "t": 14.2,
+  "type": "pop_c",
+  "gain": -3
+ }
+]
