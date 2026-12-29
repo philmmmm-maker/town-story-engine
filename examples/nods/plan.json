@@ -437,7 +437,8 @@
     },
     {
      "who": "gma",
-     "do": "sleep",
+     "do": "face",
+     "face": "sleep",
      "at": "w8"
     },
     {
@@ -530,35 +531,18 @@
   {
    "set": "driveway",
    "place": {
-    "me": [
-     -2.6,
-     2.0,
-     20
-    ],
     "gma": [
-     2.6,
+     0,
      2.0,
-     -20
+     0
     ]
    },
    "do": [
     {
      "who": "gma",
      "do": "face",
-     "face": "sleepy",
+     "face": "sleep",
      "at": 0
-    },
-    {
-     "who": "me",
-     "do": "pose",
-     "pose": "shrug",
-     "at": "w3"
-    },
-    {
-     "who": "me",
-     "do": "face",
-     "face": "blushing",
-     "at": "w3"
     }
    ],
    "signs": [
@@ -585,10 +569,7 @@
    ],
    "shots": [
     {
-     "on": {
-      "x": 0,
-      "y": 2.0
-     },
+     "on": "gma",
      "size": "medium",
      "height": "chest",
      "az": 0,
