@@ -419,9 +419,21 @@
     },
     {
      "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6+0.15"
+    },
+    {
+     "who": "dad",
      "do": "face",
      "face": "worried",
      "at": "w9"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9+0.15"
     },
     {
      "who": "bro",
@@ -572,6 +584,18 @@
      "who": "dad",
      "do": "hop",
      "at": "w5"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5+0.6"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5+0.6"
     }
    ],
    "signs": [],
