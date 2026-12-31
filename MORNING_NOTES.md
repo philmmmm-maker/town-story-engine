@@ -97,6 +97,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 93 | Blink Counter | `blinks_preview.mp4` | 16s |
 | 94 | Hum Counter | `hums_preview.mp4` | 16s |
 | 95 | Snap Counter | `snaps_preview.mp4` | 16s |
+| 96 | Tap Counter | `taps_preview.mp4` | 16s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
