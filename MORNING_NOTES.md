@@ -91,6 +91,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 87 | Stomp Counter | `stomps_preview.mp4` | 17s |
 | 88 | Sigh Counter | `sighs_preview.mp4` | 16s |
 | 89 | Shush Counter | `shushes_preview.mp4` | 17s |
+| 90 | Bow Counter | `bows_preview.mp4` | 16s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
