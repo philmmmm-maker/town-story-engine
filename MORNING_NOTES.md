@@ -94,6 +94,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 90 | Bow Counter | `bows_preview.mp4` | 16s |
 | 91 | Wave Counter | `waves_preview.mp4` | 17s |
 | 92 | Sniff Counter | `sniffs_preview.mp4` | 17s |
+| 93 | Blink Counter | `blinks_preview.mp4` | 16s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
