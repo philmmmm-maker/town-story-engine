@@ -104,6 +104,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 100 | Wiggle Counter | `wiggles_preview.mp4` | 17s |
 | 101 | Grumble Counter | `grumbles_preview.mp4` | 17s |
 | 102 | Skip Counter | `skips_preview.mp4` | 17s |
+| 103 | Hop Counter | `hops_preview.mp4` | 16s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
