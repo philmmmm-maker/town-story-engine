@@ -61,7 +61,7 @@ S("leash", at(48), "street", [A("grandpa", -1.2, -6, 20, "bigHappy", clips=[("wa
   cam([0.6, 2.8, -5.5], [1.6, 4.0, 10.0], push=0.03),
   vfx=[props(*DINO(2.2, -4.6, -10, 1.3, 1, 0), dict(shape="cyl", pos=[0.7, 2.6, -4.9], size=[0.03, 3.0, 0.03], color="#d83a3a", rotZ=-68))], crowds=TOWN(6, walk=0.2))
 # 53 on a leash every morning. (closer on the dinosaur)
-S("dino", at(53), "street", [A("grandpa", -1.2, -5.6, 20, "bigHappy", talk=False)], cam([1.8, 2.0, -4.8], [3.4, 2.8, 2.5], push=0.03),
+S("dino", at(53), "street", [A("grandpa", -1.2, -5.6, 20, "bigHappy", talk=False)], cam([2.8, 2.0, -4.8], [4.6, 2.8, 2.6], push=0.03),
   vfx=[props(*DINO(2.2, -4.6, -10, 1.3, 1, 0), dict(shape="cyl", pos=[0.7, 2.6, -4.9], size=[0.03, 3.0, 0.03], color="#d83a3a", rotZ=-68))], crowds=TOWN(6, walk=0.2))
 # 58 Did you say roar today?
 S("you", at(58), "street", [A("ash", -1.3, -6, 8, "smug", clips=[("handUpQuick", 59)])], MCAM(0.05), vfx=[props(*DINO(2.0, -3.4, -10, 1.1, -1))], crowds=TOWN(3, walk=0.1))
