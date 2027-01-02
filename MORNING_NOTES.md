@@ -106,6 +106,7 @@ twist plus a question at the end. You were asleep, so I picked the stories mysel
 | 102 | Skip Counter | `skips_preview.mp4` | 17s |
 | 103 | Hop Counter | `hops_preview.mp4` | 16s |
 | 104 | Knock Counter | `knocks_preview.mp4` | 16s |
+| 105 | Smirk Counter | `smirks_preview.mp4` | 16s |
 
 The stories are in `scripts/` (three_hearts.md, thirteen.md, liars_floor.md, float_grandma.md, float_part2.md).
 
